@@ -1,0 +1,33 @@
+{
+  "observed_at": "2026-11-29T13:18:37.831561+00:00",
+  "repo_id": "868123090",
+  "repository": "agentic-preview",
+  "metric": "views",
+  "path": "repos/ruvnet/agentic-preview/traffic/views?per=day",
+  "prior_error": "Command '['gh', 'api', '--include', 'repos/ruvnet/agentic-preview/traffic/views?per=day']' timed out after 35 seconds",
+  "prior_coverage": {
+    "expected_cells_per_metric": 3290,
+    "missing_cells_per_metric": {
+      "clones": 14,
+      "views": 28
+    },
+    "fresh_api_cells_per_metric": {
+      "clones": 3276,
+      "views": 3262
+    },
+    "historical_backfill_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "precreation_zero_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "repositories": 235
+  },
+  "retry_budget": 1,
+  "verified_cached_successes": 971,
+  "outcome": "recovered",
+  "new_successful_responses": 1,
+  "retry_returncode": 0
+}

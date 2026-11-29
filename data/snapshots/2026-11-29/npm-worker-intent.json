@@ -1,0 +1,11 @@
+{
+  "scope": "Missing completed UTC npm observations Nov18 through28",
+  "retained_cache_cells": 1261,
+  "expected": 430,
+  "issued_at": "2026-11-29T13:12:17.216297+00:00",
+  "budget_seconds": 1900,
+  "request_interval_seconds": 30,
+  "worker_sha256": "cdacf43063d095a1c6c7e4b56daf360d10e623c1b9f4c06242ec6a077bb5ba3c",
+  "existing_windows_deduplicated": true,
+  "prior_checkpoint_status": "Prior worker lease free; 22 validated responses on Nov28, incomplete; not assumed alive"
+}

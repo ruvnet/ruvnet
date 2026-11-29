@@ -1,0 +1,1524 @@
+{
+  "retrieved_at": "2026-11-29T13:18:26.064929+00:00",
+  "revisions": [
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 6174,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-18",
+      "prior": null,
+      "current": 17030,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-18",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-18",
+      "prior": null,
+      "current": 1251,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-18",
+      "prior": null,
+      "current": 163,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-18",
+      "prior": null,
+      "current": 6657,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 231,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 10296,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 36,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-18",
+      "prior": null,
+      "current": 1772,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 69,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-18",
+      "prior": null,
+      "current": 13880,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-18",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-18",
+      "prior": null,
+      "current": 15702,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-18",
+      "prior": null,
+      "current": 233,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-18",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 1106,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 6128,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-18",
+      "prior": null,
+      "current": 295,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-18",
+      "prior": null,
+      "current": 12480,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 12303,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-18",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 6606,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-19",
+      "prior": null,
+      "current": 18883,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-19",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-19",
+      "prior": null,
+      "current": 1419,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-19",
+      "prior": null,
+      "current": 226,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-19",
+      "prior": null,
+      "current": 7716,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 266,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 14379,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 80,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-19",
+      "prior": null,
+      "current": 1747,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 131,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-19",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-19",
+      "prior": null,
+      "current": 16141,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-19",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-19",
+      "prior": null,
+      "current": 19293,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-19",
+      "prior": null,
+      "current": 454,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-19",
+      "prior": null,
+      "current": 57,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 908,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 8583,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-19",
+      "prior": null,
+      "current": 453,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-19",
+      "prior": null,
+      "current": 14031,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 13495,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-19",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 5176,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-20",
+      "prior": null,
+      "current": 14089,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-20",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-20",
+      "prior": null,
+      "current": 911,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-20",
+      "prior": null,
+      "current": 117,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-20",
+      "prior": null,
+      "current": 5334,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 180,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 10716,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 62,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-20",
+      "prior": null,
+      "current": 1485,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 107,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-20",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-20",
+      "prior": null,
+      "current": 10996,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-20",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-20",
+      "prior": null,
+      "current": 13148,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-20",
+      "prior": null,
+      "current": 229,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-20",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 407,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 4940,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-20",
+      "prior": null,
+      "current": 256,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-20",
+      "prior": null,
+      "current": 9952,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 9347,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-20",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 4270,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-21",
+      "prior": null,
+      "current": 10347,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-21",
+      "prior": null,
+      "current": 683,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-21",
+      "prior": null,
+      "current": 74,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-21",
+      "prior": null,
+      "current": 4356,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 81,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 8187,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 107,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-21",
+      "prior": null,
+      "current": 1058,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 139,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-21",
+      "prior": null,
+      "current": 8067,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-21",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-21",
+      "prior": null,
+      "current": 9506,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-21",
+      "prior": null,
+      "current": 156,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-21",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 83,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 3759,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-21",
+      "prior": null,
+      "current": 138,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-21",
+      "prior": null,
+      "current": 7763,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 7125,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-21",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 4327,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-22",
+      "prior": null,
+      "current": 10782,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-22",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-22",
+      "prior": null,
+      "current": 640,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-22",
+      "prior": null,
+      "current": 109,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-22",
+      "prior": null,
+      "current": 4706,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 94,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 8760,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 185,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-22",
+      "prior": null,
+      "current": 1075,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 185,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-22",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-22",
+      "prior": null,
+      "current": 9168,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-22",
+      "prior": null,
+      "current": 10548,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-22",
+      "prior": null,
+      "current": 158,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-22",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 120,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 4693,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-22",
+      "prior": null,
+      "current": 127,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-22",
+      "prior": null,
+      "current": 8534,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 7843,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-22",
+      "prior": null,
+      "current": 42,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 6188,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-23",
+      "prior": null,
+      "current": 14920,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-23",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-23",
+      "prior": null,
+      "current": 882,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-23",
+      "prior": null,
+      "current": 200,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-23",
+      "prior": null,
+      "current": 6951,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 183,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 11561,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 68,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-23",
+      "prior": null,
+      "current": 1269,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 63,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-23",
+      "prior": null,
+      "current": 12866,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-23",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-23",
+      "prior": null,
+      "current": 14675,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-23",
+      "prior": null,
+      "current": 216,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-23",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 415,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 5909,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-23",
+      "prior": null,
+      "current": 159,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-23",
+      "prior": null,
+      "current": 11916,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 11293,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-23",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 5582,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-24",
+      "prior": null,
+      "current": 14138,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-24",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-24",
+      "prior": null,
+      "current": 821,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-24",
+      "prior": null,
+      "current": 169,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-24",
+      "prior": null,
+      "current": 6205,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 167,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 10502,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 51,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-24",
+      "prior": null,
+      "current": 1054,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 33,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-24",
+      "prior": null,
+      "current": 12478,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-24",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-24",
+      "prior": null,
+      "current": 13950,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-24",
+      "prior": null,
+      "current": 253,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-24",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 278,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 6399,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-24",
+      "prior": null,
+      "current": 127,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-24",
+      "prior": null,
+      "current": 11554,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 11035,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 5510,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-25",
+      "prior": null,
+      "current": 31964,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-25",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-25",
+      "prior": null,
+      "current": 811,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-25",
+      "prior": null,
+      "current": 147,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-25",
+      "prior": null,
+      "current": 6022,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 128,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 10145,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 123,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-25",
+      "prior": null,
+      "current": 1054,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 169,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-25",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-25",
+      "prior": null,
+      "current": 29821,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-25",
+      "prior": null,
+      "current": 92,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-25",
+      "prior": null,
+      "current": 30944,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-25",
+      "prior": null,
+      "current": 185,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-25",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 466,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 23386,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-25",
+      "prior": null,
+      "current": 195,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-25",
+      "prior": null,
+      "current": 28794,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 28289,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-25",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 5778,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-26",
+      "prior": null,
+      "current": 29760,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-26",
+      "prior": null,
+      "current": 782,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-26",
+      "prior": null,
+      "current": 151,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-26",
+      "prior": null,
+      "current": 6138,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 127,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 10292,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 73,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-26",
+      "prior": null,
+      "current": 1161,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 90,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-26",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-26",
+      "prior": null,
+      "current": 26139,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-26",
+      "prior": null,
+      "current": 31,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-26",
+      "prior": null,
+      "current": 27657,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-26",
+      "prior": null,
+      "current": 285,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-26",
+      "prior": null,
+      "current": 37,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 458,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 19558,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-26",
+      "prior": null,
+      "current": 152,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-26",
+      "prior": null,
+      "current": 25468,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 24875,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-26",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@ruvector/ruqu-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 5068,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvector-consciousness-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm|downloads|2026-11-27",
+      "prior": null,
+      "current": 17198,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-cli|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-arm64|downloads|2026-11-27",
+      "prior": null,
+      "current": 718,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-darwin-x64|downloads|2026-11-27",
+      "prior": null,
+      "current": 223,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-gpu-loop|downloads|2026-11-27",
+      "prior": null,
+      "current": 5403,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-arm64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 125,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-linux-x64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 10590,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 56,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/ruvllm-win32-x64-msvc|downloads|2026-11-27",
+      "prior": null,
+      "current": 1137,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 66,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-27",
+      "prior": null,
+      "current": 13199,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-27",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-27",
+      "prior": null,
+      "current": 14698,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-27",
+      "prior": null,
+      "current": 250,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-27",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 155,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 7686,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-27",
+      "prior": null,
+      "current": 97,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-27",
+      "prior": null,
+      "current": 12281,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 11774,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@ruvector/rvagent-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 42,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvdna|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf|downloads|2026-11-28",
+      "prior": null,
+      "current": 13020,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-mcp-server|downloads|2026-11-28",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node|downloads|2026-11-28",
+      "prior": null,
+      "current": 14556,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-arm64|downloads|2026-11-28",
+      "prior": null,
+      "current": 298,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-darwin-x64|downloads|2026-11-28",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-arm64-gnu|downloads|2026-11-28",
+      "prior": null,
+      "current": 103,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-linux-x64-gnu|downloads|2026-11-28",
+      "prior": null,
+      "current": 8609,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-node-win32-x64-msvc|downloads|2026-11-28",
+      "prior": null,
+      "current": 103,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-solver|downloads|2026-11-28",
+      "prior": null,
+      "current": 11859,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvf-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 11479,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@ruvector/rvforge|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-11-29/npm-reconciled-2026-11-28.json"
+    }
+  ],
+  "definition": "Daily keyed upserts; old observations remain in prior dated snapshots. No overlapping totals added."
+}

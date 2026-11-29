@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-29T13:18:06.884502+00:00",
+  "scope": "Public package weave source reconciliation and bounded runtime health",
+  "baseline": {
+    "repository_commit": "074330e424166bf83157eeb85dac92e421b6f2dc",
+    "pr_30": {
+      "state": "MERGED",
+      "head": "9b520431761fb87f985100897e3fb3f4aae9f279"
+    },
+    "policy_sha256": "d075d503f6f63ae18d0e7b3e2f7ca1167a8a55dd282dbbd725608b37639cad19",
+    "manifest_source_sha256": "41c5f476421c289a3be08cc801509cc4c58dc0b04ea58d29d5a72b0c595047d9"
+  },
+  "frozen_intent": "Inspect original pilot sources and reconcile prior queue evidence before any proposed integration; no new dependency without a missing exercised path.",
+  "intent_reference": "Daily public metrics task, static review only",
+  "expected_observable_result": "Deduplicated source-bound equivalent integration finding or recorded missing prerequisite, without runtime or adoption claims",
+  "actual_result": {
+    "planner_exit_code": 0,
+    "inventory_packages": 430,
+    "inventory_observed_at": "2026-11-29T13:11:16.904090Z",
+    "graph_packages": 410,
+    "inventory_without_graph_count": 20,
+    "manifest_overlay_observed_at": "2026-11-10T21:40:55.951785+00:00",
+    "planner_replay": "Read only reconciliation of dated recipe and lock evidence, not fresh recipe execution",
+    "fresh_source_manifests": 3,
+    "fresh_published_registry_manifests": 4,
+    "source_scope": "GitHub source manifests only; no npm publication readback by this lane",
+    "finding": "The proposed KGE link prediction demo already exists: documented CLI dispatches to source that trains a toy graph and predicts withheld facts. No duplicate dependency or recipe is needed.",
+    "prior_same_demo_blob_receipts": [
+      "data/snapshots/2026-11-27/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-20/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-19/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-21/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-28/kge-pilot-source-review.json"
+    ],
+    "install_executed": false,
+    "new_dependency_edges": 0,
+    "learning_gain": null,
+    "external_adoption_count": null,
+    "candidate_states": {
+      "rvf-memory-v1": "observed_pass_review_ready",
+      "native-routing-v1": "observed_pass_review_ready",
+      "darwin-screening-v1": "ready_to_test"
+    },
+    "next_candidate": "darwin-screening-v1",
+    "next_candidate_gate": "Blocked pending frozen evaluator, verified fallback and reviewed exact pins; latest Darwin 0.16.0 declares ruv-fann 0.1.2, latest ruv-fann 0.3.0 is outside that exact peer"
+  },
+  "platform_execution": {
+    "linux": "unknown for a fresh recipe execution",
+    "macos": "unknown",
+    "windows": "unknown",
+    "wasm": "unknown"
+  },
+  "outcome": "Current source and manifest evidence reconciled; unchanged candidate gate; no new experiment dispatched",
+  "health": {
+    "preferred_control_executor": "stopped per current fleet status; original metrics host verified",
+    "original_metrics_host": "executor85050dc77130e8 verified shell completion",
+    "required_checks_pass": null,
+    "billing_usd": null,
+    "scheduled_reliability_verified": false
+  },
+  "findings": [
+    {
+      "kind": "equivalent_integration_source",
+      "finding": "The proposed KGE link prediction demo already exists: documented CLI dispatches to source that trains a toy graph and predicts withheld facts. No duplicate dependency or recipe is needed.",
+      "same_blob_prior_receipts": [
+        "data/snapshots/2026-11-27/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-20/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-19/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-21/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-28/kge-pilot-source-review.json"
+      ]
+    }
+  ],
+  "workload_receipt_adapter": {
+    "used": false,
+    "reason": "Exact adapter availability not verified on unavailable preferred executor; ordinary structured receipt retained"
+  },
+  "evidence": {
+    "pilot-source-manifests.json": {
+      "file": "pilot-source-manifests.json",
+      "sha256": "d384e2951adc574a9758295abf9f158b5bc7ef82786cc1fa22bedef8ac085667"
+    },
+    "kge-pilot-source-review.json": {
+      "file": "kge-pilot-source-review.json",
+      "sha256": "4d1fa7f6f804791af1e7da7f27e67bf9ac515ae200e52a1e0086aec7639fbde2"
+    },
+    "package-weave-plan.json": {
+      "file": "package-weave-plan.json",
+      "sha256": "dc6f5a2af7588736a65df9ec24a592c218d6b0961c49be39b434c5fcc66406c7"
+    },
+    "darwin-candidate-review.json": {
+      "file": "darwin-candidate-review.json",
+      "sha256": "8212ef0b1069d492ff256918dbfbfad872b2bfc572263e4971610ab36a65601c"
+    }
+  },
+  "candidate_review": {
+    "schema_version": 1,
+    "candidate": "darwin-screening-v1",
+    "baseline_policy_sha256": "d075d503f6f63ae18d0e7b3e2f7ca1167a8a55dd282dbbd725608b37639cad19",
+    "frozen_pins": {
+      "@metaharness/darwin": "0.14.0",
+      "ruv-fann": "0.1.2"
+    },
+    "expected_observable_result": [
+      "surrogate-active",
+      "equal-evaluation-budget",
+      "held-out-quality",
+      "fallback"
+    ],
+    "reviewed_at": "2026-11-29T13:13:55.611042+00:00",
+    "actual_result": {
+      "latest_darwin": "0.16.0",
+      "latest_ruv_fann": "0.3.0",
+      "declared_ruv_fann_peer": "0.1.2",
+      "latest_pair_semver_compatible": false,
+      "existing_pinned_recipe": false,
+      "held_out_evaluator": null,
+      "fallback_verified": null,
+      "linux": null,
+      "macos": null,
+      "windows": null,
+      "wasm": null,
+      "install_time_change": null,
+      "install_size_change": null,
+      "external_adopters": null
+    },
+    "evidence": {
+      "registry_snapshot": "npm-new-manifests.json",
+      "policy": "data/npm-distribution/weave-policy.json",
+      "manifest_receipts": {
+        "@metaharness/darwin": {
+          "source": "https://registry.npmjs.org/%40metaharness%2Fdarwin",
+          "retrieved_at": "2026-11-29T13:11:32.301836Z",
+          "response_sha256": "874ca3b1d491c82d100610e73874690bcfa9c94948845dd5680e74d07744f958",
+          "declared_total": null,
+          "returned_rows": 0
+        },
+        "ruv-fann": {
+          "source": "https://registry.npmjs.org/ruv-fann",
+          "retrieved_at": "2026-11-29T13:11:34.695824Z",
+          "response_sha256": "9d699fe73524a4360e33e1f1069e0f1c543ee2f857f3207e8ae34d4e5c2230e8",
+          "declared_total": null,
+          "returned_rows": 0
+        }
+      },
+      "manifest_digests": {
+        "@metaharness/darwin": "d58fee701b906418158c99c82e58f408f1afcd7ca707c91fe1c0cedf36230c3d",
+        "ruv-fann": "85795fd843cbf45ad2657b75419dbe76d099bc1b8e0ee9ea8fbcdc722a2bdfb7"
+      },
+      "unchanged_from_prior": true,
+      "prior_candidate_review": "data/snapshots/2026-11-28/darwin-candidate-review.json"
+    },
+    "outcome": "prior candidate gate unchanged; no duplicate speculative experiment; frozen evaluator and fallback absent",
+    "new_execution": false,
+    "rollback": "No package or dependency change made"
+  }
+}

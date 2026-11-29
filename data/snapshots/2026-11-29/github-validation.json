@@ -1,0 +1,42 @@
+{
+  "status": "validated",
+  "checked_at": "2026-11-29T13:18:55.121880+00:00",
+  "repository_count": 235,
+  "pagination_complete": true,
+  "releases": 2597,
+  "current_assets": 1133,
+  "current_asset_downloads": 124647,
+  "request_count": 972,
+  "retrieval_start": "2026-11-29T13:11:15.086904+00:00",
+  "retrieval_end": "2026-11-29T13:18:38.206077+00:00",
+  "coverage": {
+    "expected_cells_per_metric": 3290,
+    "missing_cells_per_metric": {
+      "clones": 14,
+      "views": 14
+    },
+    "fresh_api_cells_per_metric": {
+      "clones": 3276,
+      "views": 3276
+    },
+    "historical_backfill_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "precreation_zero_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "repositories": 235
+  },
+  "hashes": {
+    ".automation-current.json": "f6aa17359d91b1ebe602f60f9d6e89769018391ebfdaf56ed5f2357113cdddf6",
+    "github-inventory.json": "8f178cb93e795c39c42f3339335224a5ab2351243c7dc02d67094741c9855cef",
+    "github-release-inventory.json": "55ea54fab130161df58bcc7e95a1b88040d643a94447736a5103a03d392a2452",
+    "github-traffic-inventory.json": "41a216b4efa150e78567a1802afb9c0202f280ccf7540286c343b201187282b7",
+    "github-api-receipts.json": "f7de9aa7e27e3b3d60a6edf0a99cc9943ec84fec36a36b4ffe63aae36bc268ad"
+  },
+  "cached_replay_provider_calls": 0,
+  "source_replay_byte_identical": true,
+  "validator": "identity/cohort/terminalpagination/assets/traffic/nulls/receipts/replay"
+}
