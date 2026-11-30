@@ -1,0 +1,18 @@
+{
+  "observed_state": {
+    "status": "collecting",
+    "pid": 4860,
+    "updated_at": "2026-11-30T13:40:38.443007+00:00",
+    "covered": 14,
+    "expected": 430,
+    "remaining": 416,
+    "requests_this_worker": 14,
+    "rate_limits": 0,
+    "request_interval_seconds": 30,
+    "complete": false,
+    "last_successful_retrieval": "2026-11-30T13:40:38.442631+00:00"
+  },
+  "frozen_at": "2026-11-30T13:41:03.895492+00:00",
+  "publication_is_frozen": true,
+  "completion_claimed": false
+}

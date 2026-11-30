@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
-  "verified_at": "2026-11-29T13:11:14.184349+00:00",
+  "verified_at": "2026-11-30T13:33:32.279445+00:00",
   "source": "https://api.github.com",
   "counting_rule": "Owned repositories from /users/ruvnet/repos?type=owner, paginated. Nonfork totals exclude repositories where fork is true. Watchers use subscribers_count, not stargazers.",
   "account": {
-    "followers": 12647,
+    "followers": 12674,
     "public_repositories": 235,
     "owned_public_nonfork_repositories": 208,
     "public_forks": 27,
-    "stars_across_owned_nonfork": 205478,
-    "aggregate_downstream_forks_of_owned_nonfork": 27141
+    "stars_across_owned_nonfork": 205648,
+    "aggregate_downstream_forks_of_owned_nonfork": 27202
   },
   "flagships": [
     {
       "name": "RuView",
-      "stars": 105473,
-      "forks": 13687,
-      "watchers": 911,
+      "stars": 105589,
+      "forks": 13739,
+      "watchers": 913,
       "source": "https://api.github.com/repos/ruvnet/RuView"
     },
     {
       "name": "ruflo",
-      "stars": 82643,
-      "forks": 9734,
-      "watchers": 481,
+      "stars": 82690,
+      "forks": 9738,
+      "watchers": 482,
       "source": "https://api.github.com/repos/ruvnet/ruflo"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "metaharness",
-      "stars": 766,
+      "stars": 767,
       "forks": 102,
       "watchers": 3,
       "source": "https://api.github.com/repos/ruvnet/metaharness"
@@ -49,8 +49,8 @@
     }
   ],
   "concentration": {
-    "two_flagship_share_of_owned_nonfork_stars": 0.9155043362306426,
-    "two_flagship_share_of_aggregate_forks": 0.8629379904940865
+    "two_flagship_share_of_owned_nonfork_stars": 0.9155401462693534,
+    "two_flagship_share_of_aggregate_forks": 0.8630615395926771
   },
   "traffic_rolling_14_days": {
     "verified_at": "2026-10-17T12:40:14+00:00",
@@ -832,7 +832,7 @@
     "commit_search_matches": 2313,
     "commit_search_query": "author:ruvnet committer-date:2026-08-10..2026-09-07"
   },
-  "inventory": "data/snapshots/2026-11-29/github-inventory.json",
+  "inventory": "data/snapshots/2026-11-30/github-inventory.json",
   "activity_2026_09_08_to_snapshot": {
     "window_start": "2026-09-08T00:00:00Z",
     "window_end": "2026-10-02T02:50:46.605846+00:00",
@@ -842,21 +842,21 @@
     "note": "Latest pushed_at is repository metadata, not a commit count or full push-event history. Current public inventory only."
   },
   "current_collection": {
-    "verified_at": "2026-11-29T13:11:14.184349+00:00",
-    "followers": 12647,
+    "verified_at": "2026-11-30T13:33:32.279445+00:00",
+    "followers": 12674,
     "all_owned": {
       "repositories": 235,
-      "stars": 205754,
-      "forks": 27222,
-      "subscribers": 1821,
-      "open_issues_and_prs": 2589
+      "stars": 205924,
+      "forks": 27283,
+      "subscribers": 1824,
+      "open_issues_and_prs": 2608
     },
     "nonfork": {
       "repositories": 208,
-      "stars": 205478,
-      "forks": 27141,
-      "subscribers": 1818,
-      "open_issues_and_prs": 2582
+      "stars": 205648,
+      "forks": 27202,
+      "subscribers": 1821,
+      "open_issues_and_prs": 2601
     },
     "top_repositories": [
       {
@@ -866,16 +866,16 @@
         "full_name": "ruvnet/RuView",
         "fork": false,
         "archived": false,
-        "open_issues_count": 662,
+        "open_issues_count": 668,
         "html_url": "https://github.com/ruvnet/RuView",
-        "pushed_at": "2026-11-29T12:12:45Z",
-        "stargazers_count": 105473,
-        "forks_count": 13687,
-        "subscribers_count": 911,
+        "pushed_at": "2026-11-30T12:14:48Z",
+        "stargazers_count": 105589,
+        "forks_count": 13739,
+        "subscribers_count": 913,
         "private": false,
-        "stars": 105473,
-        "forks": 13687,
-        "subscribers": 911
+        "stars": 105589,
+        "forks": 13739,
+        "subscribers": 913
       },
       {
         "id": 995029641,
@@ -884,16 +884,16 @@
         "full_name": "ruvnet/ruflo",
         "fork": false,
         "archived": false,
-        "open_issues_count": 573,
+        "open_issues_count": 580,
         "html_url": "https://github.com/ruvnet/ruflo",
-        "pushed_at": "2026-11-29T07:31:16Z",
-        "stargazers_count": 82643,
-        "forks_count": 9734,
-        "subscribers_count": 481,
+        "pushed_at": "2026-11-30T13:37:08Z",
+        "stargazers_count": 82690,
+        "forks_count": 9738,
+        "subscribers_count": 482,
         "private": false,
-        "stars": 82643,
-        "forks": 9734,
-        "subscribers": 481
+        "stars": 82690,
+        "forks": 9738,
+        "subscribers": 482
       },
       {
         "id": 1099547803,
@@ -902,9 +902,9 @@
         "full_name": "ruvnet/RuVector",
         "fork": false,
         "archived": false,
-        "open_issues_count": 298,
+        "open_issues_count": 301,
         "html_url": "https://github.com/ruvnet/RuVector",
-        "pushed_at": "2026-11-28T20:45:26Z",
+        "pushed_at": "2026-11-30T07:23:44Z",
         "stargazers_count": 4724,
         "forks_count": 633,
         "subscribers_count": 35,
@@ -938,14 +938,14 @@
         "full_name": "ruvnet/metaharness",
         "fork": false,
         "archived": false,
-        "open_issues_count": 202,
+        "open_issues_count": 204,
         "html_url": "https://github.com/ruvnet/metaharness",
-        "pushed_at": "2026-11-29T09:42:24Z",
-        "stargazers_count": 766,
+        "pushed_at": "2026-11-30T09:28:28Z",
+        "stargazers_count": 767,
         "forks_count": 102,
         "subscribers_count": 3,
         "private": false,
-        "stars": 766,
+        "stars": 767,
         "forks": 102,
         "subscribers": 3
       },
@@ -977,11 +977,11 @@
         "open_issues_count": 15,
         "html_url": "https://github.com/ruvnet/open-claude-code",
         "pushed_at": "2026-11-25T03:11:39Z",
-        "stargazers_count": 580,
+        "stargazers_count": 582,
         "forks_count": 178,
         "subscribers_count": 7,
         "private": false,
-        "stars": 580,
+        "stars": 582,
         "forks": 178,
         "subscribers": 7
       },
@@ -1048,13 +1048,13 @@
         "archived": false,
         "open_issues_count": 9,
         "html_url": "https://github.com/ruvnet/ruvnet",
-        "pushed_at": "2026-11-28T13:29:24Z",
-        "stargazers_count": 313,
-        "forks_count": 59,
+        "pushed_at": "2026-11-29T13:21:12Z",
+        "stargazers_count": 315,
+        "forks_count": 60,
         "subscribers_count": 19,
         "private": false,
-        "stars": 313,
-        "forks": 59,
+        "stars": 315,
+        "forks": 60,
         "subscribers": 19
       },
       {
@@ -1067,11 +1067,11 @@
         "open_issues_count": 1,
         "html_url": "https://github.com/ruvnet/gpts",
         "pushed_at": "2024-07-18T20:35:05Z",
-        "stargazers_count": 306,
+        "stargazers_count": 305,
         "forks_count": 78,
         "subscribers_count": 15,
         "private": false,
-        "stars": 306,
+        "stars": 305,
         "forks": 78,
         "subscribers": 15
       },
@@ -1133,45 +1133,45 @@
     "clones": null,
     "views": null,
     "traffic_status": "partial",
-    "source": "data/snapshots/2026-11-29/github-inventory.json",
+    "source": "data/snapshots/2026-11-30/github-inventory.json",
     "coverage": "All public owned repositories; 3 connector pages reconciled to 235 distinct public repository IDs; private records excluded before storage"
   },
   "activity_last_14_complete_utc_days": {
     "issues_opened": {
-      "count": 112,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20created%3A2026-11-15..2026-11-28&per_page=1",
-      "definition": "is:issue created:2026-11-15..2026-11-28"
+      "count": 115,
+      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20created%3A2026-11-16..2026-11-29&per_page=1",
+      "definition": "is:issue created:2026-11-16..2026-11-29"
     },
     "issues_closed": {
       "count": 108,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20closed%3A2026-11-15..2026-11-28&per_page=1",
-      "definition": "is:issue closed:2026-11-15..2026-11-28"
+      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20closed%3A2026-11-16..2026-11-29&per_page=1",
+      "definition": "is:issue closed:2026-11-16..2026-11-29"
     },
     "prs_opened": {
-      "count": 329,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20created%3A2026-11-15..2026-11-28&per_page=1",
-      "definition": "is:pr created:2026-11-15..2026-11-28"
+      "count": 336,
+      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20created%3A2026-11-16..2026-11-29&per_page=1",
+      "definition": "is:pr created:2026-11-16..2026-11-29"
     },
     "prs_merged": {
       "count": 185,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20merged%3A2026-11-15..2026-11-28&per_page=1",
-      "definition": "is:pr merged:2026-11-15..2026-11-28"
+      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20merged%3A2026-11-16..2026-11-29&per_page=1",
+      "definition": "is:pr merged:2026-11-16..2026-11-29"
     },
-    "window_start": "2026-11-15",
-    "window_end": "2026-11-28",
-    "verified_at": "2026-11-29T13:11:14.184349+00:00"
+    "window_start": "2026-11-16",
+    "window_end": "2026-11-29",
+    "verified_at": "2026-11-30T13:33:32.279445+00:00"
   },
   "release_assets": {
     "coverage": "All 235 public owned repositories",
     "releases": 2597,
     "published_in_14_day_window": 34,
     "current_assets": 1133,
-    "current_asset_downloads": 124647,
-    "retained_observed_downloads": 124650,
+    "current_asset_downloads": 124950,
+    "retained_observed_downloads": 124953,
     "retained_missing_assets": 8,
     "source": "https://api.github.com/repos/{owner}/{repo}/releases",
-    "inventory_path": "data/snapshots/2026-11-29/github-release-inventory.json",
-    "subscribers": 1821
+    "inventory_path": "data/snapshots/2026-11-30/github-release-inventory.json",
+    "subscribers": 1824
   },
   "actions_last_14_complete_utc_days": {
     "count": null,
@@ -1181,14 +1181,14 @@
   },
   "current_open_items": {
     "open_issues": {
-      "count": 1263,
+      "count": 1269,
       "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20is%3Aopen&per_page=1",
-      "checked_at": "2026-11-29T13:11:14.184349+00:00"
+      "checked_at": "2026-11-30T13:33:32.279445+00:00"
     },
     "open_prs": {
-      "count": 1323,
+      "count": 1336,
       "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20is%3Aopen&per_page=1",
-      "checked_at": "2026-11-29T13:11:14.184349+00:00"
+      "checked_at": "2026-11-30T13:33:32.279445+00:00"
     }
   },
   "traffic_historical_2026-09-07": {

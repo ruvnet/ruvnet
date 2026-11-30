@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "repository": "ruvnet/ruvnet",
+  "snapshot_date": "2026-11-30",
+  "default_branch_base_sha": "f0a8bc6a40293875dab0e619d093de784c00a1b5",
+  "github_verified_at": "2026-11-30T13:33:32.279445+00:00",
+  "npm_inventory_verified_at": "2026-11-30T13:33:35.456413Z",
+  "npm_downloads_verified_at": "2026-11-16T05:42:27.470459Z",
+  "npm_daily_verified_at": "2026-11-30T13:40:38.442631+00:00",
+  "crates_io_verified_at": "2026-11-30T13:33:48.502096Z",
+  "public_repository_ids": 235,
+  "pagination_offsets": [
+    0,
+    100,
+    200
+  ],
+  "activity_window_utc": {
+    "start": "2026-11-16",
+    "end": "2026-11-29",
+    "complete_days": 14
+  },
+  "source_version": "ecosystem snapshot v1 with independent completed daily range overlay",
+  "traffic_coverage": {
+    "expected_cells_per_metric": 3290,
+    "missing_cells_per_metric": {
+      "clones": 35,
+      "views": 35
+    },
+    "fresh_api_cells_per_metric": {
+      "clones": 3255,
+      "views": 3255
+    },
+    "historical_backfill_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "precreation_zero_cells_per_metric": {
+      "clones": 0,
+      "views": 0
+    },
+    "repositories": 235
+  },
+  "npm_coverage": {
+    "packages": 430,
+    "range_packages": 429,
+    "daily_observed_packages": 14,
+    "daily_date": "2026-11-29",
+    "current_utc_day_excluded": true
+  },
+  "crates_io_coverage": {
+    "crates": 501
+  },
+  "release_coverage": {
+    "repositories": 235,
+    "releases": 2597,
+    "assets": 1133
+  },
+  "github_pagination": {
+    "per_page": 100,
+    "terminal_page": 4,
+    "terminal_page_count": 0,
+    "unique_repository_ids": 235,
+    "complete": true
+  },
+  "actions_runs": null,
+  "actions_blocker": "GitHub Actions complete window enumeration not performed within the bounded API budget; no workflow activity total claimed.",
+  "refresh-registry-metrics.py_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
+  "update-ecosystem-snapshot.py_sha256": "e208da6b9c29f52ad282e148e0025c8438b3c7b009f723cf2e80c3e11b8f688e",
+  "render-visual-profile.py_sha256": "42db3e17ed782dbeae8f9fc570740cd2730973f133ccc583d3bce181658cf026",
+  "profile_downloads.py_sha256": "10ace95d4d72e413e76ac1dc10c92c1b5a3ece87c2f1a1aae047c741586cb3ba",
+  "render-registry-metrics.mjs_sha256": "0b7f1dd8b953405ddcb3916d91aad839f7b0ea7b5e2f370d173f2f8d4005e433",
+  "verify-profile.mjs_sha256": "b418399102da79c83c72c5fd57d12ca0b23164077f5295bd05f9441885e1b0c0",
+  "collector_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
+  "github_adapter_sha256": "6241d466e4160db421c978e493e9a1a3af8d445c8a663375a523094ce4b56f9c",
+  "source_sha256": {
+    "github-inventory.json": "60934997dd2396b89b4e9880d3105baade6e07c5613339500a4646880aa01a81",
+    "github-release-inventory.json": "5291ff477d621e1faf0edcc3d86ac5e0d04fbd65a16fa56e465d33c451567486",
+    "github-traffic-inventory.json": "147a7c4aac544485cc15a02f12d7cfb070c8fedf31bd730df4ad920ec956abce",
+    "npm-inventory.json": "9374bb3963b3a125285205a932085f7864dfee1466d38bb3a007b18f6fd0b0bf",
+    "crates-inventory.json": "f10f50bb4be5939d9a74d458c876b5123fd1854b9b447dd0ff4dd77be4659012",
+    "npm-reconciled-2026-11-16.json": "a1bd3d31edb2392b8d66c45329ae7435c733df1cc01588e3a34843362353d72b",
+    "npm-reconciled-2026-11-17.json": "84d0953d1254ec7dc86bc344f5151c2ef0666ba4f253c9622b064a786e5111ff",
+    "npm-reconciled-2026-11-18.json": "29c55f3cf7f4ebac01b0843e999f4f07fa070ba7cc96bdb116261f77303df380",
+    "npm-reconciled-2026-11-19.json": "c332dde5d012879195dc32ea788fe39f7fe6b50a0169eddf9a01ba4566404322",
+    "npm-reconciled-2026-11-20.json": "cc26a76e5f872c7e2a6f8a5c3c422dbc5f92eb68d8a8dc9182ddb9ab5ae67dd8",
+    "npm-reconciled-2026-11-21.json": "3ea7915c17a960ed76d181ffcf4b0e4e2c89e1e8b0180b858f45345cd410e991",
+    "npm-reconciled-2026-11-22.json": "f3f8c7a3a01678cfa03a8924f45a1462f1e1dc5a2db60fd7c88a569cc569d83c",
+    "npm-reconciled-2026-11-23.json": "f703712d9cad2f5fbd79ba2f9ba4c51c4a09772b02bd7dddf27dea386f60c9dd",
+    "npm-reconciled-2026-11-24.json": "2bd317a56ea07b82e939d45c925d62a056445768cbdfcd8e9cc06d55bf131d2b",
+    "npm-reconciled-2026-11-25.json": "04f6579f505bc4371147097f4f03f34aa891ad3b39b7e2a1d4763cecd35095c8",
+    "npm-reconciled-2026-11-26.json": "6f73572053597ab5b5b5804a42a948807f4b267b57993f357eb8ae4777f6cd5c",
+    "npm-reconciled-2026-11-27.json": "09dd709cb6aa3397f0a56adeab68b70f9153ad8b6809cd3f3a878ea19f654ff6",
+    "npm-reconciled-2026-11-28.json": "e44c75d6a1c98a205a554d2cb6bc44fec853e7d65671e2692adac550e0db89b8",
+    "npm-reconciled-2026-11-29.json": "9b0767d0a2eff96f7d6d0f0356005985082905c25cff9711be97f33596ca2985",
+    "npm-weekly-subset.json": "30c5f6e61c02b50ca91cae6cfabff18321eb2608f87cd86f5ed9bcee9754c892",
+    "npm-new-manifests.json": "d19aa6adc4c80b6275a726e3062d6e78b3515c73dd73af64b364301ac1fb18ac",
+    "npm-downloads.json": "da7452e2d272fbebd69134054c07ccb18987b26cb357dc3ff0d4d2ae9d9994fb",
+    "npm-completed-backfill.json": "6fe516f86d2b475c1baf45b1d7134a2a0bea19bf97c97bef37c7d8fd81e41e41",
+    "integration-health-receipt.json": "a4d7c4045e9bc6b95e176ad907fc1087603c925359439647b34f12b881494f9f",
+    "package-weave-plan.json": "ae7802edaabdb4af04b37273c5539a4647f31b1014e4990065b9af8ff326764d",
+    "registry-validation.json": "0ef45e4330fedc435b490531503e4f524d5a45c4270a8d8a4d33be81ec02ccb4",
+    "npm-goal-reconciliation.json": "69db136f285f3fdbf0525534c2bb35d4333844a6f4cb74638f5954cbb38573e7",
+    "npm-prior-covered-ledger.json": "a9759ae2ea76ee94a82164018995ca1046cd63ece79181a6ef6f49fc5a7f92a3",
+    "npm-daily-revisions.json": "7890700adfd3ccd2619866a9862433ffc5a6ed981de3732628d64886654cbee4",
+    "npm-worker-intent.json": "5be9801a40f34106df5039f44778b996b1363a9e186b051e2b6be6bb7f4bd384",
+    "npm-worker-outcome.json": "c93751ef3b0118deaefaf6d84712bf863c01260a36c9ce4829b9f05219b49781",
+    "pilot-source-manifests.json": "c0a60c6ba41fea80883e6971e2b5881100c4ad81f28eedc43b07061d2201c5d9",
+    "kge-pilot-source-review.json": "81953c4b47fb8078b805902ef526e48f350962e494d850ab630d435f8a6777ea",
+    "darwin-candidate-review.json": "592dd197fca243d4dcd9a969a1953f0f1c620b15ad76bbcdcec6344f12b272c3",
+    "adoption-observation.json": "ded2fa8fd96ef718b1cb466711089ee25b3c74a4b8d9847879f347c6a2619dae"
+  }
+}
