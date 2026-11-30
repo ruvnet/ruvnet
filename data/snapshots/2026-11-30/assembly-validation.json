@@ -1,0 +1,133 @@
+{
+  "checked_at": "2026-11-30T13:41:09.830689+00:00",
+  "unique_daily_keys": 53362,
+  "full_assembly_replay_identical_values_and_totals": true,
+  "assembly_replay_provider_calls": 0,
+  "eligible_identity_sets_reconciled": true,
+  "current_utc_day_excluded": true,
+  "missing_totals_null": true,
+  "github_source_replay": "byte identical; zero provider calls",
+  "npm_fixed_start_observed_lower_bound": 128009450,
+  "daily_coverage": {
+    "2026-11-17": {
+      "observed_events": 937157,
+      "covered_packages": 429,
+      "expected_packages": 429,
+      "remaining_packages": 0,
+      "provider_retrieved_at": "2026-11-18T17:20:38.430296+00:00",
+      "full_total": 937157
+    },
+    "2026-11-18": {
+      "observed_events": 660408,
+      "covered_packages": 359,
+      "expected_packages": 430,
+      "remaining_packages": 71,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-19": {
+      "observed_events": 694575,
+      "covered_packages": 307,
+      "expected_packages": 430,
+      "remaining_packages": 123,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-20": {
+      "observed_events": 465275,
+      "covered_packages": 288,
+      "expected_packages": 430,
+      "remaining_packages": 142,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-21": {
+      "observed_events": 264661,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-22": {
+      "observed_events": 290486,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-23": {
+      "observed_events": 393016,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-24": {
+      "observed_events": 367706,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-25": {
+      "observed_events": 677910,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-26": {
+      "observed_events": 618015,
+      "covered_packages": 163,
+      "expected_packages": 430,
+      "remaining_packages": 267,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-27": {
+      "observed_events": 249640,
+      "covered_packages": 99,
+      "expected_packages": 430,
+      "remaining_packages": 331,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-28": {
+      "observed_events": 171208,
+      "covered_packages": 77,
+      "expected_packages": 430,
+      "remaining_packages": 353,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    },
+    "2026-11-29": {
+      "observed_events": 5416,
+      "covered_packages": 14,
+      "expected_packages": 430,
+      "remaining_packages": 416,
+      "provider_retrieved_at": "2026-11-30T13:40:38.442631+00:00",
+      "full_total": null
+    }
+  },
+  "profile_svg": {
+    "dashboard": {
+      "sha256": "157f73b51d31cc682a302015948c45ea1e9e19ce97a6ba57834eea739455cf5a",
+      "npm_headline": "128,009,450",
+      "observed_through": "2026-11-29",
+      "source_watermark": "16fe52de7b09a95ffafe3536a9bd3fe8c87a5259f749eccb8de81a9dd8f219be"
+    },
+    "dashboard-mobile": {
+      "sha256": "7b3e3dff519f64e99835a7a1b32cc1ee861a4e7f8b5e9bf62850aebd23558d85",
+      "npm_headline": "128,009,450",
+      "observed_through": "2026-11-29",
+      "source_watermark": "16fe52de7b09a95ffafe3536a9bd3fe8c87a5259f749eccb8de81a9dd8f219be"
+    }
+  },
+  "test_count": 42,
+  "profile_verifier_exit_code": 0
+}
