@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-01T13:59:46.812743+00:00",
+  "requests": 976,
+  "resume_policy": "Successful exact-path responses reused from this run cache; bounded transient retries only"
+}

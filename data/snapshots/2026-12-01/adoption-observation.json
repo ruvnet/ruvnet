@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scope": "Bounded public indexed direct-import discovery for three original pilot pairs; candidates are not adoption claims",
+  "window_start": "2026-10-31",
+  "window_end": "2026-11-29",
+  "target_distinct_external_adopters": 10,
+  "collection_limit": "One result page, up to 5 indexed files per pilot; no complete search claim",
+  "queries": [
+    {
+      "candidate": "rvf-memory-v1",
+      "query": "\"@metaharness/kernel\" \"@ruvector/rvf\" in:file is:public",
+      "source": "https://api.github.com/search/code?q=%22%40metaharness%2Fkernel%22%20%22%40ruvector%2Frvf%22%20in%3Afile%20is%3Apublic&per_page=5",
+      "retrieved_at": "2026-11-30T13:40:33.860385+00:00",
+      "status": 200,
+      "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "rate_headers": {
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "9",
+        "x-ratelimit-reset": "1796046094",
+        "x-ratelimit-resource": "code_search",
+        "x-ratelimit-used": "1"
+      },
+      "indexed_total": 0,
+      "incomplete_results": false,
+      "public_candidates": [],
+      "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+    },
+    {
+      "candidate": "native-routing-v1",
+      "query": "\"@metaharness/router\" \"@ruvector/tiny-dancer\" in:file is:public",
+      "source": "https://api.github.com/search/code?q=%22%40metaharness%2Frouter%22%20%22%40ruvector%2Ftiny-dancer%22%20in%3Afile%20is%3Apublic&per_page=5",
+      "retrieved_at": "2026-11-30T13:40:35.170597+00:00",
+      "status": 200,
+      "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "rate_headers": {
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "8",
+        "x-ratelimit-reset": "1796046094",
+        "x-ratelimit-resource": "code_search",
+        "x-ratelimit-used": "2"
+      },
+      "indexed_total": 0,
+      "incomplete_results": false,
+      "public_candidates": [],
+      "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+    },
+    {
+      "candidate": "darwin-screening-v1",
+      "query": "\"@metaharness/darwin\" \"ruv-fann\" in:file is:public",
+      "source": "https://api.github.com/search/code?q=%22%40metaharness%2Fdarwin%22%20%22ruv-fann%22%20in%3Afile%20is%3Apublic&per_page=5",
+      "retrieved_at": "2026-11-30T13:40:35.625871+00:00",
+      "status": 200,
+      "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "rate_headers": {
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "7",
+        "x-ratelimit-reset": "1796046094",
+        "x-ratelimit-resource": "code_search",
+        "x-ratelimit-used": "3"
+      },
+      "indexed_total": 0,
+      "incomplete_results": false,
+      "public_candidates": [],
+      "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+    }
+  ],
+  "verified_external_adopters": null,
+  "retrieved_at": "2026-11-30T13:40:36.115856+00:00",
+  "outcome": "No verified distinct adopter total; index results require independent direct-import and recent-date evidence"
+}

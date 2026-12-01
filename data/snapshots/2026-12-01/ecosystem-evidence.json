@@ -1,0 +1,56 @@
+{
+  "verified_at": "2026-12-01T13:59:42.708263+00:00",
+  "window": {
+    "start": "2026-11-17",
+    "end": "2026-11-30",
+    "days": 14,
+    "current_utc_day_excluded": true
+  },
+  "sources": {
+    "github_inventory": "data/snapshots/2026-12-01/github-inventory.json",
+    "github_releases": "data/snapshots/2026-12-01/github-release-inventory.json",
+    "npm_inventory": "data/snapshots/2026-12-01/npm-inventory.json",
+    "npm_downloads": "data/snapshots/2026-11-16/npm-downloads.json",
+    "crates_io": "data/snapshots/2026-12-01/crates-inventory.json"
+  },
+  "coverage": {
+    "github_public_repositories": 236,
+    "github_pages": 3,
+    "release_complete_repositories": 236,
+    "npm_expected_packages": 431,
+    "npm_collected_packages": 429,
+    "actions_complete_repositories": 0,
+    "actions_incomplete_repositories": 236
+  },
+  "traffic": {
+    "clones": null,
+    "views": null,
+    "known_clone_events": 624344,
+    "known_view_events": 128655,
+    "status": "partial",
+    "expected_cells_per_metric": 3304,
+    "source_cells_per_metric": 3285,
+    "missing_cells_per_metric": 19,
+    "missing_days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "repo_coverage": {
+      "clones": 236,
+      "views": 236
+    },
+    "uniques": null
+  }
+}

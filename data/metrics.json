@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "verified_at": "2026-11-30T13:40:38.442631+00:00",
+  "verified_at": "2026-12-01T13:59:42.708263+00:00",
   "counts": {
-    "github_public_repositories": 235,
-    "github_owned_public_nonfork_repositories": 208,
-    "published_registry_and_huggingface_artifacts_minimum": 961,
+    "github_public_repositories": 236,
+    "github_owned_public_nonfork_repositories": 209,
+    "published_registry_and_huggingface_artifacts_minimum": 962,
     "rust_crates": 501,
-    "npm_packages": 430,
+    "npm_packages": 431,
     "pypi_packages": 8,
     "huggingface_models_and_spaces": 22,
-    "rust_crate_downloads_cumulative": 2328171,
+    "rust_crate_downloads_cumulative": 2331529,
     "github_public_forks": 27,
-    "github_followers": 12674,
-    "github_stars_owned_nonfork": 205648,
-    "github_aggregate_downstream_forks": 27202
+    "github_followers": 12707,
+    "github_stars_owned_nonfork": 205853,
+    "github_aggregate_downstream_forks": 27290
   },
   "historical_snapshots": {
     "npm_downloads_rolling_year_minimum": 34000000,
@@ -34,8 +34,8 @@
     "Owned nonfork describes GitHub metadata, not sole authorship or originality.",
     "Stars, clones and downloads do not establish unique users or revenue.",
     "The aggregate artifact count combines current npm/crates inventory with 30 historically verified PyPI/Hugging Face artifacts.",
-    "12 UTC dates with unconfirmed npm totals in 2026-11-16 through 2026-11-29. Partial observations contribute to the lower bound; unconfirmed full daily totals remain null.",
-    "The npm download cohort is 429 packages; the current inventory contains 430."
+    "13 UTC dates with unconfirmed npm totals in 2026-11-17 through 2026-11-30. Partial observations contribute to the lower bound; unconfirmed full daily totals remain null.",
+    "The npm download cohort is 429 packages; the current inventory contains 431."
   ],
   "sources": [
     "https://api.github.com/users/ruvnet",
@@ -53,8 +53,8 @@
     "npm_latest_confirmed_daily_downloads": 937157,
     "npm_latest_confirmed_daily_package_count": 429,
     "npm_latest_daily_is_rolling_24h": false,
-    "github_activity_start": "2026-11-16",
-    "github_activity_end": "2026-11-29",
+    "github_activity_start": "2026-11-17",
+    "github_activity_end": "2026-11-30",
     "npm_14_day_confirmed_download_events": null,
     "npm_14_day_unknown_days": [
       "2026-11-18",
@@ -68,41 +68,42 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ],
     "npm_14_day_complete_utc_days": 14,
-    "npm_14_day_confirmed_days": 2,
+    "npm_14_day_confirmed_days": 1,
     "npm_14_day_is_rolling_24h": false,
-    "npm_14_day_start": "2026-11-16",
-    "npm_14_day_end": "2026-11-29",
+    "npm_14_day_start": "2026-11-17",
+    "npm_14_day_end": "2026-11-30",
     "npm_independent_daily_latest": {
       "day": "2026-11-17",
       "downloads": 937157,
       "expected_packages": 429,
       "collected_packages": 429,
-      "inventory_packages": 430,
-      "excluded_postwindow_packages": 1,
+      "inventory_packages": 431,
+      "excluded_postwindow_packages": 2,
       "coverage_complete": true,
       "rolling_24_hours": false,
       "period_type": "UTC calendar day",
-      "source": "data/snapshots/2026-11-30/npm-reconciled-2026-11-17.json",
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-17.json",
       "verified_at": "2026-11-18T17:20:38.430296+00:00",
-      "artifact_sha256": "84d0953d1254ec7dc86bc344f5151c2ef0666ba4f253c9622b064a786e5111ff",
+      "artifact_sha256": "244cc86fda8a6ad9ff29845fa46d009893eb41fd680017b6e498a689498ab51c",
       "observed_downloads": 937157,
-      "revision_source": "data/snapshots/2026-11-30/npm-ledger-revisions.json",
-      "revision_checked_at": "2026-11-30T13:40:38.442631+00:00",
+      "revision_source": "data/snapshots/2026-12-01/npm-ledger-revisions.json",
+      "revision_checked_at": "2026-12-01T13:59:42.708263+00:00",
       "composite_provenance": "Complete normalized daily observation with keyed revisions; source-specific retrieval times are retained."
     },
-    "npm_14_day_observed_download_events_lower_bound": 6546850,
-    "npm_14_day_observed_download_events": 6546850
+    "npm_14_day_observed_download_events_lower_bound": 7690958,
+    "npm_14_day_observed_download_events": 7690958
   },
   "verification_dates": {
-    "github": "2026-11-30T13:33:32.279445+00:00",
-    "npm_inventory": "2026-11-30T13:33:35.456413Z",
+    "github": "2026-12-01T13:52:32.272407+00:00",
+    "npm_inventory": "2026-12-01T13:52:28.025389Z",
     "npm_downloads": "2026-11-16T05:42:27.470459Z",
-    "crates_io": "2026-11-30T13:33:48.502096Z",
+    "crates_io": "2026-12-01T13:52:41.156732Z",
     "pypi_and_huggingface": "2026-07-12; historical ownership verification, not re-counted",
     "npm_daily_attempt": "2026-11-23T14:32:43.218192+00:00"
   },
-  "source_watermark": "data/snapshots/2026-11-30/collection-watermark.json"
+  "source_watermark": "data/snapshots/2026-12-01/collection-watermark.json"
 }

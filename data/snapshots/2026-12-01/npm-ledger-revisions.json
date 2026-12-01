@@ -1,0 +1,4038 @@
+{
+  "retrieved_at": "2026-12-01T13:59:42.708263+00:00",
+  "revisions": [
+    {
+      "key": "npm|dream-machine|downloads|2026-11-18",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-18",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-18",
+      "prior": null,
+      "current": 411,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-18",
+      "prior": null,
+      "current": 70,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-18",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-18",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-18",
+      "prior": null,
+      "current": 10354,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-18",
+      "prior": null,
+      "current": 465,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-18",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 164,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-18",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-18",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-18",
+      "prior": null,
+      "current": 180,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-18",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-18",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-18",
+      "prior": null,
+      "current": 9018,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-18",
+      "prior": null,
+      "current": 24649,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 26140,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-18",
+      "prior": null,
+      "current": 11276,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-18",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-18",
+      "prior": null,
+      "current": 5090,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-18",
+      "prior": null,
+      "current": 5083,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-18",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-18",
+      "prior": null,
+      "current": 711,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-18",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-18",
+      "prior": null,
+      "current": 22934,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 11636,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-18",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-18",
+      "prior": null,
+      "current": 1123,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-18",
+      "prior": null,
+      "current": 151,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 1283,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-18",
+      "prior": null,
+      "current": 9251,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-18",
+      "prior": null,
+      "current": 1502,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-18",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 10082,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 11350,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-18",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-18",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-19",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-19",
+      "prior": null,
+      "current": 517,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-19",
+      "prior": null,
+      "current": 36,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-19",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-19",
+      "prior": null,
+      "current": 17600,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-19",
+      "prior": null,
+      "current": 645,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-19",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 252,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-19",
+      "prior": null,
+      "current": 460,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-19",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-19",
+      "prior": null,
+      "current": 11695,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-19",
+      "prior": null,
+      "current": 25949,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 27242,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-19",
+      "prior": null,
+      "current": 12001,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-19",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-19",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-19",
+      "prior": null,
+      "current": 5141,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-19",
+      "prior": null,
+      "current": 5148,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-19",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-19",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-19",
+      "prior": null,
+      "current": 723,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-19",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-19",
+      "prior": null,
+      "current": 27841,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 12639,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-19",
+      "prior": null,
+      "current": 1189,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-19",
+      "prior": null,
+      "current": 231,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 1130,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-19",
+      "prior": null,
+      "current": 10645,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-19",
+      "prior": null,
+      "current": 1318,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-19",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 10628,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 12470,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-20",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-20",
+      "prior": null,
+      "current": 454,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-20",
+      "prior": null,
+      "current": 40,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-20",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-20",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-20",
+      "prior": null,
+      "current": 10705,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-20",
+      "prior": null,
+      "current": 222,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-20",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 199,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-20",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-20",
+      "prior": null,
+      "current": 281,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-20",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-20",
+      "prior": null,
+      "current": 10086,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-20",
+      "prior": null,
+      "current": 20679,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 22025,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-20",
+      "prior": null,
+      "current": 9202,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-20",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-20",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-20",
+      "prior": null,
+      "current": 4025,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-20",
+      "prior": null,
+      "current": 4010,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-20",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-20",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-20",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-20",
+      "prior": null,
+      "current": 31,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-20",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-20",
+      "prior": null,
+      "current": 565,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-20",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-20",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-20",
+      "prior": null,
+      "current": 18149,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 8587,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-20",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-20",
+      "prior": null,
+      "current": 723,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-20",
+      "prior": null,
+      "current": 101,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 525,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-20",
+      "prior": null,
+      "current": 9234,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-20",
+      "prior": null,
+      "current": 1166,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-20",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 7355,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 10513,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-20",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-20",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-20",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-21",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-21",
+      "prior": null,
+      "current": 318,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-21",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-21",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-21",
+      "prior": null,
+      "current": 7318,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-21",
+      "prior": null,
+      "current": 263,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-21",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 133,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-21",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-21",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-21",
+      "prior": null,
+      "current": 7353,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-21",
+      "prior": null,
+      "current": 16680,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 18166,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-21",
+      "prior": null,
+      "current": 7701,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-21",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-21",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-21",
+      "prior": null,
+      "current": 3360,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-21",
+      "prior": null,
+      "current": 3325,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-21",
+      "prior": null,
+      "current": 479,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-21",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-21",
+      "prior": null,
+      "current": 15696,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 6815,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-21",
+      "prior": null,
+      "current": 646,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-21",
+      "prior": null,
+      "current": 68,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 128,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-21",
+      "prior": null,
+      "current": 6795,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-21",
+      "prior": null,
+      "current": 932,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-21",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 5713,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 9613,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-21",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-22",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-22",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-22",
+      "prior": null,
+      "current": 373,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-22",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-22",
+      "prior": null,
+      "current": 30,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-22",
+      "prior": null,
+      "current": 7698,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-22",
+      "prior": null,
+      "current": 290,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-22",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 118,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-22",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-22",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-22",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-22",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-22",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-22",
+      "prior": null,
+      "current": 5754,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-22",
+      "prior": null,
+      "current": 16518,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 18071,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-22",
+      "prior": null,
+      "current": 7839,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-22",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-22",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-22",
+      "prior": null,
+      "current": 3443,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-22",
+      "prior": null,
+      "current": 3413,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-22",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-22",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-22",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-22",
+      "prior": null,
+      "current": 39,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-22",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-22",
+      "prior": null,
+      "current": 583,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-22",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-22",
+      "prior": null,
+      "current": 17358,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 7355,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-22",
+      "prior": null,
+      "current": 585,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-22",
+      "prior": null,
+      "current": 103,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 163,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-22",
+      "prior": null,
+      "current": 8602,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-22",
+      "prior": null,
+      "current": 957,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-22",
+      "prior": null,
+      "current": 38,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 6096,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 9906,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-22",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-22",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-22",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-23",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-23",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-23",
+      "prior": null,
+      "current": 685,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-23",
+      "prior": null,
+      "current": 84,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-23",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-23",
+      "prior": null,
+      "current": 15642,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-23",
+      "prior": null,
+      "current": 500,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-23",
+      "prior": null,
+      "current": 124,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 143,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-23",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-23",
+      "prior": null,
+      "current": 88,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-23",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-23",
+      "prior": null,
+      "current": 11465,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-23",
+      "prior": null,
+      "current": 24464,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 26111,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-23",
+      "prior": null,
+      "current": 11484,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-23",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-23",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-23",
+      "prior": null,
+      "current": 4914,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-23",
+      "prior": null,
+      "current": 4880,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-23",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-23",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-23",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-23",
+      "prior": null,
+      "current": 20,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-23",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-23",
+      "prior": null,
+      "current": 1060,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-23",
+      "prior": null,
+      "current": 37,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-23",
+      "prior": null,
+      "current": 28856,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 10628,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-23",
+      "prior": null,
+      "current": 830,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-23",
+      "prior": null,
+      "current": 188,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 571,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-23",
+      "prior": null,
+      "current": 10040,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-23",
+      "prior": null,
+      "current": 1164,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-23",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 8768,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 12017,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-23",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-24",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-24",
+      "prior": null,
+      "current": 429,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-24",
+      "prior": null,
+      "current": 76,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-24",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-24",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-24",
+      "prior": null,
+      "current": 11361,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-24",
+      "prior": null,
+      "current": 349,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-24",
+      "prior": null,
+      "current": 99,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 253,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-24",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-24",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-24",
+      "prior": null,
+      "current": 12168,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-24",
+      "prior": null,
+      "current": 24438,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 25555,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-24",
+      "prior": null,
+      "current": 12762,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-24",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-24",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-24",
+      "prior": null,
+      "current": 4507,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-24",
+      "prior": null,
+      "current": 4478,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-24",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-24",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-24",
+      "prior": null,
+      "current": 753,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-24",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-24",
+      "prior": null,
+      "current": 24849,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 10343,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-24",
+      "prior": null,
+      "current": 778,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-24",
+      "prior": null,
+      "current": 164,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 411,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-24",
+      "prior": null,
+      "current": 9922,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-24",
+      "prior": null,
+      "current": 967,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-24",
+      "prior": null,
+      "current": 79,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 8947,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 10188,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-24",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-24",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-25",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-25",
+      "prior": null,
+      "current": 301,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-25",
+      "prior": null,
+      "current": 62,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-25",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-25",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-25",
+      "prior": null,
+      "current": 10058,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-25",
+      "prior": null,
+      "current": 328,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-25",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 76,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-25",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-25",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-25",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-25",
+      "prior": null,
+      "current": 13753,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-25",
+      "prior": null,
+      "current": 21343,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 22363,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-25",
+      "prior": null,
+      "current": 9900,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-25",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-25",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-25",
+      "prior": null,
+      "current": 4158,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-25",
+      "prior": null,
+      "current": 4125,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-25",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-25",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-25",
+      "prior": null,
+      "current": 828,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-25",
+      "prior": null,
+      "current": 49,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-25",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-25",
+      "prior": null,
+      "current": 39152,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 27698,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-25",
+      "prior": null,
+      "current": 733,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-25",
+      "prior": null,
+      "current": 145,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 544,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-25",
+      "prior": null,
+      "current": 27357,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-25",
+      "prior": null,
+      "current": 889,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-25",
+      "prior": null,
+      "current": 167,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 26439,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 10770,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-26",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-26",
+      "prior": null,
+      "current": 292,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-26",
+      "prior": null,
+      "current": 292,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-26",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-26",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-26",
+      "prior": null,
+      "current": 9879,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-26",
+      "prior": null,
+      "current": 298,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-26",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 61,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-26",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-26",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-26",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-26",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-26",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-26",
+      "prior": null,
+      "current": 11052,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-26",
+      "prior": null,
+      "current": 25218,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 26524,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-26",
+      "prior": null,
+      "current": 13531,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-26",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-26",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-26",
+      "prior": null,
+      "current": 4514,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-26",
+      "prior": null,
+      "current": 4448,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-26",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-26",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-26",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-26",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-26",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-26",
+      "prior": null,
+      "current": 484,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-26",
+      "prior": null,
+      "current": 34,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-26",
+      "prior": null,
+      "current": 34671,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 24204,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-26",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-26",
+      "prior": null,
+      "current": 738,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-26",
+      "prior": null,
+      "current": 153,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 584,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-26",
+      "prior": null,
+      "current": 23968,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-26",
+      "prior": null,
+      "current": 1036,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-26",
+      "prior": null,
+      "current": 48,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 23025,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 11829,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-26",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-26",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-27",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-27",
+      "prior": null,
+      "current": 358,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-27",
+      "prior": null,
+      "current": 30,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-27",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-27",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-27",
+      "prior": null,
+      "current": 9096,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-27",
+      "prior": null,
+      "current": 333,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-27",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 122,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-27",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-27",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-27",
+      "prior": null,
+      "current": 11014,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-27",
+      "prior": null,
+      "current": 22163,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 23283,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-27",
+      "prior": null,
+      "current": 10881,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-27",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-27",
+      "prior": null,
+      "current": 4199,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-27",
+      "prior": null,
+      "current": 4157,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-27",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-27",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-27",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-27",
+      "prior": null,
+      "current": 576,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-27",
+      "prior": null,
+      "current": 33,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-27",
+      "prior": null,
+      "current": 21028,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 11041,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-27",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-27",
+      "prior": null,
+      "current": 658,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-27",
+      "prior": null,
+      "current": 117,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 241,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-27",
+      "prior": null,
+      "current": 12325,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-27",
+      "prior": null,
+      "current": 1039,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-27",
+      "prior": null,
+      "current": 69,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 9932,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 12583,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-27",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-28",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-28",
+      "prior": null,
+      "current": 220,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-28",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-28",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-28",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-28",
+      "prior": null,
+      "current": 7772,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-28",
+      "prior": null,
+      "current": 522,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-28",
+      "prior": null,
+      "current": 39,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 56,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-28",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-28",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-28",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-28",
+      "prior": null,
+      "current": 6756,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-28",
+      "prior": null,
+      "current": 18628,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 19528,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-28",
+      "prior": null,
+      "current": 9472,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-28",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-28",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-28",
+      "prior": null,
+      "current": 3622,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-28",
+      "prior": null,
+      "current": 3570,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-28",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-28",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-28",
+      "prior": null,
+      "current": 412,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-28",
+      "prior": null,
+      "current": 83,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-28",
+      "prior": null,
+      "current": 19259,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 10963,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-28",
+      "prior": null,
+      "current": 619,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-28",
+      "prior": null,
+      "current": 83,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-28",
+      "prior": null,
+      "current": 186,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-28",
+      "prior": null,
+      "current": 11165,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-28",
+      "prior": null,
+      "current": 809,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-28",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 9872,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 12221,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-28",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|dream-machine|downloads|2026-11-29",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|dspy.ts|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|flow-nexus|downloads|2026-11-29",
+      "prior": null,
+      "current": 196,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|goalie|downloads|2026-11-29",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|homecore|downloads|2026-11-29",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|lean-agentic|downloads|2026-11-29",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|llm-stream-reformat|downloads|2026-11-29",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|metaharness|downloads|2026-11-29",
+      "prior": null,
+      "current": 6666,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|midstreamer|downloads|2026-11-29",
+      "prior": null,
+      "current": 192,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|neural-trader|downloads|2026-11-29",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|prime-radiant-advanced-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 38,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-integration|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|psycho-symbolic-reasoner|downloads|2026-11-29",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|qudag|downloads|2026-11-29",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|radio-moe|downloads|2026-11-29",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|readme-proof|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|research-swarm|downloads|2026-11-29",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|rucelium-harness|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruflo|downloads|2026-11-29",
+      "prior": null,
+      "current": 7457,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruflo-graph-intelligence|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|rulake-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|rupixel|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann|downloads|2026-11-29",
+      "prior": null,
+      "current": 15644,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 16529,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp|downloads|2026-11-29",
+      "prior": null,
+      "current": 7364,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-cloudflare|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-huggingface|downloads|2026-11-29",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-invariants|downloads|2026-11-29",
+      "prior": null,
+      "current": 3143,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-lifecycle|downloads|2026-11-29",
+      "prior": null,
+      "current": 3098,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-loop|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-registry|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-ruos|downloads|2026-11-29",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-search|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-fann-wsp-swarm|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruv-swarm|downloads|2026-11-29",
+      "prior": null,
+      "current": 316,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvbot|downloads|2026-11-29",
+      "prior": null,
+      "current": 36,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvdrone|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector|downloads|2026-11-29",
+      "prior": null,
+      "current": 14985,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-attention-unified-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-attention-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 7867,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core|downloads|2026-11-29",
+      "prior": null,
+      "current": 20,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-arm64|downloads|2026-11-29",
+      "prior": null,
+      "current": 555,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core-darwin-x64|downloads|2026-11-29",
+      "prior": null,
+      "current": 87,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-arm64-gnu|downloads|2026-11-29",
+      "prior": null,
+      "current": 151,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core-linux-x64-gnu|downloads|2026-11-29",
+      "prior": null,
+      "current": 7852,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-core-win32-x64-msvc|downloads|2026-11-29",
+      "prior": null,
+      "current": 674,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-extensions|downloads|2026-11-29",
+      "prior": null,
+      "current": 90,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-gnn-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-graph-transformer-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 7134,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-math-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-mragent|downloads|2026-11-29",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-onnx-embeddings-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 10901,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-sona|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvector-wasm|downloads|2026-11-29",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvi|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvllm-esp32|downloads|2026-11-29",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json"
+    }
+  ],
+  "definition": "Daily keyed upserts; old observations remain in prior dated snapshots. No overlapping totals added."
+}

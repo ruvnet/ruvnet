@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-01T13:53:15.562650+00:00",
+  "scope": "Public package weave source reconciliation and bounded runtime health",
+  "baseline": {
+    "repository_commit": "127eb6f1700c395d8cf0b42135eb8720b1dd85ce",
+    "pr_30": {
+      "state": "MERGED",
+      "head": "9b520431761fb87f985100897e3fb3f4aae9f279"
+    },
+    "policy_sha256": "d075d503f6f63ae18d0e7b3e2f7ca1167a8a55dd282dbbd725608b37639cad19",
+    "manifest_source_sha256": "41c5f476421c289a3be08cc801509cc4c58dc0b04ea58d29d5a72b0c595047d9"
+  },
+  "frozen_intent": "Inspect original pilot sources and reconcile prior queue evidence before any proposed integration; no new dependency without a missing exercised path.",
+  "intent_reference": "Daily public metrics task, static review only",
+  "expected_observable_result": "Deduplicated source-bound equivalent integration finding or recorded missing prerequisite, without runtime or adoption claims",
+  "actual_result": {
+    "planner_exit_code": 0,
+    "inventory_packages": 431,
+    "inventory_observed_at": "2026-12-01T13:52:28.025389Z",
+    "graph_packages": 410,
+    "inventory_without_graph_count": 21,
+    "manifest_overlay_observed_at": "2026-11-10T21:40:55.951785+00:00",
+    "planner_replay": "Read only reconciliation of dated recipe and lock evidence, not fresh recipe execution",
+    "fresh_source_manifests": 3,
+    "fresh_published_registry_manifests": 5,
+    "source_scope": "GitHub source manifests only; no npm publication readback by this lane",
+    "finding": "The proposed KGE link prediction demo already exists: documented CLI dispatches to source that trains a toy graph and predicts withheld facts. No duplicate dependency or recipe is needed.",
+    "prior_same_demo_blob_receipts": [
+      "data/snapshots/2026-11-29/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-27/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-20/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-19/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-21/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-30/kge-pilot-source-review.json",
+      "data/snapshots/2026-11-28/kge-pilot-source-review.json"
+    ],
+    "install_executed": false,
+    "new_dependency_edges": 0,
+    "learning_gain": null,
+    "external_adoption_count": null,
+    "candidate_states": {
+      "rvf-memory-v1": "observed_pass_review_ready",
+      "native-routing-v1": "observed_pass_review_ready",
+      "darwin-screening-v1": "ready_to_test"
+    },
+    "next_candidate": "darwin-screening-v1",
+    "next_candidate_gate": "Blocked pending frozen evaluator, verified fallback and reviewed exact pins; latest Darwin 0.16.0 declares ruv-fann 0.1.2, latest ruv-fann 0.3.0 is outside that exact peer"
+  },
+  "platform_execution": {
+    "linux": "unknown for a fresh recipe execution",
+    "macos": "unknown",
+    "windows": "unknown",
+    "wasm": "unknown"
+  },
+  "outcome": "Current source and manifest evidence reconciled; unchanged candidate gate; no new experiment dispatched",
+  "health": {
+    "preferred_control_executor": "stopped per current fleet status; original metrics host verified",
+    "original_metrics_host": "executor85050dc77130e8 verified shell completion",
+    "required_checks_pass": null,
+    "billing_usd": null,
+    "scheduled_reliability_verified": false
+  },
+  "findings": [
+    {
+      "kind": "equivalent_integration_source",
+      "finding": "The proposed KGE link prediction demo already exists: documented CLI dispatches to source that trains a toy graph and predicts withheld facts. No duplicate dependency or recipe is needed.",
+      "same_blob_prior_receipts": [
+        "data/snapshots/2026-11-29/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-27/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-20/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-19/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-21/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-30/kge-pilot-source-review.json",
+        "data/snapshots/2026-11-28/kge-pilot-source-review.json"
+      ]
+    }
+  ],
+  "workload_receipt_adapter": {
+    "used": false,
+    "reason": "Exact adapter availability not verified on unavailable preferred executor; ordinary structured receipt retained"
+  },
+  "evidence": {
+    "pilot-source-manifests.json": {
+      "file": "pilot-source-manifests.json",
+      "sha256": "e73d28064b84fcab7252b6beef1ae5c090b42a72f2ed09842f4c44a9f5696a1e"
+    },
+    "kge-pilot-source-review.json": {
+      "file": "kge-pilot-source-review.json",
+      "sha256": "43ddb8cc83cf46eed16ff177ad92439700c8f1963f764131ff405a6f36077030"
+    },
+    "package-weave-plan.json": {
+      "file": "package-weave-plan.json",
+      "sha256": "0e7856c795d4563b995dbe61c1754a6706f24067055ddf25eec6ae0702071e48"
+    },
+    "darwin-candidate-review.json": {
+      "file": "darwin-candidate-review.json",
+      "sha256": "00627c8bfe425a445b4f56f89953e03a97167cb8691ec3909bd5cf50040ea1db"
+    },
+    "adoption-observation.json": {
+      "file": "adoption-observation.json",
+      "sha256": "ded2fa8fd96ef718b1cb466711089ee25b3c74a4b8d9847879f347c6a2619dae"
+    }
+  },
+  "candidate_review": {
+    "schema_version": 1,
+    "candidate": "darwin-screening-v1",
+    "baseline_policy_sha256": "d075d503f6f63ae18d0e7b3e2f7ca1167a8a55dd282dbbd725608b37639cad19",
+    "frozen_pins": {
+      "@metaharness/darwin": "0.14.0",
+      "ruv-fann": "0.1.2"
+    },
+    "expected_observable_result": [
+      "surrogate-active",
+      "equal-evaluation-budget",
+      "held-out-quality",
+      "fallback"
+    ],
+    "reviewed_at": "2026-12-01T13:52:47.434032Z",
+    "actual_result": {
+      "latest_darwin": "0.16.0",
+      "latest_ruv_fann": "0.3.0",
+      "declared_ruv_fann_peer": "0.1.2",
+      "latest_pair_semver_compatible": false,
+      "existing_pinned_recipe": false,
+      "held_out_evaluator": null,
+      "fallback_verified": null,
+      "linux": null,
+      "macos": null,
+      "windows": null,
+      "wasm": null,
+      "install_time_change": null,
+      "install_size_change": null,
+      "external_adopters": null
+    },
+    "evidence": {
+      "registry_snapshot": "npm-new-manifests.json",
+      "policy": "data/npm-distribution/weave-policy.json",
+      "manifest_receipts": {
+        "@metaharness/darwin": {
+          "source": "https://registry.npmjs.org/%40metaharness%2Fdarwin",
+          "retrieved_at": "2026-12-01T13:52:45.073820Z",
+          "response_sha256": "874ca3b1d491c82d100610e73874690bcfa9c94948845dd5680e74d07744f958",
+          "declared_total": null,
+          "returned_rows": 0
+        },
+        "ruv-fann": {
+          "source": "https://registry.npmjs.org/ruv-fann",
+          "retrieved_at": "2026-12-01T13:52:47.433947Z",
+          "response_sha256": "9d699fe73524a4360e33e1f1069e0f1c543ee2f857f3207e8ae34d4e5c2230e8",
+          "declared_total": null,
+          "returned_rows": 0
+        }
+      },
+      "manifest_digests": {
+        "@metaharness/darwin": "d58fee701b906418158c99c82e58f408f1afcd7ca707c91fe1c0cedf36230c3d",
+        "ruv-fann": "85795fd843cbf45ad2657b75419dbe76d099bc1b8e0ee9ea8fbcdc722a2bdfb7"
+      },
+      "unchanged_from_prior": true,
+      "prior_candidate_review": "data/snapshots/2026-11-30/darwin-candidate-review.json"
+    },
+    "outcome": "prior candidate gate unchanged; no duplicate speculative experiment; frozen evaluator and fallback absent",
+    "new_execution": false,
+    "rollback": "No package or dependency change made"
+  },
+  "adoption_observation": {
+    "schema_version": 1,
+    "scope": "Bounded public indexed direct-import discovery for three original pilot pairs; candidates are not adoption claims",
+    "window_start": "2026-10-31",
+    "window_end": "2026-11-29",
+    "target_distinct_external_adopters": 10,
+    "collection_limit": "One result page, up to 5 indexed files per pilot; no complete search claim",
+    "queries": [
+      {
+        "candidate": "rvf-memory-v1",
+        "query": "\"@metaharness/kernel\" \"@ruvector/rvf\" in:file is:public",
+        "source": "https://api.github.com/search/code?q=%22%40metaharness%2Fkernel%22%20%22%40ruvector%2Frvf%22%20in%3Afile%20is%3Apublic&per_page=5",
+        "retrieved_at": "2026-11-30T13:40:33.860385+00:00",
+        "status": 200,
+        "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+        "rate_headers": {
+          "x-ratelimit-limit": "10",
+          "x-ratelimit-remaining": "9",
+          "x-ratelimit-reset": "1796046094",
+          "x-ratelimit-resource": "code_search",
+          "x-ratelimit-used": "1"
+        },
+        "indexed_total": 0,
+        "incomplete_results": false,
+        "public_candidates": [],
+        "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+      },
+      {
+        "candidate": "native-routing-v1",
+        "query": "\"@metaharness/router\" \"@ruvector/tiny-dancer\" in:file is:public",
+        "source": "https://api.github.com/search/code?q=%22%40metaharness%2Frouter%22%20%22%40ruvector%2Ftiny-dancer%22%20in%3Afile%20is%3Apublic&per_page=5",
+        "retrieved_at": "2026-11-30T13:40:35.170597+00:00",
+        "status": 200,
+        "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+        "rate_headers": {
+          "x-ratelimit-limit": "10",
+          "x-ratelimit-remaining": "8",
+          "x-ratelimit-reset": "1796046094",
+          "x-ratelimit-resource": "code_search",
+          "x-ratelimit-used": "2"
+        },
+        "indexed_total": 0,
+        "incomplete_results": false,
+        "public_candidates": [],
+        "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+      },
+      {
+        "candidate": "darwin-screening-v1",
+        "query": "\"@metaharness/darwin\" \"ruv-fann\" in:file is:public",
+        "source": "https://api.github.com/search/code?q=%22%40metaharness%2Fdarwin%22%20%22ruv-fann%22%20in%3Afile%20is%3Apublic&per_page=5",
+        "retrieved_at": "2026-11-30T13:40:35.625871+00:00",
+        "status": 200,
+        "response_sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+        "rate_headers": {
+          "x-ratelimit-limit": "10",
+          "x-ratelimit-remaining": "7",
+          "x-ratelimit-reset": "1796046094",
+          "x-ratelimit-resource": "code_search",
+          "x-ratelimit-used": "3"
+        },
+        "indexed_total": 0,
+        "incomplete_results": false,
+        "public_candidates": [],
+        "outcome": "Unverified indexed candidates only; no direct-use or recent-date claim"
+      }
+    ],
+    "verified_external_adopters": null,
+    "retrieved_at": "2026-11-30T13:40:36.115856+00:00",
+    "outcome": "No verified distinct adopter total; index results require independent direct-import and recent-date evidence"
+  }
+}
