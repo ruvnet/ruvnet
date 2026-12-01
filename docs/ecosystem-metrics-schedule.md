@@ -38,3 +38,7 @@ Reconcile verified caches, existing collectors, provider leases, persistent cool
 Npm download requests use one sequential stream with at least 30 seconds between requests across the task and its worker; disable hidden retries, pools and bursts. On HTTP 429 stop immediately, persist headers and state, and honor the later of Retry-After or a 15 minute minimum cooldown. Subsequent 429 minimums are 30 then 60 minutes; after three responses pause that provider. A new run must not reset cooldowns. Never rotate hosts, routes, accounts or credentials to evade limits.
 
 GitHub and crates.io obey their observed headers and bounded backoff. A definitive 404 stays unavailable, never zero. Background work needs exclusive ownership, durable checkpoints and a bounded lifetime on the existing host. Replayed caches must cause no provider calls or double counting. Incomplete eligible coverage keeps full totals and growth null.
+
+## November 29 completeness target
+
+Keep the npm download backfill fixed at November 29, 2026 UTC and its 430 eligible packages until all counts reconcile. Resume only missing package ranges on the original host, within the existing lease, cooldown and budget. Replay the same cached observations without network requests and require the same total before publishing this day as complete. Refresh independent providers normally and preserve missing later dates as unknown. Once this target closes, resume normal rolling collection.

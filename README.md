@@ -194,25 +194,25 @@ The dashboard above is generated from this repository's published JSON. Download
 <!-- github-public-metrics:start -->
 ## GitHub reach
 
-Public GitHub API snapshot verified **November 30, 2026 UTC**. [Captured inventory](data/snapshots/2026-11-30/github-inventory.json).
+Public GitHub API snapshot verified **December 1, 2026 UTC**. [Captured inventory](data/snapshots/2026-12-01/github-inventory.json).
 
 | Measure | Verified value |
 | --- | ---: |
-| Followers | 12,674 |
-| Public repositories | 235 |
-| Owned public nonfork repositories | 208 |
+| Followers | 12,707 |
+| Public repositories | 236 |
+| Owned public nonfork repositories | 209 |
 | Public repositories that are forks | 27 |
-| Stars across owned public nonfork repositories | 205,648 |
-| Aggregate downstream forks of owned nonfork repositories | 27,202 |
+| Stars across owned public nonfork repositories | 205,853 |
+| Aggregate downstream forks of owned nonfork repositories | 27,290 |
 
 ### Flagship repository traction
 
 | Project | Stars | Forks | Subscribers |
 | --- | ---: | ---: | ---: |
-| [RuView](https://github.com/ruvnet/RuView) | 105,589 | 13,739 | 913 |
-| [ruflo](https://github.com/ruvnet/ruflo) | 82,690 | 9,738 | 482 |
-| [RuVector](https://github.com/ruvnet/RuVector) | 4,724 | 633 | 35 |
-| [metaharness](https://github.com/ruvnet/metaharness) | 767 | 102 | 3 |
+| [RuView](https://github.com/ruvnet/RuView) | 105,743 | 13,812 | 914 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 82,734 | 9,749 | 481 |
+| [RuVector](https://github.com/ruvnet/RuVector) | 4,727 | 633 | 35 |
+| [metaharness](https://github.com/ruvnet/metaharness) | 767 | 104 | 3 |
 | [rvm](https://github.com/ruvnet/rvm) | 156 | 38 | 0 |
 
 RuView and Ruflo account for **91.6% of owned public nonfork stars** and **86.3% of downstream forks**.
@@ -221,17 +221,17 @@ RuView and Ruflo account for **91.6% of owned public nonfork stars** and **86.3%
 <!-- recently-shipped:start -->
 ## Recently shipped
 
-Public nonfork repositories created in the 28 days through 2026-11-30 UTC.
+Public nonfork repositories created in the 28 days through 2026-12-01 UTC.
 
+* [ARTiifacts](https://github.com/ruvnet/ARTiifacts) (2026-11-30)
 * [rufield-sleep](https://github.com/ruvnet/rufield-sleep) (2026-11-18)
 * [bmssp](https://github.com/ruvnet/bmssp) (2026-11-11)
 * [mouse-swarm](https://github.com/ruvnet/mouse-swarm) (2026-11-07)
 * [aether](https://github.com/ruvnet/aether) (2026-11-05)
-* [ruvllm](https://github.com/ruvnet/ruvllm) (2026-11-03)
 
-**npm:** 29 newly listed since 2026-11-03 (inventory 2026-11-30): [@agentic-robotics/darwin-arm64](https://www.npmjs.com/package/@agentic-robotics/darwin-arm64), [@agentic-robotics/darwin-x64](https://www.npmjs.com/package/@agentic-robotics/darwin-x64), [@agentic-robotics/linux-arm64-gnu](https://www.npmjs.com/package/@agentic-robotics/linux-arm64-gnu), [@metaharness/artex-defense](https://www.npmjs.com/package/@metaharness/artex-defense), [@metaharness/autogenous](https://www.npmjs.com/package/@metaharness/autogenous), [@qudag/napi-core-linux-arm64-gnu](https://www.npmjs.com/package/@qudag/napi-core-linux-arm64-gnu), [@qudag/napi-core-linux-x64-gnu](https://www.npmjs.com/package/@qudag/napi-core-linux-x64-gnu), [@ruvector/all](https://www.npmjs.com/package/@ruvector/all) (plus 21 more).
+**npm:** 30 newly listed since 2026-11-04 (inventory 2026-12-01): [@agentic-robotics/darwin-arm64](https://www.npmjs.com/package/@agentic-robotics/darwin-arm64), [@agentic-robotics/darwin-x64](https://www.npmjs.com/package/@agentic-robotics/darwin-x64), [@agentic-robotics/linux-arm64-gnu](https://www.npmjs.com/package/@agentic-robotics/linux-arm64-gnu), [@claude-flow/phone-host](https://www.npmjs.com/package/@claude-flow/phone-host), [@metaharness/artex-defense](https://www.npmjs.com/package/@metaharness/artex-defense), [@metaharness/autogenous](https://www.npmjs.com/package/@metaharness/autogenous), [@qudag/napi-core-linux-arm64-gnu](https://www.npmjs.com/package/@qudag/napi-core-linux-arm64-gnu), [@qudag/napi-core-linux-x64-gnu](https://www.npmjs.com/package/@qudag/napi-core-linux-x64-gnu) (plus 22 more).
 
-**crates.io:** 12 newly listed since 2026-11-03 (inventory 2026-11-30): [emergent-time-wasm](https://crates.io/crates/emergent-time-wasm), [latentmesh-memorilla](https://crates.io/crates/latentmesh-memorilla), [neuro-divergent-data](https://crates.io/crates/neuro-divergent-data), [opencv-sys](https://crates.io/crates/opencv-sys), [ruv-fann-candle](https://crates.io/crates/ruv-fann-candle), [ruv-fann-wsp-tensor](https://crates.io/crates/ruv-fann-wsp-tensor), [ruv-swarm-benchmarking](https://crates.io/crates/ruv-swarm-benchmarking), [ruv-swarm-wasm-unified](https://crates.io/crates/ruv-swarm-wasm-unified) (plus 4 more).
+**crates.io:** 12 newly listed since 2026-11-04 (inventory 2026-12-01): [emergent-time-wasm](https://crates.io/crates/emergent-time-wasm), [latentmesh-memorilla](https://crates.io/crates/latentmesh-memorilla), [neuro-divergent-data](https://crates.io/crates/neuro-divergent-data), [opencv-sys](https://crates.io/crates/opencv-sys), [ruv-fann-candle](https://crates.io/crates/ruv-fann-candle), [ruv-fann-wsp-tensor](https://crates.io/crates/ruv-fann-wsp-tensor), [ruv-swarm-benchmarking](https://crates.io/crates/ruv-swarm-benchmarking), [ruv-swarm-wasm-unified](https://crates.io/crates/ruv-swarm-wasm-unified) (plus 4 more).
 
 <!-- recently-shipped:end -->
 
@@ -240,7 +240,7 @@ Public nonfork repositories created in the 28 days through 2026-11-30 UTC.
 <!-- latest-independent-npm-day:start -->
 ### Latest verified npm day
 
-**937,157 download events on 2026-11-17 UTC**, across all 429 eligible packages. The 2026-11-29 collection is partial with 14 of 430 packages observed: [at least 5,416 download events](data/snapshots/2026-11-30/npm-reconciled-2026-11-29.json). [Complete day evidence](data/snapshots/2026-11-30/npm-reconciled-2026-11-17.json) · [Coverage and ecosystem report](docs/ecosystem-metrics.md). Downloads include CI and transitive installs; they do not measure unique users.
+**937,157 download events on 2026-11-17 UTC**, across all 429 eligible packages. The 2026-11-29 collection is partial with 70 of 430 packages observed: [at least 116,592 download events](data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json). [Complete day evidence](data/snapshots/2026-12-01/npm-reconciled-2026-11-17.json) · [Coverage and ecosystem report](docs/ecosystem-metrics.md). Downloads include CI and transitive installs; they do not measure unique users.
 <!-- latest-independent-npm-day:end -->
 
 
@@ -249,15 +249,15 @@ Public nonfork repositories created in the 28 days through 2026-11-30 UTC.
 
 | Measure | Verified value | Evidence date |
 | --- | ---: | --- |
-| Published registry and Hugging Face artifacts | at least 961 | Mixed dates below |
-| Known npm packages listing `ruvnet` as maintainer | at least 430 | 2026-11-30 UTC |
+| Published registry and Hugging Face artifacts | at least 962 | Mixed dates below |
+| Known npm packages listing `ruvnet` as maintainer | at least 431 | 2026-12-01 UTC |
 | npm downloads, rolling 365 days (2025-11-16 through 2026-11-15) | 120,481,568 | 2026-11-16; 429 package cohort |
-| Rust crates owned by `ruvnet` | 501 | 2026-11-30 UTC |
-| Cumulative Rust crate downloads (verified 2026-11-30) | 2,328,171 | 2026-11-30 UTC |
+| Rust crates owned by `ruvnet` | 501 | 2026-12-01 UTC |
+| Cumulative Rust crate downloads (verified 2026-12-01) | 2,331,529 | 2026-12-01 UTC |
 | Ownership verified PyPI packages | 8 | July 12, 2026; historical |
 | Hugging Face models, spaces, and datasets | 22 | July 12, 2026; historical |
 
-The current npm inventory contains **430 packages**. Download evidence retains its **2026-11-16** verification date and **429 package cohort**. The newer download refresh was unavailable; no extrapolation is applied. [Registry evidence](data/registry-stats.json) records both populations. The artifact total combines current npm and crates counts with the 30 historically verified PyPI and Hugging Face artifacts.
+The current npm inventory contains **431 packages**. Download evidence retains its **2026-11-16** verification date and **429 package cohort**. The newer download refresh was unavailable; no extrapolation is applied. [Registry evidence](data/registry-stats.json) records both populations. The artifact total combines current npm and crates counts with the 30 historically verified PyPI and Hugging Face artifacts.
 
 Package downloads include CI, reinstallations and platform packages. They do not establish unique users. The [weekly refresh](.github/workflows/refresh-registry-metrics.yml) updates these measurements from official APIs.
 <!-- package-public-metrics:end -->
@@ -298,9 +298,9 @@ The curve sums measured monthly downloads on a linear scale. The final month is 
 <!-- registry-download-chart:end -->
 
 <!-- registry-reporting-status:start -->
-**Reporting coverage, 2026-11-16 UTC:** These npm figures are observed lower bounds across the 429-package collected cohort (429 of 430 inventory packages). The latest positive day in this range receipt is **2026-11-15**, with **22,800 download events**. This is a completed UTC calendar day, not a rolling 24-hour count. The collected daily responses contain 8 internal all zero cohort days (2026-09-07, 2026-09-08, 2026-09-15, 2026-10-06, 2026-10-14, 2026-10-15, 2026-10-19, 2026-10-20); these may be reporting gaps. No trailing all zero days were excluded. No missing downloads are estimated. [Package range evidence](data/snapshots/2026-11-16/npm-downloads.json).
+**Reporting coverage, 2026-11-16 UTC:** These npm figures are observed lower bounds across the 429-package collected cohort (429 of 431 inventory packages). The latest positive day in this range receipt is **2026-11-15**, with **22,800 download events**. This is a completed UTC calendar day, not a rolling 24-hour count. The collected daily responses contain 8 internal all zero cohort days (2026-09-07, 2026-09-08, 2026-09-15, 2026-10-06, 2026-10-14, 2026-10-15, 2026-10-19, 2026-10-20); these may be reporting gaps. No trailing all zero days were excluded. No missing downloads are estimated. [Package range evidence](data/snapshots/2026-11-16/npm-downloads.json).
 
-The latest complete npm day is **2026-11-17 UTC: 937,157 downloads** across 429 eligible packages. For **2026-11-29 UTC**, 14 of 430 packages account for **at least 5,416 downloads**. [Daily evidence](data/snapshots/2026-11-30/npm-reconciled-2026-11-29.json).
+The latest complete npm day is **2026-11-17 UTC: 937,157 downloads** across 429 eligible packages. For **2026-11-29 UTC**, 70 of 430 packages account for **at least 116,592 downloads**. [Daily evidence](data/snapshots/2026-12-01/npm-reconciled-2026-11-29.json).
 <!-- registry-reporting-status:end -->
 
 ![An ecosystem in motion](assets/ruvnet/evolution.svg)
