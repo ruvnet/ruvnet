@@ -1,0 +1,19 @@
+{
+  "definition": "Calendar month UTC, observed package download events. Inventory as of December 2; exclusions require dated creation evidence. Missing observations are unknown.",
+  "source": "data/ecosystem-daily-ledger.json",
+  "months": {
+    "10": {
+      "observed": 16222500,
+      "covered": 10490,
+      "expected": 13299,
+      "full_total": null
+    },
+    "11": {
+      "observed": 22050461,
+      "covered": 10644,
+      "expected": 12884,
+      "full_total": null
+    }
+  },
+  "full_growth": null
+}

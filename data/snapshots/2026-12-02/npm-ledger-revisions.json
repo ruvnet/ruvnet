@@ -1,0 +1,3462 @@
+{
+  "retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+  "revisions": [
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-18",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-18",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-18",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-18",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-18",
+      "prior": null,
+      "current": 212,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-18",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-18",
+      "prior": null,
+      "current": 45,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-18",
+      "prior": null,
+      "current": 35,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-18",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-18",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-18",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-19",
+      "prior": null,
+      "current": 295,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-19",
+      "prior": null,
+      "current": 27,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-19",
+      "prior": null,
+      "current": 1774,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-19",
+      "prior": null,
+      "current": 18844,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-19",
+      "prior": null,
+      "current": 20657,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-19",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-19",
+      "prior": null,
+      "current": 79,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-19",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-19",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-19",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-19",
+      "prior": null,
+      "current": 4675,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-19",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-19",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-19",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-19",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-19",
+      "prior": null,
+      "current": 71,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-19",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-19",
+      "prior": null,
+      "current": 38,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-19",
+      "prior": null,
+      "current": 34,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-19",
+      "prior": null,
+      "current": 15111,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-19",
+      "prior": null,
+      "current": 18633,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-19",
+      "prior": null,
+      "current": 111,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-19",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-19",
+      "prior": null,
+      "current": 647,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-19",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-19",
+      "prior": null,
+      "current": 73,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-19",
+      "prior": null,
+      "current": 72,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-19",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-19",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-19",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-19",
+      "prior": null,
+      "current": 290,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-19",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-19",
+      "prior": null,
+      "current": 59,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-19",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-19",
+      "prior": null,
+      "current": 72,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-19",
+      "prior": null,
+      "current": 57,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-19",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-19",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-19",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-19.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-20",
+      "prior": null,
+      "current": 212,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-20",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-20",
+      "prior": null,
+      "current": 1102,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-20",
+      "prior": null,
+      "current": 11062,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-20",
+      "prior": null,
+      "current": 12788,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-20",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-20",
+      "prior": null,
+      "current": 51,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-20",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-20",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-20",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-20",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-20",
+      "prior": null,
+      "current": 3039,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-20",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-20",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-20",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-20",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-20",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-20",
+      "prior": null,
+      "current": 38,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-20",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-20",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-20",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-20",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-20",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-20",
+      "prior": null,
+      "current": 8549,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-20",
+      "prior": null,
+      "current": 10939,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-20",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-20",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-20",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-20",
+      "prior": null,
+      "current": 1083,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-20",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-20",
+      "prior": null,
+      "current": 20,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-20",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-20",
+      "prior": null,
+      "current": 248,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-20",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-20",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-20",
+      "prior": null,
+      "current": 33,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-20",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-20",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-20",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-20",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-20",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-20.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-21",
+      "prior": null,
+      "current": 145,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-21",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-21",
+      "prior": null,
+      "current": 1134,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-21",
+      "prior": null,
+      "current": 7788,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-21",
+      "prior": null,
+      "current": 7608,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-21",
+      "prior": null,
+      "current": 47,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-21",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-21",
+      "prior": null,
+      "current": 78,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-21",
+      "prior": null,
+      "current": 72,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-21",
+      "prior": null,
+      "current": 2346,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-21",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-21",
+      "prior": null,
+      "current": 83,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-21",
+      "prior": null,
+      "current": 78,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-21",
+      "prior": null,
+      "current": 47,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-21",
+      "prior": null,
+      "current": 75,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-21",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-21",
+      "prior": null,
+      "current": 83,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-21",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-21",
+      "prior": null,
+      "current": 6126,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-21",
+      "prior": null,
+      "current": 7635,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-21",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-21",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-21",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-21",
+      "prior": null,
+      "current": 254,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-21",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-21",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-21",
+      "prior": null,
+      "current": 175,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-21",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-21",
+      "prior": null,
+      "current": 53,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-21",
+      "prior": null,
+      "current": 28,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-21",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-21",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-21",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-21.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-22",
+      "prior": null,
+      "current": 212,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-22",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-22",
+      "prior": null,
+      "current": 1201,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-22",
+      "prior": null,
+      "current": 7689,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-22",
+      "prior": null,
+      "current": 7527,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-22",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-22",
+      "prior": null,
+      "current": 46,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-22",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-22",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-22",
+      "prior": null,
+      "current": 73,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-22",
+      "prior": null,
+      "current": 71,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-22",
+      "prior": null,
+      "current": 2662,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-22",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-22",
+      "prior": null,
+      "current": 78,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-22",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-22",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-22",
+      "prior": null,
+      "current": 73,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-22",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-22",
+      "prior": null,
+      "current": 68,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-22",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-22",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-22",
+      "prior": null,
+      "current": 80,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-22",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-22",
+      "prior": null,
+      "current": 5799,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-22",
+      "prior": null,
+      "current": 7641,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-22",
+      "prior": null,
+      "current": 90,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-22",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-22",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-22",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-22",
+      "prior": null,
+      "current": 1558,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-22",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-22",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-22",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-22",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-22",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-22",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-22",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-22",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-22",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-22",
+      "prior": null,
+      "current": 167,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-22",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-22",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-22",
+      "prior": null,
+      "current": 64,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-22",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-22",
+      "prior": null,
+      "current": 44,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-22",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-22",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-22",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-22",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-22.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-23",
+      "prior": null,
+      "current": 185,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-23",
+      "prior": null,
+      "current": 39,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-23",
+      "prior": null,
+      "current": 1232,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-23",
+      "prior": null,
+      "current": 10892,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-23",
+      "prior": null,
+      "current": 12802,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-23",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-23",
+      "prior": null,
+      "current": 109,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-23",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-23",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-23",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-23",
+      "prior": null,
+      "current": 3337,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-23",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-23",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-23",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-23",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-23",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-23",
+      "prior": null,
+      "current": 50,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-23",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-23",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-23",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-23",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-23",
+      "prior": null,
+      "current": 8520,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-23",
+      "prior": null,
+      "current": 10785,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-23",
+      "prior": null,
+      "current": 21,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-23",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-23",
+      "prior": null,
+      "current": 357,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-23",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-23",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-23",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-23",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-23",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-23",
+      "prior": null,
+      "current": 191,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-23",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-23",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-23",
+      "prior": null,
+      "current": 202,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-23",
+      "prior": null,
+      "current": 130,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-23",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-23",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-23.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-24",
+      "prior": null,
+      "current": 222,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-24",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-24",
+      "prior": null,
+      "current": 1107,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-24",
+      "prior": null,
+      "current": 9611,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-24",
+      "prior": null,
+      "current": 15499,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-24",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-24",
+      "prior": null,
+      "current": 62,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-24",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-24",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-24",
+      "prior": null,
+      "current": 2943,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-24",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-24",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-24",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-24",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-24",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-24",
+      "prior": null,
+      "current": 66,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-24",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-24",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-24",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-24",
+      "prior": null,
+      "current": 34,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-24",
+      "prior": null,
+      "current": 29,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-24",
+      "prior": null,
+      "current": 7407,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-24",
+      "prior": null,
+      "current": 9542,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-24",
+      "prior": null,
+      "current": 30,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-24",
+      "prior": null,
+      "current": 20,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-24",
+      "prior": null,
+      "current": 317,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-24",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-24",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-24",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-24",
+      "prior": null,
+      "current": 284,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-24",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-24",
+      "prior": null,
+      "current": 56,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-24",
+      "prior": null,
+      "current": 31,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-24",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-24",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-24.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-25",
+      "prior": null,
+      "current": 159,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-25",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-25",
+      "prior": null,
+      "current": 1136,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-25",
+      "prior": null,
+      "current": 9066,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-25",
+      "prior": null,
+      "current": 10550,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-25",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-25",
+      "prior": null,
+      "current": 79,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-25",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-25",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-25",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-25",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-25",
+      "prior": null,
+      "current": 3021,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-25",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-25",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-25",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-25",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-25",
+      "prior": null,
+      "current": 17,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-25",
+      "prior": null,
+      "current": 51,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-25",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-25",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-25",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-25",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-25",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-25",
+      "prior": null,
+      "current": 6988,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-25",
+      "prior": null,
+      "current": 9072,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-25",
+      "prior": null,
+      "current": 25,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-25",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-25",
+      "prior": null,
+      "current": 241,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-25",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-25",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-25",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-25",
+      "prior": null,
+      "current": 173,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-25",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-25",
+      "prior": null,
+      "current": 37,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-25",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-25",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-25",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-25",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-25.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-26",
+      "prior": null,
+      "current": 113,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-26",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-26",
+      "prior": null,
+      "current": 1118,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-26",
+      "prior": null,
+      "current": 15045,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-26",
+      "prior": null,
+      "current": 10721,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-26",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-26",
+      "prior": null,
+      "current": 82,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-26",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-26",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-26",
+      "prior": null,
+      "current": 20,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-26",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-26",
+      "prior": null,
+      "current": 2674,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-26",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-26",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-26",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-26",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-26",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-26",
+      "prior": null,
+      "current": 67,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-26",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-26",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-26",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-26",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-26",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-26",
+      "prior": null,
+      "current": 8104,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-26",
+      "prior": null,
+      "current": 15738,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-26",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-26",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-26",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-26",
+      "prior": null,
+      "current": 276,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-26",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-26",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-26",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-26",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-26",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-26",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-26",
+      "prior": null,
+      "current": 116,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-26",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-26",
+      "prior": null,
+      "current": 58,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-26",
+      "prior": null,
+      "current": 44,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-26",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-26",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-26",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-26.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-27",
+      "prior": null,
+      "current": 123,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-27",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-27",
+      "prior": null,
+      "current": 1126,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-27",
+      "prior": null,
+      "current": 13894,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-27",
+      "prior": null,
+      "current": 9882,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-27",
+      "prior": null,
+      "current": 65,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-27",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-27",
+      "prior": null,
+      "current": 2637,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-27",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-27",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-27",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-27",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-27",
+      "prior": null,
+      "current": 41,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-27",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-27",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-27",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-27",
+      "prior": null,
+      "current": 23,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-27",
+      "prior": null,
+      "current": 7410,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-27",
+      "prior": null,
+      "current": 15039,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-27",
+      "prior": null,
+      "current": 19,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-27",
+      "prior": null,
+      "current": 12,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-27",
+      "prior": null,
+      "current": 257,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-27",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-27",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-27",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-27",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-27",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-27",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-27",
+      "prior": null,
+      "current": 215,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-27",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-27",
+      "prior": null,
+      "current": 46,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-27",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-27",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-27",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-27",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-27.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-28",
+      "prior": null,
+      "current": 52,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-28",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-28",
+      "prior": null,
+      "current": 1207,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-28",
+      "prior": null,
+      "current": 10926,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-28",
+      "prior": null,
+      "current": 8846,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-28",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-28",
+      "prior": null,
+      "current": 188,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-28",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-28",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-28",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-28",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-28",
+      "prior": null,
+      "current": 2879,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-28",
+      "prior": null,
+      "current": 16,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-28",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-28",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-28",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-28",
+      "prior": null,
+      "current": 51,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-28",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-28",
+      "prior": null,
+      "current": 18,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-28",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-28",
+      "prior": null,
+      "current": 15,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-28",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-28",
+      "prior": null,
+      "current": 6664,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-28",
+      "prior": null,
+      "current": 11377,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-28",
+      "prior": null,
+      "current": 52,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-28",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-28",
+      "prior": null,
+      "current": 447,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-28",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-28",
+      "prior": null,
+      "current": 118,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-28",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-28",
+      "prior": null,
+      "current": 32,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-28",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-28",
+      "prior": null,
+      "current": 24,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-28",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-28",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-28",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-28",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-28.json"
+    },
+    {
+      "key": "npm|@claude-flow/hooks|downloads|2026-11-29",
+      "prior": null,
+      "current": 91,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/integration|downloads|2026-11-29",
+      "prior": null,
+      "current": 39,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/mcp|downloads|2026-11-29",
+      "prior": null,
+      "current": 963,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/memory|downloads|2026-11-29",
+      "prior": null,
+      "current": 13023,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/neural|downloads|2026-11-29",
+      "prior": null,
+      "current": 7314,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/performance|downloads|2026-11-29",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agent-federation|downloads|2026-11-29",
+      "prior": null,
+      "current": 96,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-agentic-qe|downloads|2026-11-29",
+      "prior": null,
+      "current": 9,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-code-intelligence|downloads|2026-11-29",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-cognitive-kernel|downloads|2026-11-29",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-financial-risk|downloads|2026-11-29",
+      "prior": null,
+      "current": 8,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-gastown-bridge|downloads|2026-11-29",
+      "prior": null,
+      "current": 2286,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-healthcare-clinical|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-hyperbolic-reasoning|downloads|2026-11-29",
+      "prior": null,
+      "current": 35,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-iot-cognitum|downloads|2026-11-29",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-legal-contracts|downloads|2026-11-29",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-neural-coordination|downloads|2026-11-29",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-perf-optimizer|downloads|2026-11-29",
+      "prior": null,
+      "current": 22,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-prime-radiant|downloads|2026-11-29",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-quantum-optimizer|downloads|2026-11-29",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugin-test-intelligence|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/plugins|downloads|2026-11-29",
+      "prior": null,
+      "current": 33,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/providers|downloads|2026-11-29",
+      "prior": null,
+      "current": 26,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/security|downloads|2026-11-29",
+      "prior": null,
+      "current": 5731,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/shared|downloads|2026-11-29",
+      "prior": null,
+      "current": 9650,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/swarm|downloads|2026-11-29",
+      "prior": null,
+      "current": 30,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/teammate-plugin|downloads|2026-11-29",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/testing|downloads|2026-11-29",
+      "prior": null,
+      "current": 14,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@claude-flow/watermark|downloads|2026-11-29",
+      "prior": null,
+      "current": 7,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@cognitum-one/sdk|downloads|2026-11-29",
+      "prior": null,
+      "current": 192,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@cognitum/freetokens|downloads|2026-11-29",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@cognitum/gate|downloads|2026-11-29",
+      "prior": null,
+      "current": 1,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@cognitum/ruos|downloads|2026-11-29",
+      "prior": null,
+      "current": 11,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@dream-machine/compile|downloads|2026-11-29",
+      "prior": null,
+      "current": 3,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@dream-machine/ledger|downloads|2026-11-29",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|@dream-machine/memory|downloads|2026-11-29",
+      "prior": null,
+      "current": 13,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-contracts|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvnet-constellation-telemetry|downloads|2026-11-29",
+      "prior": null,
+      "current": 5,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|ruvneural|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|rvlite|downloads|2026-11-29",
+      "prior": null,
+      "current": 74,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|spiking-neural|downloads|2026-11-29",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|strange-loops|downloads|2026-11-29",
+      "prior": null,
+      "current": 10,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|strange-loops-mcp|downloads|2026-11-29",
+      "prior": null,
+      "current": 2,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|sublinear-time-solver|downloads|2026-11-29",
+      "prior": null,
+      "current": 82,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|symbolic-scribe-harness|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|temporal-lead-solver|downloads|2026-11-29",
+      "prior": null,
+      "current": 33,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|temporal-neural-solver|downloads|2026-11-29",
+      "prior": null,
+      "current": 4,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|vscode-remote-mcp|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|wifi-densepose-sar-harness|downloads|2026-11-29",
+      "prior": null,
+      "current": 0,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    },
+    {
+      "key": "npm|worldgraphs|downloads|2026-11-29",
+      "prior": null,
+      "current": 6,
+      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json"
+    }
+  ],
+  "definition": "Daily keyed upserts; old observations remain in prior dated snapshots. No overlapping totals added."
+}

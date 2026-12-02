@@ -1,0 +1,35 @@
+{
+  "intent": {
+    "scope": "Recheck existing tagged RVF memory recipe on approved Linux host after reconciliation",
+    "expected": "After restart retrieve release-notes, exclude closer draft",
+    "budget": "offline clean npm ci, one run; 90 seconds; no install changes or publishing",
+    "rollback": "isolated temporary folder removed",
+    "pins": {
+      "@metaharness/kernel": "0.1.8",
+      "@ruvector/rvf": "0.4.12"
+    },
+    "hashes": {
+      "package-lock.json": "e6934b032c561db4fa8c497c6c0f56f04e351c817548cf5720bf23c65e808626",
+      "verify.mjs": "bae863fc98e9bee4da0ce4fd6d048a7021d72c8b1d76016c2d76b77d1e993114",
+      "package.json": "e74ac4d8194572f0c165b7f676104afd29f9a3cbc157f06d2b25fe9ed18cc54d"
+    },
+    "issued_at": "2026-12-02T14:01:43.386933+00:00"
+  },
+  "platforms": {
+    "linux": "unknown",
+    "macos": "unknown",
+    "windows": "unknown",
+    "wasm": "unknown"
+  },
+  "adoption": null,
+  "package_publication": false,
+  "default_install_change": false,
+  "offline_clean_install_exit": 1,
+  "status": "blocked",
+  "blocker": "Pinned dependencies unavailable for clean offline install",
+  "error_codes": [
+    "ENOTCACHED"
+  ],
+  "runtime_exercised": false,
+  "retrieved_at": "2026-12-02T14:08:51.647280+00:00"
+}
