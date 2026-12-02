@@ -1,0 +1,149 @@
+{
+  "checked_at": "2026-12-02T14:07:34.123443+00:00",
+  "unique_daily_keys": 55580,
+  "full_assembly_replay_identical_values_and_totals": true,
+  "assembly_replay_provider_calls": 0,
+  "eligible_identity_sets_reconciled": true,
+  "current_utc_day_excluded": true,
+  "missing_totals_null": true,
+  "github_source_replay": "byte identical; zero provider calls",
+  "npm_fixed_start_observed_lower_bound": 130432269,
+  "daily_coverage": {
+    "2026-11-17": {
+      "observed_events": 937157,
+      "covered_packages": 429,
+      "expected_packages": 429,
+      "remaining_packages": 0,
+      "provider_retrieved_at": "2026-11-18T17:20:38.430296+00:00",
+      "full_total": 937157
+    },
+    "2026-11-18": {
+      "observed_events": 823938,
+      "covered_packages": 430,
+      "expected_packages": 430,
+      "remaining_packages": 0,
+      "provider_retrieved_at": "2026-12-01T14:07:16.462718+00:00",
+      "full_total": 823938
+    },
+    "2026-11-19": {
+      "observed_events": 962078,
+      "covered_packages": 414,
+      "expected_packages": 430,
+      "remaining_packages": 16,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-20": {
+      "observed_events": 653912,
+      "covered_packages": 395,
+      "expected_packages": 430,
+      "remaining_packages": 35,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-21": {
+      "observed_events": 410368,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-22": {
+      "observed_events": 441610,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-23": {
+      "observed_events": 617071,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-24": {
+      "observed_events": 579228,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-25": {
+      "observed_events": 940315,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-26": {
+      "observed_events": 889667,
+      "covered_packages": 270,
+      "expected_packages": 430,
+      "remaining_packages": 160,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-27": {
+      "observed_events": 456116,
+      "covered_packages": 206,
+      "expected_packages": 430,
+      "remaining_packages": 224,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-28": {
+      "observed_events": 350323,
+      "covered_packages": 184,
+      "expected_packages": 430,
+      "remaining_packages": 246,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-29": {
+      "observed_events": 156509,
+      "covered_packages": 121,
+      "expected_packages": 430,
+      "remaining_packages": 309,
+      "provider_retrieved_at": "2026-12-02T14:07:27.916687+00:00",
+      "full_total": null
+    },
+    "2026-11-30": {
+      "observed_events": null,
+      "covered_packages": 0,
+      "expected_packages": 431,
+      "remaining_packages": 431,
+      "provider_retrieved_at": null,
+      "full_total": null
+    },
+    "2026-12-01": {
+      "observed_events": null,
+      "covered_packages": 0,
+      "expected_packages": 431,
+      "remaining_packages": 431,
+      "provider_retrieved_at": null,
+      "full_total": null
+    }
+  },
+  "profile_svg": {
+    "dashboard": {
+      "sha256": "05988e0f39a97f7bbdc7f7f86bfab06e17bee1716041e384b6de5e23c9e92778",
+      "npm_headline": "130,432,269",
+      "observed_through": "2026-11-29",
+      "source_watermark": "63423cf81d3fada28ae6e4a741d339f369dfd246393fb9ba09ac8e6ca7d2d569"
+    },
+    "dashboard-mobile": {
+      "sha256": "3b419ae9ee5ccf714172f0e94a77110f02ea048c3eb95e39712958a1afef7723",
+      "npm_headline": "130,432,269",
+      "observed_through": "2026-11-29",
+      "source_watermark": "63423cf81d3fada28ae6e4a741d339f369dfd246393fb9ba09ac8e6ca7d2d569"
+    }
+  },
+  "test_count": 42,
+  "profile_verifier_exit_code": 0
+}

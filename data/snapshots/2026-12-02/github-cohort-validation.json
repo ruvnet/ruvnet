@@ -1,0 +1,79 @@
+{
+  "window": [
+    "2026-11-18",
+    "2026-12-01"
+  ],
+  "snapshot_at": "2026-12-02T13:58:42.497298+00:00",
+  "cohorts": {
+    "all_owned": {
+      "repos": 236,
+      "releases": 2600,
+      "releases_in_window": 34,
+      "asset_downloads": 125649,
+      "open_issues_and_prs": 2607,
+      "clones": {
+        "lower_bound": 585255,
+        "covered": 3285,
+        "expected": 3304,
+        "exact": null
+      },
+      "views": {
+        "lower_bound": 125780,
+        "covered": 3285,
+        "expected": 3304,
+        "exact": null
+      }
+    },
+    "nonfork": {
+      "repos": 209,
+      "releases": 2596,
+      "releases_in_window": 34,
+      "asset_downloads": 125524,
+      "open_issues_and_prs": 2600,
+      "clones": {
+        "lower_bound": 584952,
+        "covered": 2907,
+        "expected": 2926,
+        "exact": null
+      },
+      "views": {
+        "lower_bound": 125663,
+        "covered": 2907,
+        "expected": 2926,
+        "exact": null
+      }
+    }
+  },
+  "inventory_sha256": "524fd650c9d998fc6105900a8141393ffc8c64352dfbf4637b7adb23cf5112e1",
+  "gauge_delta": {
+    "prior_utc": "2026-12-01T13:52:32.272407+00:00",
+    "matched_ids": 236,
+    "added_ids": 0,
+    "removed_ids": 0,
+    "matched_star_delta": 169,
+    "repos_with_increases": 12,
+    "repos_with_decreases": 1,
+    "top_star_gains": [
+      [
+        "RuView",
+        114
+      ],
+      [
+        "ruflo",
+        41
+      ],
+      [
+        "RuVector",
+        5
+      ],
+      [
+        "open-claude-code",
+        2
+      ],
+      [
+        "mouse-swarm",
+        1
+      ]
+    ]
+  }
+}
