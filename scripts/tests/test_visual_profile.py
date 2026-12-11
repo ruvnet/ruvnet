@@ -88,6 +88,14 @@ class VisualProfileTest(unittest.TestCase):
                     verify_downloads(parsed,running)
             finally:visual.ROOT=original
 
+    def test_repository_refresh_preserves_asset_collection_date(self):
+        from profile_downloads import canonical
+        running=json.loads((ROOT/'data/ecosystem-running-totals.json').read_text())
+        running['release_assets'].pop('retained_last_known_at', None)
+        running['release_assets']['verified_at']='2026-12-02T13:58:00Z'
+        running['source_watermark']['github_verified_at']='2026-12-11T13:54:00Z'
+        self.assertEqual(canonical(running)['assets_at'], running['release_assets']['verified_at'])
+
     def test_keyed_revision_is_checked_against_its_source(self):
         from profile_downloads import validate_goal_revision
         running=json.loads((ROOT/'data/ecosystem-running-totals.json').read_text())

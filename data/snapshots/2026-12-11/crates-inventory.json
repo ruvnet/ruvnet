@@ -1,0 +1,2054 @@
+{
+  "retrieved_at": "2026-12-11T13:53:26.810445Z",
+  "source": "https://crates.io/api/v1/crates?user_id=339999",
+  "crates": [
+    {
+      "id": "agentic-jujutsu",
+      "downloads": 423
+    },
+    {
+      "id": "agentic-payments",
+      "downloads": 370
+    },
+    {
+      "id": "agentic-robotics-core",
+      "downloads": 936
+    },
+    {
+      "id": "agentic-robotics-embedded",
+      "downloads": 130
+    },
+    {
+      "id": "agentic-robotics-mcp",
+      "downloads": 123
+    },
+    {
+      "id": "agentic-robotics-node",
+      "downloads": 88
+    },
+    {
+      "id": "agentic-robotics-rt",
+      "downloads": 128
+    },
+    {
+      "id": "aimds-analysis",
+      "downloads": 2328
+    },
+    {
+      "id": "aimds-core",
+      "downloads": 10154
+    },
+    {
+      "id": "aimds-detection",
+      "downloads": 2188
+    },
+    {
+      "id": "aimds-response",
+      "downloads": 2062
+    },
+    {
+      "id": "bit-parallel-search",
+      "downloads": 434
+    },
+    {
+      "id": "bitchat-qudag",
+      "downloads": 530
+    },
+    {
+      "id": "claude-parser",
+      "downloads": 949
+    },
+    {
+      "id": "claude_market",
+      "downloads": 835
+    },
+    {
+      "id": "code-mesh-cli",
+      "downloads": 516
+    },
+    {
+      "id": "code-mesh-core",
+      "downloads": 1360
+    },
+    {
+      "id": "code-mesh-tui",
+      "downloads": 497
+    },
+    {
+      "id": "code-mesh-wasm",
+      "downloads": 467
+    },
+    {
+      "id": "cog-ha-matter",
+      "downloads": 24
+    },
+    {
+      "id": "cog-person-count",
+      "downloads": 25
+    },
+    {
+      "id": "cog-pose-estimation",
+      "downloads": 25
+    },
+    {
+      "id": "cognitum-gate-kernel",
+      "downloads": 67926
+    },
+    {
+      "id": "cognitum-gate-tilezero",
+      "downloads": 26655
+    },
+    {
+      "id": "cognitum-one",
+      "downloads": 144
+    },
+    {
+      "id": "cognitum-rs",
+      "downloads": 30
+    },
+    {
+      "id": "conformal-prediction",
+      "downloads": 530
+    },
+    {
+      "id": "cuda-rust-wasm",
+      "downloads": 2502
+    },
+    {
+      "id": "daa-ai",
+      "downloads": 3253
+    },
+    {
+      "id": "daa-chain",
+      "downloads": 1209
+    },
+    {
+      "id": "daa-cli",
+      "downloads": 927
+    },
+    {
+      "id": "daa-economy",
+      "downloads": 2142
+    },
+    {
+      "id": "daa-orchestrator",
+      "downloads": 1232
+    },
+    {
+      "id": "daa-prime-cli",
+      "downloads": 928
+    },
+    {
+      "id": "daa-prime-coordinator",
+      "downloads": 1200
+    },
+    {
+      "id": "daa-prime-core",
+      "downloads": 2086
+    },
+    {
+      "id": "daa-prime-dht",
+      "downloads": 1834
+    },
+    {
+      "id": "daa-prime-trainer",
+      "downloads": 1560
+    },
+    {
+      "id": "daa-rules",
+      "downloads": 3108
+    },
+    {
+      "id": "delta-behavior",
+      "downloads": 30
+    },
+    {
+      "id": "emergent-time",
+      "downloads": 65
+    },
+    {
+      "id": "emergent-time-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "exo-backend-classical",
+      "downloads": 951
+    },
+    {
+      "id": "exo-core",
+      "downloads": 2376
+    },
+    {
+      "id": "exo-exotic",
+      "downloads": 792
+    },
+    {
+      "id": "exo-federation",
+      "downloads": 955
+    },
+    {
+      "id": "exo-hypergraph",
+      "downloads": 99
+    },
+    {
+      "id": "exo-manifold",
+      "downloads": 746
+    },
+    {
+      "id": "exo-node",
+      "downloads": 46
+    },
+    {
+      "id": "exo-temporal",
+      "downloads": 1416
+    },
+    {
+      "id": "exo-wasm",
+      "downloads": 47
+    },
+    {
+      "id": "fact-tools",
+      "downloads": 662
+    },
+    {
+      "id": "fact-wasm-core",
+      "downloads": 430
+    },
+    {
+      "id": "geometric-langlands",
+      "downloads": 1511
+    },
+    {
+      "id": "geometric-langlands-cli",
+      "downloads": 453
+    },
+    {
+      "id": "goalie",
+      "downloads": 848
+    },
+    {
+      "id": "governance",
+      "downloads": 401
+    },
+    {
+      "id": "helix-bioage",
+      "downloads": 176
+    },
+    {
+      "id": "helix-cohort",
+      "downloads": 91
+    },
+    {
+      "id": "helix-connect",
+      "downloads": 112
+    },
+    {
+      "id": "helix-demo",
+      "downloads": 25
+    },
+    {
+      "id": "helix-embed",
+      "downloads": 91
+    },
+    {
+      "id": "helix-escalation",
+      "downloads": 315
+    },
+    {
+      "id": "helix-evidence",
+      "downloads": 324
+    },
+    {
+      "id": "helix-evolve",
+      "downloads": 24
+    },
+    {
+      "id": "helix-fed",
+      "downloads": 24
+    },
+    {
+      "id": "helix-focus",
+      "downloads": 172
+    },
+    {
+      "id": "helix-genome",
+      "downloads": 112
+    },
+    {
+      "id": "helix-llm",
+      "downloads": 24
+    },
+    {
+      "id": "helix-neural",
+      "downloads": 92
+    },
+    {
+      "id": "helix-numeric",
+      "downloads": 410
+    },
+    {
+      "id": "helix-ocr",
+      "downloads": 92
+    },
+    {
+      "id": "helix-ontology",
+      "downloads": 93
+    },
+    {
+      "id": "helix-pipeline",
+      "downloads": 211
+    },
+    {
+      "id": "helix-provenance",
+      "downloads": 977
+    },
+    {
+      "id": "helix-refranges",
+      "downloads": 117
+    },
+    {
+      "id": "helix-retrieval",
+      "downloads": 156
+    },
+    {
+      "id": "helix-score",
+      "downloads": 232
+    },
+    {
+      "id": "helix-sensing",
+      "downloads": 92
+    },
+    {
+      "id": "helix-timeline",
+      "downloads": 174
+    },
+    {
+      "id": "helix-vault",
+      "downloads": 25
+    },
+    {
+      "id": "helix-verifier",
+      "downloads": 24
+    },
+    {
+      "id": "helix-vision",
+      "downloads": 25
+    },
+    {
+      "id": "helix-visual",
+      "downloads": 112
+    },
+    {
+      "id": "helix-wasm",
+      "downloads": 24
+    },
+    {
+      "id": "homecore",
+      "downloads": 535
+    },
+    {
+      "id": "homecore-api",
+      "downloads": 69
+    },
+    {
+      "id": "homecore-assist",
+      "downloads": 69
+    },
+    {
+      "id": "homecore-automation",
+      "downloads": 115
+    },
+    {
+      "id": "homecore-hap",
+      "downloads": 134
+    },
+    {
+      "id": "homecore-migrate",
+      "downloads": 69
+    },
+    {
+      "id": "homecore-plugins",
+      "downloads": 81
+    },
+    {
+      "id": "homecore-recorder",
+      "downloads": 114
+    },
+    {
+      "id": "homecore-server",
+      "downloads": 20
+    },
+    {
+      "id": "intrinsic-dim",
+      "downloads": 233
+    },
+    {
+      "id": "kimi-expert-analyzer",
+      "downloads": 455
+    },
+    {
+      "id": "kimi-fann-core",
+      "downloads": 1262
+    },
+    {
+      "id": "latentmesh-memorilla",
+      "downloads": 11
+    },
+    {
+      "id": "latentmesh-thoughtmap",
+      "downloads": 11
+    },
+    {
+      "id": "lean-agentic",
+      "downloads": 111620
+    },
+    {
+      "id": "leanr-rag-gateway",
+      "downloads": 392
+    },
+    {
+      "id": "leanr-wasm",
+      "downloads": 236
+    },
+    {
+      "id": "mcp-gate",
+      "downloads": 11
+    },
+    {
+      "id": "micro-hnsw-wasm",
+      "downloads": 54
+    },
+    {
+      "id": "micro_cartan_attn",
+      "downloads": 755
+    },
+    {
+      "id": "micro_core",
+      "downloads": 1489
+    },
+    {
+      "id": "micro_metrics",
+      "downloads": 1020
+    },
+    {
+      "id": "micro_routing",
+      "downloads": 1014
+    },
+    {
+      "id": "micro_swarm",
+      "downloads": 769
+    },
+    {
+      "id": "midstream",
+      "downloads": 39
+    },
+    {
+      "id": "midstreamer-attractor",
+      "downloads": 87242
+    },
+    {
+      "id": "midstreamer-neural-solver",
+      "downloads": 3009
+    },
+    {
+      "id": "midstreamer-quic",
+      "downloads": 72916
+    },
+    {
+      "id": "midstreamer-scheduler",
+      "downloads": 68783
+    },
+    {
+      "id": "midstreamer-strange-loop",
+      "downloads": 2640
+    },
+    {
+      "id": "midstreamer-temporal-compare",
+      "downloads": 87599
+    },
+    {
+      "id": "nano-consciousness",
+      "downloads": 573
+    },
+    {
+      "id": "nanosecond-scheduler",
+      "downloads": 80410
+    },
+    {
+      "id": "neural-trader-predictor",
+      "downloads": 301
+    },
+    {
+      "id": "neuro-divergent",
+      "downloads": 669
+    },
+    {
+      "id": "neuro-divergent-core",
+      "downloads": 1375
+    },
+    {
+      "id": "neuro-divergent-data",
+      "downloads": 26
+    },
+    {
+      "id": "neuro-divergent-models",
+      "downloads": 1133
+    },
+    {
+      "id": "neuro-divergent-registry",
+      "downloads": 1115
+    },
+    {
+      "id": "neuro-divergent-training",
+      "downloads": 708
+    },
+    {
+      "id": "neurodna",
+      "downloads": 819
+    },
+    {
+      "id": "nt-agentdb-client",
+      "downloads": 517
+    },
+    {
+      "id": "nt-backtesting",
+      "downloads": 295
+    },
+    {
+      "id": "nt-core",
+      "downloads": 2279
+    },
+    {
+      "id": "nt-execution",
+      "downloads": 292
+    },
+    {
+      "id": "nt-features",
+      "downloads": 285
+    },
+    {
+      "id": "nt-market-data",
+      "downloads": 368
+    },
+    {
+      "id": "nt-memory",
+      "downloads": 321
+    },
+    {
+      "id": "nt-napi-bindings",
+      "downloads": 282
+    },
+    {
+      "id": "nt-neural",
+      "downloads": 290
+    },
+    {
+      "id": "nt-portfolio",
+      "downloads": 294
+    },
+    {
+      "id": "nt-streaming",
+      "downloads": 51
+    },
+    {
+      "id": "nt-utils",
+      "downloads": 51
+    },
+    {
+      "id": "nvsim",
+      "downloads": 66
+    },
+    {
+      "id": "nvsim-server",
+      "downloads": 15
+    },
+    {
+      "id": "opencv-core",
+      "downloads": 1462
+    },
+    {
+      "id": "opencv-sdk",
+      "downloads": 877
+    },
+    {
+      "id": "opencv-sys",
+      "downloads": 32
+    },
+    {
+      "id": "opencv-wasm",
+      "downloads": 1142
+    },
+    {
+      "id": "ospipe",
+      "downloads": 42
+    },
+    {
+      "id": "photonlayer-bench",
+      "downloads": 39
+    },
+    {
+      "id": "photonlayer-cli",
+      "downloads": 11
+    },
+    {
+      "id": "photonlayer-core",
+      "downloads": 121
+    },
+    {
+      "id": "photonlayer-ruvector",
+      "downloads": 39
+    },
+    {
+      "id": "photonlayer-wasm",
+      "downloads": 11
+    },
+    {
+      "id": "prime-radiant",
+      "downloads": 35
+    },
+    {
+      "id": "qudag",
+      "downloads": 4261
+    },
+    {
+      "id": "qudag-cli",
+      "downloads": 4205
+    },
+    {
+      "id": "qudag-crypto",
+      "downloads": 8695
+    },
+    {
+      "id": "qudag-dag",
+      "downloads": 6879
+    },
+    {
+      "id": "qudag-exchange",
+      "downloads": 601
+    },
+    {
+      "id": "qudag-exchange-core",
+      "downloads": 2999
+    },
+    {
+      "id": "qudag-exchange-standalone-cli",
+      "downloads": 1256
+    },
+    {
+      "id": "qudag-mcp",
+      "downloads": 2766
+    },
+    {
+      "id": "qudag-network",
+      "downloads": 5834
+    },
+    {
+      "id": "qudag-protocol",
+      "downloads": 4644
+    },
+    {
+      "id": "qudag-vault-core",
+      "downloads": 5218
+    },
+    {
+      "id": "qudag-wasm",
+      "downloads": 564
+    },
+    {
+      "id": "qvm-scheduler",
+      "downloads": 443
+    },
+    {
+      "id": "rucelium-abi",
+      "downloads": 69
+    },
+    {
+      "id": "rucelium-calibration",
+      "downloads": 19
+    },
+    {
+      "id": "rucelium-core",
+      "downloads": 269
+    },
+    {
+      "id": "rucelium-ingest",
+      "downloads": 18
+    },
+    {
+      "id": "rucelium-notary",
+      "downloads": 19
+    },
+    {
+      "id": "rucelium-policy",
+      "downloads": 19
+    },
+    {
+      "id": "rucelium-store",
+      "downloads": 19
+    },
+    {
+      "id": "rucelium-worldgraph",
+      "downloads": 18
+    },
+    {
+      "id": "rufield-adapters",
+      "downloads": 20
+    },
+    {
+      "id": "rufield-core",
+      "downloads": 523
+    },
+    {
+      "id": "rufield-fusion",
+      "downloads": 321
+    },
+    {
+      "id": "rufield-privacy",
+      "downloads": 275
+    },
+    {
+      "id": "rufield-provenance",
+      "downloads": 376
+    },
+    {
+      "id": "ruflo-watermark",
+      "downloads": 81
+    },
+    {
+      "id": "rulake",
+      "downloads": 36
+    },
+    {
+      "id": "rune-toolchain",
+      "downloads": 39
+    },
+    {
+      "id": "rune-toolchain-cargo",
+      "downloads": 65
+    },
+    {
+      "id": "rune-toolchain-core",
+      "downloads": 161
+    },
+    {
+      "id": "rune-toolchain-edit",
+      "downloads": 48
+    },
+    {
+      "id": "rune-toolchain-eval",
+      "downloads": 49
+    },
+    {
+      "id": "rune-toolchain-gc",
+      "downloads": 49
+    },
+    {
+      "id": "rune-toolchain-memory",
+      "downloads": 49
+    },
+    {
+      "id": "rune-toolchain-target",
+      "downloads": 49
+    },
+    {
+      "id": "ruqu",
+      "downloads": 30
+    },
+    {
+      "id": "ruqu-algorithms",
+      "downloads": 392
+    },
+    {
+      "id": "ruqu-core",
+      "downloads": 649
+    },
+    {
+      "id": "ruqu-exotic",
+      "downloads": 80
+    },
+    {
+      "id": "ruqu-neural-decoder",
+      "downloads": 26
+    },
+    {
+      "id": "ruqu-qarlp",
+      "downloads": 26
+    },
+    {
+      "id": "ruqu-qear",
+      "downloads": 25
+    },
+    {
+      "id": "ruqu-qflg",
+      "downloads": 23
+    },
+    {
+      "id": "ruqu-qgat-mol",
+      "downloads": 24
+    },
+    {
+      "id": "ruqu-quantum-monitor",
+      "downloads": 25
+    },
+    {
+      "id": "ruqu-vq-nas",
+      "downloads": 26
+    },
+    {
+      "id": "ruqu-wasm",
+      "downloads": 77
+    },
+    {
+      "id": "ruv-fann",
+      "downloads": 6469
+    },
+    {
+      "id": "ruv-fann-candle",
+      "downloads": 25
+    },
+    {
+      "id": "ruv-fann-wsp-tensor",
+      "downloads": 12
+    },
+    {
+      "id": "ruv-neural-cli",
+      "downloads": 35
+    },
+    {
+      "id": "ruv-neural-core",
+      "downloads": 1246
+    },
+    {
+      "id": "ruv-neural-decoder",
+      "downloads": 154
+    },
+    {
+      "id": "ruv-neural-embed",
+      "downloads": 157
+    },
+    {
+      "id": "ruv-neural-esp32",
+      "downloads": 30
+    },
+    {
+      "id": "ruv-neural-graph",
+      "downloads": 280
+    },
+    {
+      "id": "ruv-neural-memory",
+      "downloads": 154
+    },
+    {
+      "id": "ruv-neural-mincut",
+      "downloads": 277
+    },
+    {
+      "id": "ruv-neural-neurosleep",
+      "downloads": 17
+    },
+    {
+      "id": "ruv-neural-sensor",
+      "downloads": 152
+    },
+    {
+      "id": "ruv-neural-signal",
+      "downloads": 460
+    },
+    {
+      "id": "ruv-neural-viz",
+      "downloads": 157
+    },
+    {
+      "id": "ruv-swarm-agents",
+      "downloads": 2450
+    },
+    {
+      "id": "ruv-swarm-benchmarking",
+      "downloads": 12
+    },
+    {
+      "id": "ruv-swarm-cli",
+      "downloads": 1042
+    },
+    {
+      "id": "ruv-swarm-core",
+      "downloads": 5469
+    },
+    {
+      "id": "ruv-swarm-daa",
+      "downloads": 1295
+    },
+    {
+      "id": "ruv-swarm-mcp",
+      "downloads": 996
+    },
+    {
+      "id": "ruv-swarm-ml",
+      "downloads": 2242
+    },
+    {
+      "id": "ruv-swarm-ml-training",
+      "downloads": 1149
+    },
+    {
+      "id": "ruv-swarm-persistence",
+      "downloads": 2302
+    },
+    {
+      "id": "ruv-swarm-transport",
+      "downloads": 1975
+    },
+    {
+      "id": "ruv-swarm-wasm",
+      "downloads": 1395
+    },
+    {
+      "id": "ruv-swarm-wasm-unified",
+      "downloads": 25
+    },
+    {
+      "id": "ruvector-acorn",
+      "downloads": 40
+    },
+    {
+      "id": "ruvector-acorn-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-adaptive-ann",
+      "downloads": 16
+    },
+    {
+      "id": "ruvector-agent-memory",
+      "downloads": 30
+    },
+    {
+      "id": "ruvector-attention",
+      "downloads": 110611
+    },
+    {
+      "id": "ruvector-attention-node",
+      "downloads": 107
+    },
+    {
+      "id": "ruvector-attention-unified-wasm",
+      "downloads": 27
+    },
+    {
+      "id": "ruvector-attention-wasm",
+      "downloads": 135
+    },
+    {
+      "id": "ruvector-attn-mincut",
+      "downloads": 79464
+    },
+    {
+      "id": "ruvector-bounded-rag",
+      "downloads": 16
+    },
+    {
+      "id": "ruvector-capgated",
+      "downloads": 34
+    },
+    {
+      "id": "ruvector-cli",
+      "downloads": 425
+    },
+    {
+      "id": "ruvector-cluster",
+      "downloads": 3272
+    },
+    {
+      "id": "ruvector-cluster-rag",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-cnn",
+      "downloads": 461
+    },
+    {
+      "id": "ruvector-cnn-wasm",
+      "downloads": 23
+    },
+    {
+      "id": "ruvector-cognitive-container",
+      "downloads": 295
+    },
+    {
+      "id": "ruvector-coherence",
+      "downloads": 535
+    },
+    {
+      "id": "ruvector-coherence-hnsw",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-collections",
+      "downloads": 1608
+    },
+    {
+      "id": "ruvector-consciousness",
+      "downloads": 105
+    },
+    {
+      "id": "ruvector-consciousness-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-context",
+      "downloads": 37
+    },
+    {
+      "id": "ruvector-core",
+      "downloads": 276273
+    },
+    {
+      "id": "ruvector-crv",
+      "downloads": 24555
+    },
+    {
+      "id": "ruvector-dag",
+      "downloads": 793
+    },
+    {
+      "id": "ruvector-dag-wasm",
+      "downloads": 29
+    },
+    {
+      "id": "ruvector-data-framework",
+      "downloads": 78
+    },
+    {
+      "id": "ruvector-decompiler",
+      "downloads": 43
+    },
+    {
+      "id": "ruvector-decompiler-wasm",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-delta-consensus",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-delta-core",
+      "downloads": 305
+    },
+    {
+      "id": "ruvector-delta-graph",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-delta-index",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-delta-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-diskann",
+      "downloads": 1580
+    },
+    {
+      "id": "ruvector-diskann-node",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-dither",
+      "downloads": 1178
+    },
+    {
+      "id": "ruvector-diverse-beam",
+      "downloads": 16
+    },
+    {
+      "id": "ruvector-domain-expansion",
+      "downloads": 3482
+    },
+    {
+      "id": "ruvector-domain-expansion-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-e-means",
+      "downloads": 834
+    },
+    {
+      "id": "ruvector-economy-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-embed-core",
+      "downloads": 240
+    },
+    {
+      "id": "ruvector-entropy-ann",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-exotic-wasm",
+      "downloads": 34
+    },
+    {
+      "id": "ruvector-filter",
+      "downloads": 1791
+    },
+    {
+      "id": "ruvector-fpga-transformer",
+      "downloads": 53
+    },
+    {
+      "id": "ruvector-fpga-transformer-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-gnn",
+      "downloads": 29725
+    },
+    {
+      "id": "ruvector-gnn-node",
+      "downloads": 158
+    },
+    {
+      "id": "ruvector-gnn-rerank",
+      "downloads": 34
+    },
+    {
+      "id": "ruvector-gnn-wasm",
+      "downloads": 112
+    },
+    {
+      "id": "ruvector-graph",
+      "downloads": 9890
+    },
+    {
+      "id": "ruvector-graph-condense",
+      "downloads": 40
+    },
+    {
+      "id": "ruvector-graph-condense-wasm",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-graph-node",
+      "downloads": 300
+    },
+    {
+      "id": "ruvector-graph-transformer",
+      "downloads": 39
+    },
+    {
+      "id": "ruvector-graph-transformer-node",
+      "downloads": 33
+    },
+    {
+      "id": "ruvector-graph-transformer-wasm",
+      "downloads": 39
+    },
+    {
+      "id": "ruvector-graph-wasm",
+      "downloads": 153
+    },
+    {
+      "id": "ruvector-hnsw-repair",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-hybrid",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-hyperbolic-hnsw",
+      "downloads": 67697
+    },
+    {
+      "id": "ruvector-kge",
+      "downloads": 86
+    },
+    {
+      "id": "ruvector-kge-ffi",
+      "downloads": 22
+    },
+    {
+      "id": "ruvector-kge-wasm",
+      "downloads": 23
+    },
+    {
+      "id": "ruvector-learning-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-lsm-ann",
+      "downloads": 32
+    },
+    {
+      "id": "ruvector-math",
+      "downloads": 2275
+    },
+    {
+      "id": "ruvector-math-wasm",
+      "downloads": 36
+    },
+    {
+      "id": "ruvector-matryoshka",
+      "downloads": 31
+    },
+    {
+      "id": "ruvector-maxsim",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-memopt",
+      "downloads": 199
+    },
+    {
+      "id": "ruvector-memory-admission",
+      "downloads": 29
+    },
+    {
+      "id": "ruvector-metrics",
+      "downloads": 853
+    },
+    {
+      "id": "ruvector-mincut",
+      "downloads": 228997
+    },
+    {
+      "id": "ruvector-mincut-gated-transformer",
+      "downloads": 24976
+    },
+    {
+      "id": "ruvector-mincut-gated-transformer-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-mincut-node",
+      "downloads": 75
+    },
+    {
+      "id": "ruvector-mincut-wasm",
+      "downloads": 75
+    },
+    {
+      "id": "ruvector-namespace-merge",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-nervous-system",
+      "downloads": 1463
+    },
+    {
+      "id": "ruvector-nervous-system-wasm",
+      "downloads": 14
+    },
+    {
+      "id": "ruvector-node",
+      "downloads": 148
+    },
+    {
+      "id": "ruvector-onnx-embeddings",
+      "downloads": 686
+    },
+    {
+      "id": "ruvector-onnx-embeddings-wasm",
+      "downloads": 72
+    },
+    {
+      "id": "ruvector-perception",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-postgres",
+      "downloads": 475
+    },
+    {
+      "id": "ruvector-pq-search",
+      "downloads": 50
+    },
+    {
+      "id": "ruvector-profiler",
+      "downloads": 70
+    },
+    {
+      "id": "ruvector-proof-gate",
+      "downloads": 93
+    },
+    {
+      "id": "ruvector-query-cache",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-rabitq",
+      "downloads": 1100
+    },
+    {
+      "id": "ruvector-rabitq-wasm",
+      "downloads": 23
+    },
+    {
+      "id": "ruvector-raft",
+      "downloads": 4384
+    },
+    {
+      "id": "ruvector-rairs",
+      "downloads": 36
+    },
+    {
+      "id": "ruvector-recall-bounded",
+      "downloads": 15
+    },
+    {
+      "id": "ruvector-replication",
+      "downloads": 3102
+    },
+    {
+      "id": "ruvector-retrieval-receipt",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-robotics",
+      "downloads": 54
+    },
+    {
+      "id": "ruvector-router-cli",
+      "downloads": 184
+    },
+    {
+      "id": "ruvector-router-core",
+      "downloads": 1680
+    },
+    {
+      "id": "ruvector-router-ffi",
+      "downloads": 352
+    },
+    {
+      "id": "ruvector-router-wasm",
+      "downloads": 191
+    },
+    {
+      "id": "ruvector-rulake",
+      "downloads": 33
+    },
+    {
+      "id": "ruvector-scipix",
+      "downloads": 278
+    },
+    {
+      "id": "ruvector-security",
+      "downloads": 56
+    },
+    {
+      "id": "ruvector-server",
+      "downloads": 413
+    },
+    {
+      "id": "ruvector-snapshot",
+      "downloads": 709
+    },
+    {
+      "id": "ruvector-solver",
+      "downloads": 82985
+    },
+    {
+      "id": "ruvector-solver-node",
+      "downloads": 75
+    },
+    {
+      "id": "ruvector-solver-wasm",
+      "downloads": 72
+    },
+    {
+      "id": "ruvector-sona",
+      "downloads": 70838
+    },
+    {
+      "id": "ruvector-spann",
+      "downloads": 23
+    },
+    {
+      "id": "ruvector-sparse-inference",
+      "downloads": 304
+    },
+    {
+      "id": "ruvector-sparsifier",
+      "downloads": 189
+    },
+    {
+      "id": "ruvector-sparsifier-wasm",
+      "downloads": 36
+    },
+    {
+      "id": "ruvector-speculative-ann",
+      "downloads": 20
+    },
+    {
+      "id": "ruvector-staged-workspace",
+      "downloads": 11
+    },
+    {
+      "id": "ruvector-streaming-qng",
+      "downloads": 9
+    },
+    {
+      "id": "ruvector-temporal-coherence",
+      "downloads": 12
+    },
+    {
+      "id": "ruvector-temporal-tensor",
+      "downloads": 77619
+    },
+    {
+      "id": "ruvector-temporal-tensor-wasm",
+      "downloads": 20
+    },
+    {
+      "id": "ruvector-timesfm",
+      "downloads": 22
+    },
+    {
+      "id": "ruvector-tiny-dancer-core",
+      "downloads": 1034
+    },
+    {
+      "id": "ruvector-tiny-dancer-node",
+      "downloads": 176
+    },
+    {
+      "id": "ruvector-tiny-dancer-wasm",
+      "downloads": 168
+    },
+    {
+      "id": "ruvector-turboquant",
+      "downloads": 20571
+    },
+    {
+      "id": "ruvector-turbovec",
+      "downloads": 21
+    },
+    {
+      "id": "ruvector-typesafe-core",
+      "downloads": 470
+    },
+    {
+      "id": "ruvector-typesafe-ffi",
+      "downloads": 22
+    },
+    {
+      "id": "ruvector-typesafe-wasm",
+      "downloads": 24
+    },
+    {
+      "id": "ruvector-verified",
+      "downloads": 323
+    },
+    {
+      "id": "ruvector-verified-wasm",
+      "downloads": 43
+    },
+    {
+      "id": "ruvector-voi",
+      "downloads": 38
+    },
+    {
+      "id": "ruvector-wasm",
+      "downloads": 175
+    },
+    {
+      "id": "ruview-unified",
+      "downloads": 18
+    },
+    {
+      "id": "ruvix-aarch64",
+      "downloads": 23
+    },
+    {
+      "id": "ruvix-bcm2711",
+      "downloads": 145
+    },
+    {
+      "id": "ruvix-boot",
+      "downloads": 27
+    },
+    {
+      "id": "ruvix-cap",
+      "downloads": 763
+    },
+    {
+      "id": "ruvix-cli",
+      "downloads": 26
+    },
+    {
+      "id": "ruvix-dma",
+      "downloads": 25
+    },
+    {
+      "id": "ruvix-drivers",
+      "downloads": 253
+    },
+    {
+      "id": "ruvix-dtb",
+      "downloads": 146
+    },
+    {
+      "id": "ruvix-fs",
+      "downloads": 27
+    },
+    {
+      "id": "ruvix-hal",
+      "downloads": 641
+    },
+    {
+      "id": "ruvix-net",
+      "downloads": 27
+    },
+    {
+      "id": "ruvix-nucleus",
+      "downloads": 151
+    },
+    {
+      "id": "ruvix-physmem",
+      "downloads": 24
+    },
+    {
+      "id": "ruvix-proof",
+      "downloads": 231
+    },
+    {
+      "id": "ruvix-qemu-swarm",
+      "downloads": 25
+    },
+    {
+      "id": "ruvix-queue",
+      "downloads": 376
+    },
+    {
+      "id": "ruvix-region",
+      "downloads": 580
+    },
+    {
+      "id": "ruvix-rpi-boot",
+      "downloads": 24
+    },
+    {
+      "id": "ruvix-sched",
+      "downloads": 28
+    },
+    {
+      "id": "ruvix-shell",
+      "downloads": 25
+    },
+    {
+      "id": "ruvix-smp",
+      "downloads": 28
+    },
+    {
+      "id": "ruvix-types",
+      "downloads": 2062
+    },
+    {
+      "id": "ruvix-vecgraph",
+      "downloads": 29
+    },
+    {
+      "id": "ruvllm",
+      "downloads": 69029
+    },
+    {
+      "id": "ruvllm-cli",
+      "downloads": 116
+    },
+    {
+      "id": "ruvllm-esp32",
+      "downloads": 139
+    },
+    {
+      "id": "ruvllm-wasm",
+      "downloads": 54
+    },
+    {
+      "id": "ruvllm_retrieval_diffusion",
+      "downloads": 11
+    },
+    {
+      "id": "ruvllm_sparse_attention",
+      "downloads": 67
+    },
+    {
+      "id": "rvagent-a2a",
+      "downloads": 68
+    },
+    {
+      "id": "rvagent-acp",
+      "downloads": 11
+    },
+    {
+      "id": "rvagent-backends",
+      "downloads": 198
+    },
+    {
+      "id": "rvagent-cli",
+      "downloads": 39
+    },
+    {
+      "id": "rvagent-core",
+      "downloads": 218
+    },
+    {
+      "id": "rvagent-mcp",
+      "downloads": 11
+    },
+    {
+      "id": "rvagent-middleware",
+      "downloads": 159
+    },
+    {
+      "id": "rvagent-subagents",
+      "downloads": 81
+    },
+    {
+      "id": "rvagent-tools",
+      "downloads": 131
+    },
+    {
+      "id": "rvagent-wasm",
+      "downloads": 13
+    },
+    {
+      "id": "rvcsi-adapter-esp32",
+      "downloads": 111
+    },
+    {
+      "id": "rvcsi-adapter-file",
+      "downloads": 382
+    },
+    {
+      "id": "rvcsi-adapter-nexmon",
+      "downloads": 429
+    },
+    {
+      "id": "rvcsi-cli",
+      "downloads": 104
+    },
+    {
+      "id": "rvcsi-core",
+      "downloads": 837
+    },
+    {
+      "id": "rvcsi-dsp",
+      "downloads": 384
+    },
+    {
+      "id": "rvcsi-events",
+      "downloads": 380
+    },
+    {
+      "id": "rvcsi-node",
+      "downloads": 66
+    },
+    {
+      "id": "rvcsi-runtime",
+      "downloads": 295
+    },
+    {
+      "id": "rvcsi-ruvector",
+      "downloads": 380
+    },
+    {
+      "id": "rvdna",
+      "downloads": 257
+    },
+    {
+      "id": "rvf-cli",
+      "downloads": 163
+    },
+    {
+      "id": "rvf-crypto",
+      "downloads": 5128
+    },
+    {
+      "id": "rvf-ebpf",
+      "downloads": 34
+    },
+    {
+      "id": "rvf-federation",
+      "downloads": 38
+    },
+    {
+      "id": "rvf-forge-core",
+      "downloads": 40
+    },
+    {
+      "id": "rvf-import",
+      "downloads": 51
+    },
+    {
+      "id": "rvf-index",
+      "downloads": 4521
+    },
+    {
+      "id": "rvf-kernel",
+      "downloads": 37
+    },
+    {
+      "id": "rvf-launch",
+      "downloads": 182
+    },
+    {
+      "id": "rvf-manifest",
+      "downloads": 288
+    },
+    {
+      "id": "rvf-quant",
+      "downloads": 4447
+    },
+    {
+      "id": "rvf-runtime",
+      "downloads": 6990
+    },
+    {
+      "id": "rvf-server",
+      "downloads": 204
+    },
+    {
+      "id": "rvf-solver-wasm",
+      "downloads": 12
+    },
+    {
+      "id": "rvf-types",
+      "downloads": 13203
+    },
+    {
+      "id": "rvf-wasm",
+      "downloads": 27
+    },
+    {
+      "id": "rvf-wire",
+      "downloads": 3267
+    },
+    {
+      "id": "rvforge-registry",
+      "downloads": 11
+    },
+    {
+      "id": "rvlite",
+      "downloads": 173
+    },
+    {
+      "id": "rvm-anchor",
+      "downloads": 17
+    },
+    {
+      "id": "rvm-boot",
+      "downloads": 20
+    },
+    {
+      "id": "rvm-cap",
+      "downloads": 406
+    },
+    {
+      "id": "rvm-coherence",
+      "downloads": 17
+    },
+    {
+      "id": "rvm-context",
+      "downloads": 101
+    },
+    {
+      "id": "rvm-hal",
+      "downloads": 59
+    },
+    {
+      "id": "rvm-host",
+      "downloads": 101
+    },
+    {
+      "id": "rvm-launch",
+      "downloads": 55
+    },
+    {
+      "id": "rvm-memory",
+      "downloads": 61
+    },
+    {
+      "id": "rvm-partition",
+      "downloads": 261
+    },
+    {
+      "id": "rvm-proof",
+      "downloads": 125
+    },
+    {
+      "id": "rvm-rvf",
+      "downloads": 207
+    },
+    {
+      "id": "rvm-sched",
+      "downloads": 92
+    },
+    {
+      "id": "rvm-security",
+      "downloads": 21
+    },
+    {
+      "id": "rvm-types",
+      "downloads": 545
+    },
+    {
+      "id": "rvm-wasm",
+      "downloads": 133
+    },
+    {
+      "id": "rvm-witness",
+      "downloads": 454
+    },
+    {
+      "id": "sevensense-analysis",
+      "downloads": 315
+    },
+    {
+      "id": "sevensense-api",
+      "downloads": 25
+    },
+    {
+      "id": "sevensense-audio",
+      "downloads": 315
+    },
+    {
+      "id": "sevensense-core",
+      "downloads": 942
+    },
+    {
+      "id": "sevensense-embedding",
+      "downloads": 171
+    },
+    {
+      "id": "sevensense-interpretation",
+      "downloads": 170
+    },
+    {
+      "id": "sevensense-learning",
+      "downloads": 173
+    },
+    {
+      "id": "sevensense-vector",
+      "downloads": 587
+    },
+    {
+      "id": "strange-loop",
+      "downloads": 81379
+    },
+    {
+      "id": "subjective-time-expansion",
+      "downloads": 80031
+    },
+    {
+      "id": "sublinear",
+      "downloads": 1040
+    },
+    {
+      "id": "swe-bench-adapter",
+      "downloads": 540
+    },
+    {
+      "id": "synaptic-daa-swarm",
+      "downloads": 889
+    },
+    {
+      "id": "synaptic-mesh-cli",
+      "downloads": 866
+    },
+    {
+      "id": "synaptic-neural-mesh",
+      "downloads": 1150
+    },
+    {
+      "id": "synaptic-neural-wasm",
+      "downloads": 900
+    },
+    {
+      "id": "synaptic-qudag-core",
+      "downloads": 1363
+    },
+    {
+      "id": "temporal-attractor-studio",
+      "downloads": 78941
+    },
+    {
+      "id": "temporal-compare",
+      "downloads": 1043
+    },
+    {
+      "id": "temporal-lead-solver",
+      "downloads": 363
+    },
+    {
+      "id": "temporal-neural-solver",
+      "downloads": 71127
+    },
+    {
+      "id": "thermorust",
+      "downloads": 1178
+    },
+    {
+      "id": "timesfm",
+      "downloads": 120
+    },
+    {
+      "id": "veritas-nexus",
+      "downloads": 530
+    },
+    {
+      "id": "wifi-densepose-aether",
+      "downloads": 17
+    },
+    {
+      "id": "wifi-densepose-api",
+      "downloads": 63
+    },
+    {
+      "id": "wifi-densepose-bfld",
+      "downloads": 371
+    },
+    {
+      "id": "wifi-densepose-calibration",
+      "downloads": 129
+    },
+    {
+      "id": "wifi-densepose-cli",
+      "downloads": 127
+    },
+    {
+      "id": "wifi-densepose-config",
+      "downloads": 62
+    },
+    {
+      "id": "wifi-densepose-core",
+      "downloads": 1527
+    },
+    {
+      "id": "wifi-densepose-db",
+      "downloads": 61
+    },
+    {
+      "id": "wifi-densepose-desktop",
+      "downloads": 19
+    },
+    {
+      "id": "wifi-densepose-engine",
+      "downloads": 292
+    },
+    {
+      "id": "wifi-densepose-geo",
+      "downloads": 7245
+    },
+    {
+      "id": "wifi-densepose-hardware",
+      "downloads": 525
+    },
+    {
+      "id": "wifi-densepose-mat",
+      "downloads": 456
+    },
+    {
+      "id": "wifi-densepose-nn",
+      "downloads": 777
+    },
+    {
+      "id": "wifi-densepose-occworld-candle",
+      "downloads": 19
+    },
+    {
+      "id": "wifi-densepose-pointcloud",
+      "downloads": 18
+    },
+    {
+      "id": "wifi-densepose-rufield",
+      "downloads": 224
+    },
+    {
+      "id": "wifi-densepose-ruvector",
+      "downloads": 1110
+    },
+    {
+      "id": "wifi-densepose-sar",
+      "downloads": 18
+    },
+    {
+      "id": "wifi-densepose-sensing-server",
+      "downloads": 452
+    },
+    {
+      "id": "wifi-densepose-signal",
+      "downloads": 1434
+    },
+    {
+      "id": "wifi-densepose-train",
+      "downloads": 200
+    },
+    {
+      "id": "wifi-densepose-vitals",
+      "downloads": 136
+    },
+    {
+      "id": "wifi-densepose-wasm",
+      "downloads": 88
+    },
+    {
+      "id": "wifi-densepose-wifiscan",
+      "downloads": 564
+    },
+    {
+      "id": "wifi-densepose-worldgraph",
+      "downloads": 7947
+    },
+    {
+      "id": "wifi-densepose-worldmodel",
+      "downloads": 43
+    }
+  ],
+  "responses": [
+    {
+      "source": "https://crates.io/api/v1/crates?page=1&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:15.019360Z",
+      "response_sha256": "5bf9ed977adc7828bea462759aa9a003703aa753afd0865abe7e081165494e15",
+      "declared_total": 501,
+      "returned_rows": 100
+    },
+    {
+      "source": "https://crates.io/api/v1/crates?page=2&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:17.387932Z",
+      "response_sha256": "1634bde4e209aa0e323cfccb53d4176a82b9559d1342f6ee347d259058cd3076",
+      "declared_total": 501,
+      "returned_rows": 100
+    },
+    {
+      "source": "https://crates.io/api/v1/crates?page=3&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:19.755522Z",
+      "response_sha256": "0ffd6d9a9bc44725a0f702d19229cfed2fa50550b5f75cad7c3c23304137af02",
+      "declared_total": 501,
+      "returned_rows": 100
+    },
+    {
+      "source": "https://crates.io/api/v1/crates?page=4&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:22.126642Z",
+      "response_sha256": "7b6dc820484e2c528215a98f4c1af9bb4d2a0641beecc6dec390d2e7649eec5a",
+      "declared_total": 501,
+      "returned_rows": 100
+    },
+    {
+      "source": "https://crates.io/api/v1/crates?page=5&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:24.494072Z",
+      "response_sha256": "1fe193a8d2a24ad12ed72cd14903fe8a26a0544041a5e9dacc59d284e1704ae6",
+      "declared_total": 501,
+      "returned_rows": 100
+    },
+    {
+      "source": "https://crates.io/api/v1/crates?page=6&per_page=100&user_id=339999",
+      "retrieved_at": "2026-12-11T13:53:26.810075Z",
+      "response_sha256": "3ba926034376f7a7ecf910ec4749f8e2a6fd120a24a5c14e086923525f0fc636",
+      "declared_total": 501,
+      "returned_rows": 1
+    }
+  ]
+}

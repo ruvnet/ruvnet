@@ -100,11 +100,12 @@ def canonical(running):
     return {
         'npm': events, 'start': goal['observed_since'], 'through': through,
         'crates': running['crates_io']['cumulative_downloads'],
-        'assets': running['release_assets']['retained_observed_downloads'],
+        'assets': running['release_assets'].get('retained_last_known_downloads', running['release_assets']['retained_observed_downloads']),
         'latest': latest, 'attempt': running['npm']['daily_attempt'], 'watermark': digest,
         'npm_at': npm_at,
         'crates_at': running['crates_io']['verified_at'],
-        'assets_at': watermark['github_verified_at'],
+        'assets_at': running['release_assets'].get('retained_last_known_at') or running['release_assets'].get('verified_at') or watermark['github_verified_at'],
+        'asset_coverage': running['release_assets'].get('panel_coverage'),
         'packages': running['npm']['expected_packages'],
         'provisional_dates': goal.get('provisional_dates', []),
         'provisional_events': goal.get('provisional_observed_downloads'),
@@ -150,7 +151,8 @@ def apply_downloads(root, running, npm):
         f"Latest complete npm UTC day {latest['day']}: {latest['downloads']:,} events, "
         f"{latest['collected_packages']}/{latest['expected_packages']} packages, retrieved {latest['verified_at']}. "
         f"Crates.io cumulative downloads: {c['crates']:,}, retrieved {c['crates_at']}. "
-        f"Release asset retained observed downloads: {c['assets']:,}, retrieved {c['assets_at']}; not npm downloads. "
+        f"Release asset retained observed downloads: {c['assets']:,}, retrieved {c['assets_at']}; not npm downloads. " +
+        (f"Only {c['asset_coverage']['covered']} of {c['asset_coverage']['eligible_cached_assets']} historical asset IDs were refreshed; other counts retain their original observations. " if c['asset_coverage'] else "") +
         f"Npm reconciliation retrieved {c['npm_at']}. Source watermark SHA256 {c['watermark']}. "
         f"Historical chart only: {npm['download_package_count']} packages, {npm['monthly_period_start']} through "
         f"{npm.get('current_month', {}).get('period_end', npm['monthly_period_end'])}; not current headline coverage. "

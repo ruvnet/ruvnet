@@ -1,0 +1,47 @@
+{
+  "observed_at": "2026-12-11T13:54:50.390152+00:00",
+  "public_repo_pages": [
+    100,
+    100,
+    36,
+    0
+  ],
+  "distinct_public_ids": 236,
+  "all_owned": {
+    "repositories": 236,
+    "stars": 208819,
+    "forks": 27663,
+    "subscribers": 1848,
+    "open_issues_and_prs": 2773,
+    "open_issues": 1342,
+    "open_prs": 1431,
+    "visible_releases": 2621,
+    "archived": 0
+  },
+  "nonfork": {
+    "repositories": 209,
+    "stars": 208542,
+    "forks": 27582,
+    "subscribers": 1845,
+    "open_issues_and_prs": 2766,
+    "open_issues": 1338,
+    "open_prs": 1428,
+    "visible_releases": 2617,
+    "archived": 0
+  },
+  "followers": 12844,
+  "release_asset_count": 8,
+  "release_asset_observed": 14468,
+  "full_release_asset_total": null,
+  "retained_historical_before": 125652,
+  "retained_last_known_after": 126190,
+  "draft_exclusion_verified": false,
+  "profile_cells": 28,
+  "source_digests": {
+    "github-inventory.json": "7e82a101a9fcdbc7d32c3f4e70e2c4f9f4b0f9b6d19ff71c0112c7492fd001fa",
+    "github-profile-traffic.json": "96d20f431d0573fbc01339a210004e28e58dbd0231a6a6bcdf4fb98c8142cfe0",
+    "github-traffic-daily-cells.json": "f1abdefaf61f99e8c455e1eb11741e3b846d459d8ffd6ab929824727fa1476b7",
+    "github-public-activity.json": "d3e1d355c66c1290b1aa7c5801cd5d880b136a058adffaa5d24612e1f5959691",
+    "github-release-asset-panel.json": "bd89ac9f32a91d606e3b02a435731b963625f2ff6eb9e25cc6d6c2650e4c4d36"
+  }
+}

@@ -132,6 +132,8 @@ class RegistryRefreshTest(unittest.TestCase):
             protected=[root/'data/snapshots'/snapshot_date/name for name in
                        ('ecosystem-evidence.json','ecosystem-summary.json')]
             before=[f.read_bytes() for f in protected]
+            asset_ledger=root/'data/release-asset-ledger.json'
+            asset_ledger_before=asset_ledger.read_bytes()
             running_before=(root/'data/ecosystem-running-totals.json').read_bytes()
             refused=subprocess.run(command,cwd=root,capture_output=True,text=True)
             self.assertNotEqual(refused.returncode,0)
@@ -140,6 +142,9 @@ class RegistryRefreshTest(unittest.TestCase):
             run=subprocess.run(command+['--reuse-frozen'],cwd=root,capture_output=True,text=True)
             self.assertEqual(run.returncode,0,run.stderr)
             self.assertEqual([f.read_bytes() for f in protected],before)
+            if not (snapshot/'github-release-inventory.json').exists():
+                self.assertEqual(asset_ledger.read_bytes(),asset_ledger_before,
+                                 'Partial observations must not change release asset deletion history')
             render=subprocess.run([sys.executable,'scripts/render-visual-profile.py'],cwd=root,
                                   capture_output=True,text=True)
             self.assertEqual(render.returncode,0,render.stderr)
