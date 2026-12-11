@@ -1,0 +1,172 @@
+{
+  "base": "ccbdef0fd98b33a95637f4b1eaaf624bc0ebc306",
+  "public_repo_pages": [
+    100,
+    100,
+    36,
+    0
+  ],
+  "distinct_ledger_keys": 56070,
+  "npm_responses_verified": 168,
+  "npm_cache_replay_provider_calls": 0,
+  "npm_additions": 474,
+  "npm_added_events": 584488,
+  "npm_current_observed_lower_bound": 131016757,
+  "pinned_full_total": null,
+  "verified_crates": 501,
+  "dashboard_watermark": "a9e5a8be632a3cd1132123df708442873f03890f20c55a27ae5be1b686816b59",
+  "source_times": {
+    "schema_version": 1,
+    "repository": "ruvnet/ruvnet",
+    "snapshot_date": "2026-12-11",
+    "default_branch_base_sha": "ccbdef0fd98b33a95637f4b1eaaf624bc0ebc306",
+    "github_verified_at": "2026-12-11T13:54:18.340500+00:00",
+    "npm_inventory_verified_at": "2026-12-11T13:53:13.678627Z",
+    "npm_downloads_verified_at": "2026-11-16T05:42:27.470459Z",
+    "npm_daily_verified_at": "2026-12-02T14:31:15.219443+00:00",
+    "crates_io_verified_at": "2026-12-11T13:53:26.810445Z",
+    "public_repository_ids": 236,
+    "pagination_offsets": [
+      0,
+      100,
+      200
+    ],
+    "activity_window_utc": {
+      "start": "2026-11-27",
+      "end": "2026-12-10",
+      "complete_days": 14
+    },
+    "source_version": "December 11 compact public survey, reconciled dated daily cells; uncollected metrics retain their own historical timestamps",
+    "traffic_coverage": {
+      "expected_cells_per_metric": 3304,
+      "missing_cells_per_metric": {
+        "clones": 2134,
+        "views": 2134
+      },
+      "source_cells_per_metric": {
+        "clones": 1170,
+        "views": 1170
+      },
+      "fresh_api_cells_per_metric": {
+        "clones": 13,
+        "views": 13
+      },
+      "historical_backfill_cells_per_metric": {
+        "clones": 1157,
+        "views": 1157
+      },
+      "precreation_zero_cells_per_metric": {
+        "clones": 0,
+        "views": 0
+      },
+      "repositories": 1,
+      "eligible_repositories": 236,
+      "through": "2026-12-10"
+    },
+    "npm_coverage": {
+      "packages": 431,
+      "range_packages": 429,
+      "daily_observed_packages": 168,
+      "daily_date": "2026-11-29",
+      "current_utc_day_excluded": true,
+      "eligible_on_daily_date": 430,
+      "latest_closed_utc": "2026-12-10",
+      "missing_on_pinned_date": 262
+    },
+    "crates_io_coverage": {
+      "crates": 501
+    },
+    "release_coverage": {
+      "repositories": 236,
+      "releases": 2600,
+      "assets": 1137,
+      "verified_at": "2026-12-02T13:58:42.497298+00:00",
+      "historical_full_inventory": true,
+      "current_full_inventory": false,
+      "latest_current_downloads": null,
+      "asset_panel_observed_at": "2026-12-11T13:55:04.753784+00:00",
+      "sampled_assets": 8
+    },
+    "github_pagination": {
+      "per_page": 100,
+      "terminal_page": 4,
+      "terminal_page_count": 0,
+      "unique_repository_ids": 236,
+      "complete": true,
+      "page_counts": [
+        100,
+        100,
+        36,
+        0
+      ]
+    },
+    "actions_runs": null,
+    "actions_blocker": "GitHub Actions complete window enumeration not performed within the bounded API budget; no workflow activity total claimed.",
+    "refresh-registry-metrics.py_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
+    "update-ecosystem-snapshot.py_sha256": "95e889e9613ba93dbce886bf81f27a299fa66fcb1059155b235c6aacda4015c0",
+    "render-visual-profile.py_sha256": "42db3e17ed782dbeae8f9fc570740cd2730973f133ccc583d3bce181658cf026",
+    "profile_downloads.py_sha256": "d805dd205ddec6ee0f40cb1f22e1afc9878a57484ae6141eb02290d2a2745eb0",
+    "render-registry-metrics.mjs_sha256": "0b7f1dd8b953405ddcb3916d91aad839f7b0ea7b5e2f370d173f2f8d4005e433",
+    "verify-profile.mjs_sha256": "b418399102da79c83c72c5fd57d12ca0b23164077f5295bd05f9441885e1b0c0",
+    "collector_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
+    "github_adapter_sha256": "329c778f4b8aaf2546c25099a9a8bc1ccce0789c5b2dad369c9f2c15f14cb3ee",
+    "source_sha256": {
+      "crates-inventory.json": "8820d711ad5611162534ea4014c67a7f100dd78991dbc5e7ed34815e5694209a",
+      "github-gauge-comparison.json": "2ccfbd83c19d76338f5882763f352532173a9c4afbba2341356436469289001c",
+      "github-inventory.json": "7e82a101a9fcdbc7d32c3f4e70e2c4f9f4b0f9b6d19ff71c0112c7492fd001fa",
+      "github-profile-traffic.json": "96d20f431d0573fbc01339a210004e28e58dbd0231a6a6bcdf4fb98c8142cfe0",
+      "github-public-activity.json": "d3e1d355c66c1290b1aa7c5801cd5d880b136a058adffaa5d24612e1f5959691",
+      "github-release-asset-panel.json": "bd89ac9f32a91d606e3b02a435731b963625f2ff6eb9e25cc6d6c2650e4c4d36",
+      "github-traffic-daily-cells.json": "f1abdefaf61f99e8c455e1eb11741e3b846d459d8ffd6ab929824727fa1476b7",
+      "github-validation.json": "1a31630555a2412105a3febde2921ad8962a7ba4a50d42031ff18ab7703fec3b",
+      "npm-goal-reconciliation.json": "e8fdc5a5c2ace6a0f22dc167cf6437ef549c286198f2a773ca1c8c0c687b5d20",
+      "npm-inventory.json": "40fc62babb26c80222efc32350200c6b8203de83a2ad7cbb9cf12f0ad6259a18",
+      "npm-new-manifests.json": "17186e299ce17e308aa66c732e3a9f9284da9ac2bf9d8ab2f8fcd983127d9ea3",
+      "npm-range-cache-replay.json": "6483c69bc634bc1b486880e7f78b17af0e27641be7b0ab80634c41d0f37358c8",
+      "npm-reconciled-2026-11-19.json": "437f958fbb206c43c94f1dcabd73d9892a86aaf5f36be0046abb6dcd754c0f7a",
+      "npm-reconciled-2026-11-20.json": "f92ade2c6e3b43e93e4e183192ef43a99dd544806d9230580904af8d6f39940f",
+      "npm-reconciled-2026-11-21.json": "f0058d22e4d5ca85ef5dd656bdb2cfadab2c4e8f4541a3e4f46b0c7eab24e967",
+      "npm-reconciled-2026-11-22.json": "bb97aa5766e3c96ad615d72f042f58992d3d247b2a29b161919b8d705d24d6f5",
+      "npm-reconciled-2026-11-23.json": "4508d3260398cfeaa5fdd952511b31ecc5af6301393c30183d513b56b79755de",
+      "npm-reconciled-2026-11-24.json": "9b22a2f00095d654695b869f10d551a64bc5cf200483ce9ba73d131ebfb8aee8",
+      "npm-reconciled-2026-11-25.json": "659be81fa3746d4bd3fb9e29589d83847df7d0fa1bfedbaa03111606447f3ee7",
+      "npm-reconciled-2026-11-26.json": "d32046c98f517008687fa357e39211c2d9339b357e8989213d6625225bc37889",
+      "npm-reconciled-2026-11-27.json": "bd5e1171c00db9b766618eb2227cebbeb20485043226054dc16d7b760b4ec064",
+      "npm-reconciled-2026-11-28.json": "c1e87d5b605d9bb94bfe6608461a042be6bf1f16bd7f86120eadb51df0539d83",
+      "npm-reconciled-2026-11-29.json": "8f120f8b380b4b2f6a62b260cbf7bac430e02650ae14847f0bbe734de95f2344",
+      "npm-reconciled-2026-11-30.json": "5ceaec1887e3e58207b7ea042f3617dc45680901bfa36b314fc6af2141ee0dc7",
+      "npm-reconciled-2026-12-01.json": "6955a6fcc9320b237a1d23359e3e96a553292233d06834ca5e4fab22d1fa8b64",
+      "npm-reconciled-2026-12-02.json": "76ad6ac3b04a749a05240a5c55310d3776ac7c788faf27e30b557a2880553f27",
+      "npm-reconciled-2026-12-03.json": "8a966f1675ce08f105c10d657b45ee5fc63f04f30ab9af296c930bdb7238946f",
+      "npm-reconciled-2026-12-04.json": "07a37fc49b43a94024f8500c486042bdb5e4e193cf8f3b944f4fd39ebfc4714a",
+      "npm-reconciled-2026-12-05.json": "73d3b03978f3b6309b0cd7f649dd2949e4a7f677c829b2c234fd2f3cfcc2653b",
+      "npm-reconciled-2026-12-06.json": "8d9cd5d94f490cd20990478249539b99fac4cc1edd91f5cb22f5cfaa3ffcc34a",
+      "npm-reconciled-2026-12-07.json": "84a7388b3871f89986999f36c93aa466f14d57cde7f89f38188fdfc29e162966",
+      "npm-reconciled-2026-12-08.json": "f19a51a6a0de483a408d5ca48d8c5206e09387d6ad867bd12cc9ff7c9362b2b2",
+      "npm-reconciled-2026-12-09.json": "468282bc430d48fc015117053d440dc8910e14a26200210ce028c502851403f7",
+      "npm-reconciled-2026-12-10.json": "6d433d5f9c8ead0fcb40c9949cf181dcbfe2b495a1b92a99fdb3c0a956a23786",
+      "registry-ownership.json": "f5f0b4c0d7faeb6dff3624465432955adbeceab8295534c4ad2bedf0e298d835"
+    },
+    "source_adapter_note": "Legacy collector hashes identify the historical repository implementation. December 11 used bounded public inventory sources listed in source_sha256. No new npm download crawl.",
+    "registry_source": "verified exact maintainer and crates.io owner inventories"
+  },
+  "validation": "Offline audit of frozen ledger against historical head, dated npm response hashes, public repository pagination, crates counters and dashboard watermark.",
+  "displayed": {
+    "dashboard.svg": {
+      "sha256": "c067901a661ca98159656fe24ae87bb62c589c6290baab9f714d1a0ff0ec044c",
+      "npm": "131,016,757",
+      "watermark": "a9e5a8be632a3cd1132123df708442873f03890f20c55a27ae5be1b686816b59",
+      "npm_through": "2026-11-29",
+      "crates_at": "2026-12-11T13:53:26.810445Z",
+      "assets_at": "2026-12-11T13:55:04.753784+00:00"
+    },
+    "dashboard-mobile.svg": {
+      "sha256": "f186905cadc761e62f25f0bdbd0f02b24bf4120721b9c6f75189bceef35eea2c",
+      "npm": "131,016,757",
+      "watermark": "a9e5a8be632a3cd1132123df708442873f03890f20c55a27ae5be1b686816b59",
+      "npm_through": "2026-11-29",
+      "crates_at": "2026-12-11T13:53:26.810445Z",
+      "assets_at": "2026-12-11T13:55:04.753784+00:00"
+    }
+  }
+}

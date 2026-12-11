@@ -1,22 +1,30 @@
 {
   "schema_version": "1.0",
-  "verified_at": "2026-12-02T14:07:27.916687+00:00",
+  "verified_at": "2026-12-11T13:55:04.753784+00:00",
   "github": {
-    "verified_at": "2026-12-02T13:58:42.497298+00:00",
-    "followers": 12731,
+    "verified_at": "2026-12-11T13:54:18.340500+00:00",
+    "followers": 12844,
     "all_owned": {
       "repositories": 236,
-      "stars": 206298,
-      "forks": 27401,
-      "subscribers": 1829,
-      "open_issues_and_prs": 2607
+      "stars": 208819,
+      "forks": 27663,
+      "subscribers": 1848,
+      "open_issues_and_prs": 2773,
+      "open_issues": 1342,
+      "open_prs": 1431,
+      "visible_releases": 2621,
+      "archived": 0
     },
     "nonfork": {
       "repositories": 209,
-      "stars": 206022,
-      "forks": 27320,
-      "subscribers": 1826,
-      "open_issues_and_prs": 2600
+      "stars": 208542,
+      "forks": 27582,
+      "subscribers": 1845,
+      "open_issues_and_prs": 2766,
+      "open_issues": 1338,
+      "open_prs": 1428,
+      "visible_releases": 2617,
+      "archived": 0
     },
     "top_repositories": [
       {
@@ -26,16 +34,19 @@
         "full_name": "ruvnet/RuView",
         "fork": false,
         "archived": false,
-        "open_issues_count": 639,
+        "open_issues_count": 688,
         "html_url": "https://github.com/ruvnet/RuView",
-        "pushed_at": "2026-12-02T12:18:47Z",
-        "stargazers_count": 105857,
-        "forks_count": 13833,
-        "subscribers_count": 917,
+        "pushed_at": "2026-12-11T12:15:54Z",
+        "stargazers_count": 106984,
+        "forks_count": 13934,
+        "subscribers_count": 934,
         "private": false,
-        "stars": 105857,
-        "forks": 13833,
-        "subscribers": 917
+        "stars": 106984,
+        "forks": 13934,
+        "subscribers": 934,
+        "issues_open": 80,
+        "prs_open": 608,
+        "releases_visible": 400
       },
       {
         "id": 995029641,
@@ -44,16 +55,19 @@
         "full_name": "ruvnet/ruflo",
         "fork": false,
         "archived": false,
-        "open_issues_count": 591,
+        "open_issues_count": 619,
         "html_url": "https://github.com/ruvnet/ruflo",
-        "pushed_at": "2026-12-02T07:29:44Z",
-        "stargazers_count": 82775,
-        "forks_count": 9757,
-        "subscribers_count": 482,
+        "pushed_at": "2026-12-11T13:46:06Z",
+        "stargazers_count": 84092,
+        "forks_count": 9905,
+        "subscribers_count": 485,
         "private": false,
-        "stars": 82775,
-        "forks": 9757,
-        "subscribers": 482
+        "stars": 84092,
+        "forks": 9905,
+        "subscribers": 485,
+        "issues_open": 317,
+        "prs_open": 302,
+        "releases_visible": 1778
       },
       {
         "id": 1099547803,
@@ -62,16 +76,19 @@
         "full_name": "ruvnet/RuVector",
         "fork": false,
         "archived": false,
-        "open_issues_count": 302,
+        "open_issues_count": 328,
         "html_url": "https://github.com/ruvnet/RuVector",
-        "pushed_at": "2026-12-01T23:23:21Z",
-        "stargazers_count": 4732,
-        "forks_count": 633,
+        "pushed_at": "2026-12-11T07:20:44Z",
+        "stargazers_count": 4743,
+        "forks_count": 638,
         "subscribers_count": 35,
         "private": false,
-        "stars": 4732,
-        "forks": 633,
-        "subscribers": 35
+        "stars": 4743,
+        "forks": 638,
+        "subscribers": 35,
+        "issues_open": 169,
+        "prs_open": 159,
+        "releases_visible": 48
       },
       {
         "id": 851311691,
@@ -80,16 +97,19 @@
         "full_name": "ruvnet/agentic-flow",
         "fork": false,
         "archived": false,
-        "open_issues_count": 111,
+        "open_issues_count": 112,
         "html_url": "https://github.com/ruvnet/agentic-flow",
         "pushed_at": "2026-11-11T22:15:34Z",
-        "stargazers_count": 850,
-        "forks_count": 178,
-        "subscribers_count": 14,
+        "stargazers_count": 851,
+        "forks_count": 180,
+        "subscribers_count": 13,
         "private": false,
-        "stars": 850,
-        "forks": 178,
-        "subscribers": 14
+        "stars": 851,
+        "forks": 180,
+        "subscribers": 13,
+        "issues_open": 107,
+        "prs_open": 5,
+        "releases_visible": 25
       },
       {
         "id": 1268611404,
@@ -98,16 +118,40 @@
         "full_name": "ruvnet/metaharness",
         "fork": false,
         "archived": false,
-        "open_issues_count": 209,
+        "open_issues_count": 227,
         "html_url": "https://github.com/ruvnet/metaharness",
-        "pushed_at": "2026-12-02T09:31:54Z",
-        "stargazers_count": 767,
-        "forks_count": 104,
+        "pushed_at": "2026-12-11T13:51:37Z",
+        "stargazers_count": 778,
+        "forks_count": 105,
         "subscribers_count": 3,
         "private": false,
-        "stars": 767,
-        "forks": 104,
-        "subscribers": 3
+        "stars": 778,
+        "forks": 105,
+        "subscribers": 3,
+        "issues_open": 166,
+        "prs_open": 61,
+        "releases_visible": 59
+      },
+      {
+        "id": 938364389,
+        "name": "open-claude-code",
+        "created_at": "2025-02-24T20:52:35Z",
+        "full_name": "ruvnet/open-claude-code",
+        "fork": false,
+        "archived": false,
+        "open_issues_count": 27,
+        "html_url": "https://github.com/ruvnet/open-claude-code",
+        "pushed_at": "2026-12-01T03:11:59Z",
+        "stargazers_count": 593,
+        "forks_count": 179,
+        "subscribers_count": 7,
+        "private": false,
+        "stars": 593,
+        "forks": 179,
+        "subscribers": 7,
+        "issues_open": 24,
+        "prs_open": 3,
+        "releases_visible": 161
       },
       {
         "id": 622702308,
@@ -119,31 +163,16 @@
         "open_issues_count": 4,
         "html_url": "https://github.com/ruvnet/Bot-Generator-Bot",
         "pushed_at": "2026-09-11T02:08:49Z",
-        "stargazers_count": 588,
+        "stargazers_count": 587,
         "forks_count": 128,
         "subscribers_count": 15,
         "private": false,
-        "stars": 588,
+        "stars": 587,
         "forks": 128,
-        "subscribers": 15
-      },
-      {
-        "id": 938364389,
-        "name": "open-claude-code",
-        "created_at": "2025-02-24T20:52:35Z",
-        "full_name": "ruvnet/open-claude-code",
-        "fork": false,
-        "archived": false,
-        "open_issues_count": 16,
-        "html_url": "https://github.com/ruvnet/open-claude-code",
-        "pushed_at": "2026-12-01T03:11:59Z",
-        "stargazers_count": 584,
-        "forks_count": 180,
-        "subscribers_count": 7,
-        "private": false,
-        "stars": 584,
-        "forks": 180,
-        "subscribers": 7
+        "subscribers": 15,
+        "issues_open": 2,
+        "prs_open": 2,
+        "releases_visible": 0
       },
       {
         "id": 868947806,
@@ -161,7 +190,10 @@
         "private": false,
         "stars": 479,
         "forks": 92,
-        "subscribers": 13
+        "subscribers": 13,
+        "issues_open": 11,
+        "prs_open": 30,
+        "releases_visible": 0
       },
       {
         "id": 782143036,
@@ -173,13 +205,16 @@
         "open_issues_count": 6,
         "html_url": "https://github.com/ruvnet/rUv-dev",
         "pushed_at": "2026-05-23T08:10:05Z",
-        "stargazers_count": 432,
+        "stargazers_count": 433,
         "forks_count": 80,
         "subscribers_count": 17,
         "private": false,
-        "stars": 432,
+        "stars": 433,
         "forks": 80,
-        "subscribers": 17
+        "subscribers": 17,
+        "issues_open": 4,
+        "prs_open": 2,
+        "releases_visible": 0
       },
       {
         "id": 1009254201,
@@ -188,16 +223,19 @@
         "full_name": "ruvnet/ruv-FANN",
         "fork": false,
         "archived": false,
-        "open_issues_count": 45,
+        "open_issues_count": 46,
         "html_url": "https://github.com/ruvnet/ruv-FANN",
-        "pushed_at": "2026-11-23T01:36:02Z",
-        "stargazers_count": 396,
-        "forks_count": 109,
+        "pushed_at": "2026-12-04T18:37:54Z",
+        "stargazers_count": 397,
+        "forks_count": 110,
         "subscribers_count": 10,
         "private": false,
-        "stars": 396,
-        "forks": 109,
-        "subscribers": 10
+        "stars": 397,
+        "forks": 110,
+        "subscribers": 10,
+        "issues_open": 37,
+        "prs_open": 9,
+        "releases_visible": 11
       },
       {
         "id": 625978582,
@@ -208,14 +246,17 @@
         "archived": false,
         "open_issues_count": 9,
         "html_url": "https://github.com/ruvnet/ruvnet",
-        "pushed_at": "2026-12-01T14:02:11Z",
-        "stargazers_count": 315,
+        "pushed_at": "2026-12-02T14:11:02Z",
+        "stargazers_count": 320,
         "forks_count": 60,
         "subscribers_count": 20,
         "private": false,
-        "stars": 315,
+        "stars": 320,
         "forks": 60,
-        "subscribers": 20
+        "subscribers": 20,
+        "issues_open": 3,
+        "prs_open": 6,
+        "releases_visible": 0
       },
       {
         "id": 725751420,
@@ -227,13 +268,16 @@
         "open_issues_count": 1,
         "html_url": "https://github.com/ruvnet/gpts",
         "pushed_at": "2024-07-18T20:35:05Z",
-        "stargazers_count": 305,
-        "forks_count": 78,
+        "stargazers_count": 306,
+        "forks_count": 79,
         "subscribers_count": 15,
         "private": false,
-        "stars": 305,
-        "forks": 78,
-        "subscribers": 15
+        "stars": 306,
+        "forks": 79,
+        "subscribers": 15,
+        "issues_open": 0,
+        "prs_open": 1,
+        "releases_visible": 0
       },
       {
         "id": 937189446,
@@ -242,16 +286,19 @@
         "full_name": "ruvnet/dspy.ts",
         "fork": false,
         "archived": false,
-        "open_issues_count": 6,
+        "open_issues_count": 8,
         "html_url": "https://github.com/ruvnet/dspy.ts",
         "pushed_at": "2026-11-11T17:37:44Z",
-        "stargazers_count": 274,
-        "forks_count": 38,
+        "stargazers_count": 275,
+        "forks_count": 39,
         "subscribers_count": 3,
         "private": false,
-        "stars": 274,
-        "forks": 38,
-        "subscribers": 3
+        "stars": 275,
+        "forks": 39,
+        "subscribers": 3,
+        "issues_open": 6,
+        "prs_open": 2,
+        "releases_visible": 1
       },
       {
         "id": 912254237,
@@ -263,13 +310,16 @@
         "open_issues_count": 2,
         "html_url": "https://github.com/ruvnet/SynthLang",
         "pushed_at": "2026-05-23T09:30:14Z",
-        "stargazers_count": 272,
-        "forks_count": 61,
+        "stargazers_count": 273,
+        "forks_count": 60,
         "subscribers_count": 5,
         "private": false,
-        "stars": 272,
-        "forks": 61,
-        "subscribers": 5
+        "stars": 273,
+        "forks": 60,
+        "subscribers": 5,
+        "issues_open": 0,
+        "prs_open": 2,
+        "releases_visible": 0
       },
       {
         "id": 611963846,
@@ -287,103 +337,108 @@
         "private": false,
         "stars": 257,
         "forks": 46,
-        "subscribers": 5
+        "subscribers": 5,
+        "issues_open": 1,
+        "prs_open": 1,
+        "releases_visible": 0
       }
     ],
     "clones": null,
     "views": null,
-    "traffic_status": "partial",
-    "source": "data/snapshots/2026-12-02/github-inventory.json",
-    "coverage": "All public owned repositories; 3 connector pages reconciled to 236 distinct public repository IDs; private records excluded before storage"
+    "traffic_status": "partial; full 14-day totals unknown",
+    "source": "data/snapshots/2026-12-11/github-inventory.json",
+    "coverage": "Public owner REST pages 100, 100, 36, 0; 236 distinct IDs matched to 236 GraphQL details. Archived and forked repositories included.",
+    "detail_verified_at": "2026-12-11T13:54:50.390152+00:00",
+    "traffic_source": "data/snapshots/2026-12-11/github-profile-traffic.json"
   },
   "activity": {
     "issues_opened": {
-      "count": 118,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20created%3A2026-11-18..2026-12-01&per_page=1",
-      "definition": "is:issue created:2026-11-18..2026-12-01"
+      "count": 143,
+      "source": "data/snapshots/2026-12-11/github-public-activity.json",
+      "definition": "is:issue created:2026-11-27..2026-12-10",
+      "nonfork_count": 143
     },
     "issues_closed": {
-      "count": 101,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20closed%3A2026-11-18..2026-12-01&per_page=1",
-      "definition": "is:issue closed:2026-11-18..2026-12-01"
+      "count": 56,
+      "source": "data/snapshots/2026-12-11/github-public-activity.json",
+      "definition": "is:issue closed:2026-11-27..2026-12-10",
+      "nonfork_count": 56
     },
     "prs_opened": {
-      "count": 321,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20created%3A2026-11-18..2026-12-01&per_page=1",
-      "definition": "is:pr created:2026-11-18..2026-12-01"
+      "count": 297,
+      "source": "data/snapshots/2026-12-11/github-public-activity.json",
+      "definition": "is:pr created:2026-11-27..2026-12-10",
+      "nonfork_count": 297
     },
     "prs_merged": {
-      "count": 178,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20merged%3A2026-11-18..2026-12-01&per_page=1",
-      "definition": "is:pr merged:2026-11-18..2026-12-01"
+      "count": 140,
+      "source": "data/snapshots/2026-12-11/github-public-activity.json",
+      "definition": "is:pr merged:2026-11-27..2026-12-10",
+      "nonfork_count": 140
     },
-    "window_start": "2026-11-18",
-    "window_end": "2026-12-01",
-    "verified_at": "2026-12-02T13:58:42.497298+00:00"
+    "window_start": "2026-11-27",
+    "window_end": "2026-12-10",
+    "verified_at": "2026-12-11T13:55:03.004785+00:00"
   },
   "npm": {
-    "period_start": "2026-11-18",
-    "period_end": "2026-12-01",
-    "observed_downloads": 7281135,
+    "period_start": "2026-11-27",
+    "period_end": "2026-12-10",
+    "observed_downloads": 1116379,
     "expected_packages": 431,
     "collected_packages": 429,
     "errors": [],
     "daily": {
-      "2026-11-18": 823938,
-      "2026-11-19": 962078,
-      "2026-11-20": 653912,
-      "2026-11-21": 410368,
-      "2026-11-22": 441610,
-      "2026-11-23": 617071,
-      "2026-11-24": 579228,
-      "2026-11-25": 940315,
-      "2026-11-26": 889667,
-      "2026-11-27": 456116,
-      "2026-11-28": 350323,
-      "2026-11-29": 156509,
-      "2026-11-16": 751377,
-      "2026-11-17": 937157,
+      "2026-11-27": 518136,
+      "2026-11-28": 397192,
+      "2026-11-29": 201051,
       "2026-11-30": null,
-      "2026-12-01": null
+      "2026-12-01": null,
+      "2026-12-02": null,
+      "2026-12-03": null,
+      "2026-12-04": null,
+      "2026-12-05": null,
+      "2026-12-06": null,
+      "2026-12-07": null,
+      "2026-12-08": null,
+      "2026-12-09": null,
+      "2026-12-10": null
     },
     "daily_package_coverage": {
-      "2026-11-18": 430,
-      "2026-11-19": 414,
-      "2026-11-20": 395,
-      "2026-11-21": 270,
-      "2026-11-22": 270,
-      "2026-11-23": 270,
-      "2026-11-24": 270,
-      "2026-11-25": 270,
-      "2026-11-26": 270,
-      "2026-11-27": 206,
-      "2026-11-28": 184,
-      "2026-11-29": 121,
-      "2026-11-16": 429,
-      "2026-11-17": 429,
+      "2026-11-27": 253,
+      "2026-11-28": 231,
+      "2026-11-29": 168,
       "2026-11-30": 0,
-      "2026-12-01": 0
+      "2026-12-01": 0,
+      "2026-12-02": 0,
+      "2026-12-03": 0,
+      "2026-12-04": 0,
+      "2026-12-05": 0,
+      "2026-12-06": 0,
+      "2026-12-07": 0,
+      "2026-12-08": 0,
+      "2026-12-09": 0,
+      "2026-12-10": 0
     },
     "missing_days": [
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
     ],
     "status": "429 of 431 inventory packages have retained historical range evidence. Bounded daily observations separately state eligible cohort coverage; historical gaps remain unknown.",
     "all_zero_cohort_days": [],
     "latest_confirmed_daily": {
-      "day": "2026-11-18",
-      "downloads": 823938,
+      "day": "2026-11-20",
       "expected_packages": 430,
       "collected_packages": 430,
       "inventory_packages": 431,
@@ -391,47 +446,37 @@
       "coverage_complete": true,
       "rolling_24_hours": false,
       "period_type": "UTC calendar day",
-      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json",
-      "verified_at": "2026-12-01T14:07:16.462718+00:00",
-      "artifact_sha256": "264d1ec7cc6e6b3d4143b535d783bde043003da76a65c69610c237537054957e",
-      "observed_downloads": 823938,
-      "revision_source": "data/snapshots/2026-12-02/npm-ledger-revisions.json",
-      "revision_checked_at": "2026-12-02T14:07:27.916687+00:00",
-      "composite_provenance": "Complete normalized daily observation with keyed revisions; source-specific retrieval times are retained."
+      "downloads": 700692,
+      "observed_downloads": 700692,
+      "verified_at": "2026-12-02T14:31:15.219443+00:00",
+      "source": "data/snapshots/2026-12-11/npm-reconciled-2026-11-20.json",
+      "artifact_sha256": "f92ade2c6e3b43e93e4e183192ef43a99dd544806d9230580904af8d6f39940f"
     },
     "provisional_days": [
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29"
     ],
-    "confirmed_days": 1,
+    "confirmed_days": 0,
     "unknown_days": [
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
     ],
     "note": "Observed provider download events include provisional dates; full confirmed totals stay null where provider data or coverage is incomplete. Not lifetime downloads.",
     "daily_latest": {
-      "day": "2026-11-18",
-      "downloads": 823938,
+      "day": "2026-11-20",
       "expected_packages": 430,
       "collected_packages": 430,
       "inventory_packages": 431,
@@ -439,199 +484,47 @@
       "coverage_complete": true,
       "rolling_24_hours": false,
       "period_type": "UTC calendar day",
-      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-18.json",
-      "verified_at": "2026-12-01T14:07:16.462718+00:00",
-      "artifact_sha256": "264d1ec7cc6e6b3d4143b535d783bde043003da76a65c69610c237537054957e",
-      "observed_downloads": 823938,
-      "revision_source": "data/snapshots/2026-12-02/npm-ledger-revisions.json",
-      "revision_checked_at": "2026-12-02T14:07:27.916687+00:00",
-      "composite_provenance": "Complete normalized daily observation with keyed revisions; source-specific retrieval times are retained."
+      "downloads": 700692,
+      "observed_downloads": 700692,
+      "verified_at": "2026-12-02T14:31:15.219443+00:00",
+      "source": "data/snapshots/2026-12-11/npm-reconciled-2026-11-20.json",
+      "artifact_sha256": "f92ade2c6e3b43e93e4e183192ef43a99dd544806d9230580904af8d6f39940f"
     },
     "daily_attempt": {
-      "provider_data_provisional": true,
-      "collection_coverage_complete": false,
-      "status": "partial",
       "day": "2026-11-29",
-      "downloads": null,
-      "observed_downloads": 156509,
       "expected_packages": 430,
-      "collected_packages": 121,
+      "collected_packages": 168,
       "inventory_packages": 431,
       "excluded_postwindow_packages": 1,
       "coverage_complete": false,
       "rolling_24_hours": false,
       "period_type": "UTC calendar day",
-      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json",
-      "verified_at": "2026-12-02T14:07:27.916687+00:00",
-      "artifact_sha256": "df79f45a922976c7dd2fffdedc08c7edd87ab192599e334618da057fecb1f78f"
+      "downloads": null,
+      "observed_downloads": 201051,
+      "verified_at": "2026-12-02T14:31:15.219443+00:00",
+      "source": "data/snapshots/2026-12-11/npm-reconciled-2026-11-29.json",
+      "artifact_sha256": "8f120f8b380b4b2f6a62b260cbf7bac430e02650ae14847f0bbe734de95f2344",
+      "provider_data_provisional": true,
+      "collection_coverage_complete": false,
+      "status": "partial"
     },
     "latest_confirmed_daily_scope": "Latest confirmed eligible UTC daily cohort; partial provider observations remain separate.",
     "daily_eligible_coverage": {
-      "2026-11-10": {
-        "expected": 428,
-        "collected": 428,
-        "excluded_postwindow": 2,
-        "complete": true
-      },
-      "2026-11-09": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-11": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-12": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-13": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-14": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-02": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 2,
-        "complete": true
-      },
-      "2026-11-03": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 2,
-        "complete": true
-      },
-      "2026-11-04": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-05": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-06": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-07": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-08": {
-        "expected": 427,
-        "collected": 427,
-        "excluded_postwindow": 3,
-        "complete": true
-      },
-      "2026-11-15": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-16": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 2,
-        "complete": true
-      },
-      "2026-11-17": {
-        "expected": 429,
-        "collected": 429,
-        "excluded_postwindow": 2,
-        "complete": true
-      },
-      "2026-11-18": {
-        "expected": 430,
-        "collected": 430,
-        "excluded_postwindow": 1,
-        "complete": true
-      },
-      "2026-11-19": {
-        "expected": 430,
-        "collected": 414,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-20": {
-        "expected": 430,
-        "collected": 395,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-21": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-22": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-23": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-24": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-25": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
-      "2026-11-26": {
-        "expected": 430,
-        "collected": 270,
-        "excluded_postwindow": 1,
-        "complete": false
-      },
       "2026-11-27": {
         "expected": 430,
-        "collected": 206,
+        "collected": 253,
         "excluded_postwindow": 1,
         "complete": false
       },
       "2026-11-28": {
         "expected": 430,
-        "collected": 184,
+        "collected": 231,
         "excluded_postwindow": 1,
         "complete": false
       },
       "2026-11-29": {
         "expected": 430,
-        "collected": 121,
+        "collected": 168,
         "excluded_postwindow": 1,
         "complete": false
       },
@@ -646,17 +539,71 @@
         "collected": 0,
         "excluded_postwindow": 0,
         "complete": false
+      },
+      "2026-12-02": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-03": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-04": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-05": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-06": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-07": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-08": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-09": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
+      },
+      "2026-12-10": {
+        "expected": 431,
+        "collected": 0,
+        "excluded_postwindow": 0,
+        "complete": false
       }
     },
     "comparison_windows": {
       "last_7_days": {
-        "start": "2026-11-25",
-        "end": "2026-12-01",
+        "start": "2026-12-04",
+        "end": "2026-12-10",
         "fixed_cohort": 431,
-        "observed_downloads": 2792930,
-        "expected_cells": 3012,
-        "observed_cells": 1051,
-        "missing_cells": 1961,
+        "observed_downloads": null,
+        "expected_cells": 3017,
+        "observed_cells": 0,
+        "missing_cells": 3017,
         "complete": false,
         "exact_total": null,
         "growth": null,
@@ -664,23 +611,17 @@
           "@metaharness/artex-defense": "2026-11-18T04:48:05.337Z",
           "@claude-flow/phone-host": "2026-11-30T20:21:45.567Z"
         },
-        "daily_package_coverage": {
-          "2026-11-25": 270,
-          "2026-11-26": 270,
-          "2026-11-27": 206,
-          "2026-11-28": 184,
-          "2026-11-29": 121
-        },
+        "daily_package_coverage": {},
         "note": "Incomplete sums are observed lower bounds; growth stays null."
       },
       "last_30_days": {
-        "start": "2026-11-02",
-        "end": "2026-12-01",
+        "start": "2026-11-11",
+        "end": "2026-12-10",
         "fixed_cohort": 431,
-        "observed_downloads": 21151052,
-        "expected_cells": 12886,
-        "observed_cells": 10234,
-        "missing_cells": 2652,
+        "observed_downloads": 13562186,
+        "expected_cells": 12904,
+        "observed_cells": 6847,
+        "missing_cells": 6057,
         "complete": false,
         "exact_total": null,
         "growth": null,
@@ -689,15 +630,6 @@
           "@claude-flow/phone-host": "2026-11-30T20:21:45.567Z"
         },
         "daily_package_coverage": {
-          "2026-11-02": 429,
-          "2026-11-03": 429,
-          "2026-11-04": 429,
-          "2026-11-05": 429,
-          "2026-11-06": 429,
-          "2026-11-07": 429,
-          "2026-11-08": 429,
-          "2026-11-09": 429,
-          "2026-11-10": 429,
           "2026-11-11": 429,
           "2026-11-12": 429,
           "2026-11-13": 429,
@@ -706,28 +638,28 @@
           "2026-11-16": 429,
           "2026-11-17": 429,
           "2026-11-18": 430,
-          "2026-11-19": 414,
-          "2026-11-20": 395,
-          "2026-11-21": 270,
-          "2026-11-22": 270,
-          "2026-11-23": 270,
-          "2026-11-24": 270,
-          "2026-11-25": 270,
-          "2026-11-26": 270,
-          "2026-11-27": 206,
-          "2026-11-28": 184,
-          "2026-11-29": 121
+          "2026-11-19": 430,
+          "2026-11-20": 430,
+          "2026-11-21": 317,
+          "2026-11-22": 317,
+          "2026-11-23": 317,
+          "2026-11-24": 317,
+          "2026-11-25": 317,
+          "2026-11-26": 317,
+          "2026-11-27": 253,
+          "2026-11-28": 231,
+          "2026-11-29": 168
         },
         "note": "Incomplete sums are observed lower bounds; growth stays null."
       },
       "preceding_30_days": {
-        "start": "2026-10-03",
-        "end": "2026-11-01",
+        "start": "2026-10-12",
+        "end": "2026-11-10",
         "fixed_cohort": 431,
-        "observed_downloads": 15872783,
+        "observed_downloads": 18723921,
         "expected_cells": 12870,
-        "observed_cells": 10098,
-        "missing_cells": 2772,
+        "observed_cells": 10751,
+        "missing_cells": 2119,
         "complete": false,
         "exact_total": null,
         "growth": null,
@@ -736,14 +668,6 @@
           "@claude-flow/phone-host": "2026-11-30T20:21:45.567Z"
         },
         "daily_package_coverage": {
-          "2026-10-03": 401,
-          "2026-10-04": 401,
-          "2026-10-05": 401,
-          "2026-10-07": 401,
-          "2026-10-08": 401,
-          "2026-10-09": 401,
-          "2026-10-10": 401,
-          "2026-10-11": 401,
           "2026-10-12": 401,
           "2026-10-13": 401,
           "2026-10-16": 401,
@@ -760,12 +684,21 @@
           "2026-10-29": 410,
           "2026-10-30": 410,
           "2026-10-31": 410,
-          "2026-11-01": 410
+          "2026-11-01": 410,
+          "2026-11-02": 429,
+          "2026-11-03": 429,
+          "2026-11-04": 429,
+          "2026-11-05": 429,
+          "2026-11-06": 429,
+          "2026-11-07": 429,
+          "2026-11-08": 429,
+          "2026-11-09": 429,
+          "2026-11-10": 429
         },
         "note": "Incomplete sums are observed lower bounds; growth stays null."
       }
     },
-    "verified_at": "2026-11-16T05:42:34.125747Z",
+    "verified_at": "2026-12-02T14:31:15.219443+00:00",
     "latest_registry_reported_daily": {
       "verified_at": "2026-11-16T05:42:27.470459Z",
       "day": "2026-11-15",
@@ -778,24 +711,31 @@
       "status": "latest positive completed UTC date; excludes newer provisional all-zero dates"
     },
     "latest_closed_utc_day": {
-      "day": "2026-12-01",
+      "day": "2026-12-10",
       "expected_packages": 431,
       "collected_packages": 0,
-      "observed_downloads": null,
+      "inventory_packages": 431,
+      "excluded_postwindow_packages": 0,
+      "coverage_complete": false,
+      "rolling_24_hours": false,
+      "period_type": "UTC calendar day",
       "downloads": null,
+      "observed_downloads": null,
       "verified_at": null,
-      "source": "data/snapshots/2026-12-02/npm-reconciled-2026-12-01.json",
+      "source": "data/snapshots/2026-12-11/npm-reconciled-2026-12-10.json",
+      "artifact_sha256": "6d433d5f9c8ead0fcb40c9949cf181dcbfe2b495a1b92a99fdb3c0a956a23786",
       "status": "not_requested_fixed_target_nov29"
     }
   },
   "crates_io": {
     "crate_count": 501,
-    "cumulative_downloads": 2335298,
-    "verified_at": "2026-12-02T13:59:26.222891Z",
-    "source": "https://crates.io/api/v1/crates?user_id=339999"
+    "cumulative_downloads": 2394446,
+    "verified_at": "2026-12-11T13:53:26.810445Z",
+    "source": "https://crates.io/api/v1/crates?user_id=339999",
+    "evidence_path": "data/snapshots/2026-12-11/crates-inventory.json"
   },
   "release_assets": {
-    "coverage": "All 236 public owned repositories",
+    "coverage": "Historical complete inventory of 236 public owned repositories as of 2026-12-02T13:58:42.497298+00:00",
     "releases": 2600,
     "published_in_14_day_window": 34,
     "current_assets": 1137,
@@ -804,7 +744,24 @@
     "retained_missing_assets": 8,
     "source": "https://api.github.com/repos/{owner}/{repo}/releases",
     "inventory_path": "data/snapshots/2026-12-02/github-release-inventory.json",
-    "subscribers": 1829
+    "subscribers": 1829,
+    "verified_at": "2026-12-02T13:58:42.497298+00:00",
+    "latest_full_inventory_verified_at": "2026-12-02T13:58:42.497298+00:00",
+    "latest_current_asset_downloads": null,
+    "latest_published_release_count": null,
+    "latest_published_in_14_day_window": null,
+    "retained_last_known_downloads": 126190,
+    "retained_last_known_at": "2026-12-11T13:55:04.753784+00:00",
+    "retained_counting_rule": "Latest cumulative count per stable asset ID. Eight counts updated; all other assets retain their last observation. Not a current full inventory.",
+    "panel_coverage": {
+      "covered": 8,
+      "eligible_cached_assets": 1137,
+      "observed": 14468,
+      "observed_at": "2026-12-11T13:55:04.753784+00:00",
+      "dec2_same_ids": 13930,
+      "prior_same_ids": 14410
+    },
+    "panel_source": "data/snapshots/2026-12-11/github-release-asset-panel.json"
   },
   "uncollected": [
     "Commits and contributors"
@@ -812,9 +769,9 @@
   "validation": {
     "github_pagination_reconciled": true,
     "github_public_repository_ids_unique": true,
-    "release_pagination_complete_repositories": 236,
+    "release_pagination_complete_repositories": 0,
     "actions_pagination_complete_repositories": 0,
-    "unique_daily_keys": 55580,
+    "unique_daily_keys": 56070,
     "replay_idempotent": true,
     "daily_total_reconciliation": true,
     "download_milestone_reconciliation": true,
@@ -826,22 +783,28 @@
     "npm_download_package_coverage_complete": false,
     "npm_unavailable_packages": 0,
     "missing_days_recorded": [
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
     ],
     "daily_point_total_reconciliation": true,
-    "daily_point_cohort_complete": false
+    "daily_point_cohort_complete": false,
+    "source_cells_per_metric": {
+      "clones": 1170,
+      "views": 1170
+    },
+    "pinned_nov29_missing_packages": 262
   },
   "actions": {
     "count": null,
@@ -851,14 +814,16 @@
   },
   "open_items": {
     "open_issues": {
-      "count": 1280,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Aissue%20is%3Aopen&per_page=1",
-      "checked_at": "2026-12-02T13:58:42.497298+00:00"
+      "count": 1342,
+      "source": "data/snapshots/2026-12-11/github-inventory.json",
+      "checked_at": "2026-12-11T13:54:50.390152+00:00",
+      "nonfork_count": 1338
     },
     "open_prs": {
-      "count": 1324,
-      "source": "https://api.github.com/search/issues?q=user%3Aruvnet%20is%3Apublic%20is%3Apr%20is%3Aopen&per_page=1",
-      "checked_at": "2026-12-02T13:58:42.497298+00:00"
+      "count": 1431,
+      "source": "data/snapshots/2026-12-11/github-inventory.json",
+      "checked_at": "2026-12-11T13:54:50.390152+00:00",
+      "nonfork_count": 1428
     }
   },
   "download_milestone": {
@@ -872,15 +837,15 @@
     "npm_increment_package_coverage": 429,
     "npm_expected_packages": 431,
     "npm_observed_total": 120946142,
-    "crates_io_cumulative": 2335298,
-    "combined_observed": 123281440,
+    "crates_io_cumulative": 2394446,
+    "combined_observed": 123340588,
     "remaining": 0,
     "status": "Observed lower bound; collected API responses may contain provider reporting gaps; 429 of 431 inventory packages have download-range evidence",
     "baseline_source": "data/snapshots/2026-11-16/npm-downloads.json",
     "increment_source": "data/snapshots/2026-11-16/npm-downloads.json",
     "npm_verified_at": "2026-11-16T05:42:27.470459Z",
     "npm_reported_through": "2026-11-15",
-    "crates_io_verified_at": "2026-12-02T13:59:26.222891Z",
+    "crates_io_verified_at": "2026-12-11T13:53:26.810445Z",
     "internal_all_zero_cohort_days": [
       "2026-09-07",
       "2026-09-08",
@@ -895,49 +860,63 @@
   },
   "snapshot_delta": {
     "repositories": 0,
-    "stars": 169,
-    "forks": 30,
-    "followers": 24
+    "stars": 318,
+    "forks": 44,
+    "followers": 9,
+    "comparison_verified_at": "2026-12-10T13:36:28.081770+00:00",
+    "current_verified_at": "2026-12-11T13:54:18.340500+00:00",
+    "definition": "Signed change in current gauges at two observations across 236 matched public repositories."
   },
   "traffic": {
     "observed_since": "2026-09-30",
-    "through": "2026-12-01",
-    "window_start": "2026-11-18",
-    "window_end": "2026-12-01",
+    "through": "2026-12-10",
+    "window_start": "2026-11-27",
+    "window_end": "2026-12-10",
     "clone_events_last_14_complete_utc_days": null,
     "view_events_last_14_complete_utc_days": null,
-    "known_clone_events_in_requested_window": 585255,
-    "known_view_events_in_requested_window": 125780,
+    "known_clone_events_in_requested_window": 187327,
+    "known_view_events_in_requested_window": 44066,
     "coverage_status": "partial",
     "expected_cells_per_metric": 3304,
-    "source_cells_per_metric": 3285,
-    "missing_cells_per_metric": 19,
+    "source_cells_per_metric": 1170,
+    "missing_cells_per_metric": 2134,
     "missing_days": [
-      "2026-11-18",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
     ],
-    "clone_events_observed_since": 3262580,
-    "view_events_observed_since": 800370,
-    "repositories_with_clone_coverage": 236,
-    "repositories_with_view_coverage": 236,
+    "clone_events_observed_since": 3262725,
+    "view_events_observed_since": 801466,
+    "repositories_with_clone_coverage": 235,
+    "repositories_with_view_coverage": 235,
     "unique_cloners_across_repositories": null,
     "unique_visitors_across_repositories": null,
-    "source": "GitHub owner-authorized traffic API via ruOS; see dated repository rows"
+    "source": "Authorized profile repository sample plus existing repository-level daily ledger. GitHub connector lacks traffic endpoints. Full current collection was unavailable; historical cells retain their original dates.",
+    "profile_sample_source": "data/snapshots/2026-12-11/github-profile-traffic.json",
+    "profile_cell_source": "data/snapshots/2026-12-11/github-traffic-daily-cells.json",
+    "latest_activity_observed_date": "2026-12-09"
   },
   "source_watermark": {
     "schema_version": 1,
     "repository": "ruvnet/ruvnet",
-    "snapshot_date": "2026-12-02",
-    "default_branch_base_sha": "30d11ed9910f034cd9a22d3232ad855458dc3039",
-    "github_verified_at": "2026-12-02T13:58:42.497298+00:00",
-    "npm_inventory_verified_at": "2026-12-02T13:59:13.227236Z",
+    "snapshot_date": "2026-12-11",
+    "default_branch_base_sha": "ccbdef0fd98b33a95637f4b1eaaf624bc0ebc306",
+    "github_verified_at": "2026-12-11T13:54:18.340500+00:00",
+    "npm_inventory_verified_at": "2026-12-11T13:53:13.678627Z",
     "npm_downloads_verified_at": "2026-11-16T05:42:27.470459Z",
-    "npm_daily_verified_at": "2026-12-02T14:07:27.916687+00:00",
-    "crates_io_verified_at": "2026-12-02T13:59:26.222891Z",
+    "npm_daily_verified_at": "2026-12-02T14:31:15.219443+00:00",
+    "crates_io_verified_at": "2026-12-11T13:53:26.810445Z",
     "public_repository_ids": 236,
     "pagination_offsets": [
       0,
@@ -945,37 +924,46 @@
       200
     ],
     "activity_window_utc": {
-      "start": "2026-11-18",
-      "end": "2026-12-01",
+      "start": "2026-11-27",
+      "end": "2026-12-10",
       "complete_days": 14
     },
-    "source_version": "ecosystem snapshot v1 with independent completed daily range overlay",
+    "source_version": "December 11 compact public survey, reconciled dated daily cells; uncollected metrics retain their own historical timestamps",
     "traffic_coverage": {
       "expected_cells_per_metric": 3304,
       "missing_cells_per_metric": {
-        "clones": 19,
-        "views": 19
+        "clones": 2134,
+        "views": 2134
+      },
+      "source_cells_per_metric": {
+        "clones": 1170,
+        "views": 1170
       },
       "fresh_api_cells_per_metric": {
-        "clones": 3285,
-        "views": 3285
+        "clones": 13,
+        "views": 13
       },
       "historical_backfill_cells_per_metric": {
-        "clones": 0,
-        "views": 0
+        "clones": 1157,
+        "views": 1157
       },
       "precreation_zero_cells_per_metric": {
         "clones": 0,
         "views": 0
       },
-      "repositories": 236
+      "repositories": 1,
+      "eligible_repositories": 236,
+      "through": "2026-12-10"
     },
     "npm_coverage": {
       "packages": 431,
       "range_packages": 429,
-      "daily_observed_packages": 121,
+      "daily_observed_packages": 168,
       "daily_date": "2026-11-29",
-      "current_utc_day_excluded": true
+      "current_utc_day_excluded": true,
+      "eligible_on_daily_date": 430,
+      "latest_closed_utc": "2026-12-10",
+      "missing_on_pinned_date": 262
     },
     "crates_io_coverage": {
       "crates": 501
@@ -983,74 +971,85 @@
     "release_coverage": {
       "repositories": 236,
       "releases": 2600,
-      "assets": 1137
+      "assets": 1137,
+      "verified_at": "2026-12-02T13:58:42.497298+00:00",
+      "historical_full_inventory": true,
+      "current_full_inventory": false,
+      "latest_current_downloads": null,
+      "asset_panel_observed_at": "2026-12-11T13:55:04.753784+00:00",
+      "sampled_assets": 8
     },
     "github_pagination": {
       "per_page": 100,
       "terminal_page": 4,
       "terminal_page_count": 0,
       "unique_repository_ids": 236,
-      "complete": true
+      "complete": true,
+      "page_counts": [
+        100,
+        100,
+        36,
+        0
+      ]
     },
     "actions_runs": null,
     "actions_blocker": "GitHub Actions complete window enumeration not performed within the bounded API budget; no workflow activity total claimed.",
     "refresh-registry-metrics.py_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
-    "update-ecosystem-snapshot.py_sha256": "e208da6b9c29f52ad282e148e0025c8438b3c7b009f723cf2e80c3e11b8f688e",
+    "update-ecosystem-snapshot.py_sha256": "95e889e9613ba93dbce886bf81f27a299fa66fcb1059155b235c6aacda4015c0",
     "render-visual-profile.py_sha256": "42db3e17ed782dbeae8f9fc570740cd2730973f133ccc583d3bce181658cf026",
-    "profile_downloads.py_sha256": "10ace95d4d72e413e76ac1dc10c92c1b5a3ece87c2f1a1aae047c741586cb3ba",
+    "profile_downloads.py_sha256": "d805dd205ddec6ee0f40cb1f22e1afc9878a57484ae6141eb02290d2a2745eb0",
     "render-registry-metrics.mjs_sha256": "0b7f1dd8b953405ddcb3916d91aad839f7b0ea7b5e2f370d173f2f8d4005e433",
     "verify-profile.mjs_sha256": "b418399102da79c83c72c5fd57d12ca0b23164077f5295bd05f9441885e1b0c0",
     "collector_sha256": "1d2b5f1e10ce7280c6edbf898cc1e372de305812136d2d6ebad1fdb3f77d81d5",
     "github_adapter_sha256": "329c778f4b8aaf2546c25099a9a8bc1ccce0789c5b2dad369c9f2c15f14cb3ee",
     "source_sha256": {
-      "github-inventory.json": "524fd650c9d998fc6105900a8141393ffc8c64352dfbf4637b7adb23cf5112e1",
-      "github-release-inventory.json": "c4904848aacba91ccdfb596eaba8faf1d4b755cea727b4f51e7ee81efdf26969",
-      "github-traffic-inventory.json": "ba4fb0569cb07a6bbb10323620574b92f2bebdcd94069459213e32469570b8d3",
-      "npm-inventory.json": "f2da7d435ddccff3c18f865504860665e983248ed421d32c00d7c22b71c1278e",
-      "crates-inventory.json": "e48e1178a92365532e350494206b8ab5322b395cd08bd8491d44c31ef9a0022b",
-      "npm-reconciled-2026-11-16.json": "0e18f487797c4bcc8f51e0678cf925585bd6596437bb371b16b9554905c2a7ef",
-      "npm-reconciled-2026-11-17.json": "8d733d070075af69868519934d84c4484ae9e4e73ac25ca88e59c799542e2285",
-      "npm-reconciled-2026-11-18.json": "264d1ec7cc6e6b3d4143b535d783bde043003da76a65c69610c237537054957e",
-      "npm-reconciled-2026-11-19.json": "a9134004fb04999380d6f4a77619fb690879884c42d97b8f8f3ad1e501922f7e",
-      "npm-reconciled-2026-11-20.json": "32ffbffcf500a5a8421c33f38ec91f98f5e5b61465290dd1917ccd16a1204cbe",
-      "npm-reconciled-2026-11-21.json": "50bbd49ccf98d6b33d3b80384e44164110af721b3be1fcfb7f6f9ef238c632aa",
-      "npm-reconciled-2026-11-22.json": "71d672e290e4a0aa22afa7777708ef7316003e15b819968fa3373c703b1a704c",
-      "npm-reconciled-2026-11-23.json": "365bbf5f0ecfebc124d87a4fbdd945739b1b8f0a564fb7e323b211a02f064c18",
-      "npm-reconciled-2026-11-24.json": "73b5b5d756981c32d61fed34c5d7e4db0e5fe8c08709c9cecabe688ff7610e5a",
-      "npm-reconciled-2026-11-25.json": "186cb46a41276857a21db2b0629ebbb13849a76891503063c98ab9555a224551",
-      "npm-reconciled-2026-11-26.json": "e36cfebaa44da2a73a862418356b1e7918e2aae0d156690a720cd555f8ec8f61",
-      "npm-reconciled-2026-11-27.json": "5a4701d900c5614bd407ca5b1176098d53b2c758d0ae0adaa15381f0787ab094",
-      "npm-reconciled-2026-11-28.json": "b69b72daee31f1d8d3e3f1e293164e2387609cac212dcb3f18b32a6504085dfb",
-      "npm-reconciled-2026-11-29.json": "df79f45a922976c7dd2fffdedc08c7edd87ab192599e334618da057fecb1f78f",
-      "npm-reconciled-2026-11-30.json": "6d8200ac61028bb462f097246bfed2b2307c162a64bb349190395e6ba1597612",
-      "npm-reconciled-2026-12-01.json": "2f8924e50907a2b902b38765a391b24db600a9b4846f6f7120182d0e73dc0064",
-      "npm-weekly-subset.json": "46b1e0e0f13c64ed34b1382b9b4c8b1c1cdcf0c28919f7c7664ee4b0463a5058",
-      "npm-new-manifests.json": "1f5c879e755663143297a91deec32027a6b24e92dca33fd9973c38574e069dc2",
-      "npm-downloads.json": "da7452e2d272fbebd69134054c07ccb18987b26cb357dc3ff0d4d2ae9d9994fb",
-      "npm-completed-backfill.json": "6fe516f86d2b475c1baf45b1d7134a2a0bea19bf97c97bef37c7d8fd81e41e41",
-      "integration-health-receipt.json": "6ea9b732c4417a97fda98e26dbfc6a22862861412dc49eaa9d78755500da87cd",
-      "package-weave-plan.json": "c07a7862de396380a32741302d783124f40855101f2c381fb15575518baf7860",
-      "registry-validation.json": "0500cc503a840f904c1dc97d9835bc1de2de9d006c23b06d53603b0ee0299ba3",
-      "npm-goal-reconciliation.json": "33e7762e89203ad539c62d7ae0e41cb635d965914c4386d9939a0dd723751245",
-      "npm-prior-covered-ledger.json": "6897475ee079a3ae7e596b9868478cc31583c2dcdf02cd22a716ddd8d4addba5",
-      "npm-daily-revisions.json": "d1777eea8992815f836c38ac9c55cfd6e25c78789ed6057bd835eed5dcf406e5",
-      "npm-worker-intent.json": "d2ee266d22f2a6521cdf194d9419e49dbdc38d1cdf880ecffd10608672d0a952",
-      "npm-worker-outcome.json": "1e2714e4e4daf2cbe956ddb677410f8c6cf0f58585314a9dd2990a26c01a6c94",
-      "npm-fixed-target-outcome.json": "5bcee32e6a48bd14acf2e571e96fb68641c785d48dd311b5da6feda1db2d120e",
-      "pilot-source-manifests.json": "38e32752a0d6eca4c3246e2526fa54cdf008931739c5294034cdc371973d53a3",
-      "kge-pilot-source-review.json": "a6575145527cc9f3debe2c15cfa14fded0c1b3bc2cc6798186bb5367e36de68e",
-      "darwin-candidate-review.json": "37a429038b9f926818f3556198c077482d3dd65c2fab84706a0000ea41b9c12d",
-      "adoption-observation.json": "ded2fa8fd96ef718b1cb466711089ee25b3c74a4b8d9847879f347c6a2619dae"
-    }
+      "crates-inventory.json": "8820d711ad5611162534ea4014c67a7f100dd78991dbc5e7ed34815e5694209a",
+      "github-gauge-comparison.json": "2ccfbd83c19d76338f5882763f352532173a9c4afbba2341356436469289001c",
+      "github-inventory.json": "7e82a101a9fcdbc7d32c3f4e70e2c4f9f4b0f9b6d19ff71c0112c7492fd001fa",
+      "github-profile-traffic.json": "96d20f431d0573fbc01339a210004e28e58dbd0231a6a6bcdf4fb98c8142cfe0",
+      "github-public-activity.json": "d3e1d355c66c1290b1aa7c5801cd5d880b136a058adffaa5d24612e1f5959691",
+      "github-release-asset-panel.json": "bd89ac9f32a91d606e3b02a435731b963625f2ff6eb9e25cc6d6c2650e4c4d36",
+      "github-traffic-daily-cells.json": "f1abdefaf61f99e8c455e1eb11741e3b846d459d8ffd6ab929824727fa1476b7",
+      "github-validation.json": "1a31630555a2412105a3febde2921ad8962a7ba4a50d42031ff18ab7703fec3b",
+      "npm-goal-reconciliation.json": "e8fdc5a5c2ace6a0f22dc167cf6437ef549c286198f2a773ca1c8c0c687b5d20",
+      "npm-inventory.json": "40fc62babb26c80222efc32350200c6b8203de83a2ad7cbb9cf12f0ad6259a18",
+      "npm-new-manifests.json": "17186e299ce17e308aa66c732e3a9f9284da9ac2bf9d8ab2f8fcd983127d9ea3",
+      "npm-range-cache-replay.json": "6483c69bc634bc1b486880e7f78b17af0e27641be7b0ab80634c41d0f37358c8",
+      "npm-reconciled-2026-11-19.json": "437f958fbb206c43c94f1dcabd73d9892a86aaf5f36be0046abb6dcd754c0f7a",
+      "npm-reconciled-2026-11-20.json": "f92ade2c6e3b43e93e4e183192ef43a99dd544806d9230580904af8d6f39940f",
+      "npm-reconciled-2026-11-21.json": "f0058d22e4d5ca85ef5dd656bdb2cfadab2c4e8f4541a3e4f46b0c7eab24e967",
+      "npm-reconciled-2026-11-22.json": "bb97aa5766e3c96ad615d72f042f58992d3d247b2a29b161919b8d705d24d6f5",
+      "npm-reconciled-2026-11-23.json": "4508d3260398cfeaa5fdd952511b31ecc5af6301393c30183d513b56b79755de",
+      "npm-reconciled-2026-11-24.json": "9b22a2f00095d654695b869f10d551a64bc5cf200483ce9ba73d131ebfb8aee8",
+      "npm-reconciled-2026-11-25.json": "659be81fa3746d4bd3fb9e29589d83847df7d0fa1bfedbaa03111606447f3ee7",
+      "npm-reconciled-2026-11-26.json": "d32046c98f517008687fa357e39211c2d9339b357e8989213d6625225bc37889",
+      "npm-reconciled-2026-11-27.json": "bd5e1171c00db9b766618eb2227cebbeb20485043226054dc16d7b760b4ec064",
+      "npm-reconciled-2026-11-28.json": "c1e87d5b605d9bb94bfe6608461a042be6bf1f16bd7f86120eadb51df0539d83",
+      "npm-reconciled-2026-11-29.json": "8f120f8b380b4b2f6a62b260cbf7bac430e02650ae14847f0bbe734de95f2344",
+      "npm-reconciled-2026-11-30.json": "5ceaec1887e3e58207b7ea042f3617dc45680901bfa36b314fc6af2141ee0dc7",
+      "npm-reconciled-2026-12-01.json": "6955a6fcc9320b237a1d23359e3e96a553292233d06834ca5e4fab22d1fa8b64",
+      "npm-reconciled-2026-12-02.json": "76ad6ac3b04a749a05240a5c55310d3776ac7c788faf27e30b557a2880553f27",
+      "npm-reconciled-2026-12-03.json": "8a966f1675ce08f105c10d657b45ee5fc63f04f30ab9af296c930bdb7238946f",
+      "npm-reconciled-2026-12-04.json": "07a37fc49b43a94024f8500c486042bdb5e4e193cf8f3b944f4fd39ebfc4714a",
+      "npm-reconciled-2026-12-05.json": "73d3b03978f3b6309b0cd7f649dd2949e4a7f677c829b2c234fd2f3cfcc2653b",
+      "npm-reconciled-2026-12-06.json": "8d9cd5d94f490cd20990478249539b99fac4cc1edd91f5cb22f5cfaa3ffcc34a",
+      "npm-reconciled-2026-12-07.json": "84a7388b3871f89986999f36c93aa466f14d57cde7f89f38188fdfc29e162966",
+      "npm-reconciled-2026-12-08.json": "f19a51a6a0de483a408d5ca48d8c5206e09387d6ad867bd12cc9ff7c9362b2b2",
+      "npm-reconciled-2026-12-09.json": "468282bc430d48fc015117053d440dc8910e14a26200210ce028c502851403f7",
+      "npm-reconciled-2026-12-10.json": "6d433d5f9c8ead0fcb40c9949cf181dcbfe2b495a1b92a99fdb3c0a956a23786",
+      "registry-ownership.json": "f5f0b4c0d7faeb6dff3624465432955adbeceab8295534c4ad2bedf0e298d835"
+    },
+    "source_adapter_note": "Legacy collector hashes identify the historical repository implementation. December 11 used bounded public inventory sources listed in source_sha256. No new npm download crawl.",
+    "registry_source": "verified exact maintainer and crates.io owner inventories"
   },
   "npm_billion_goal": {
     "target": 1000000000,
     "observed_since": "2025-10-01",
-    "observed_download_events_lower_bound": 130432269,
-    "remaining_upper_bound": 869567731,
+    "observed_download_events_lower_bound": 131016757,
+    "remaining_upper_bound": 868983243,
     "baseline_source": "data/snapshots/2026-11-16/npm-downloads.json",
     "baseline_through": "2026-11-15",
-    "nonoverlapping_daily_increment": 8969669,
+    "nonoverlapping_daily_increment": 9554157,
     "increment_dates": [
       "2026-11-16",
       "2026-11-17",
@@ -1069,8 +1068,6 @@
     ],
     "increment_source": "data/ecosystem-daily-ledger.json",
     "missing_increment_dates": [
-      "2026-11-19",
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -1079,7 +1076,18 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
     ],
     "basis": "npm only fixed-start observed range plus disjoint canonical completed daily cells. Historical coverage gaps make this a lower bound; not lifetime.",
     "forecast": null,
@@ -1094,13 +1102,11 @@
       "2026-10-19",
       "2026-10-20"
     ],
-    "verified_at": "2026-12-02T14:07:27.916687+00:00",
+    "verified_at": "2026-12-02T14:31:15.219443+00:00",
     "baseline_download_events": 120946142,
     "baseline_covered_day_revision_adjustment": 516458,
     "baseline_revision_source": "data/snapshots/2026-12-02/npm-goal-reconciliation.json",
     "provisional_dates": [
-      "2026-11-19",
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -1111,8 +1117,8 @@
       "2026-11-28",
       "2026-11-29"
     ],
-    "provisional_observed_downloads": 6457197,
-    "reconciliation_source": "data/snapshots/2026-12-02/npm-goal-reconciliation.json"
+    "provisional_observed_downloads": 5360283,
+    "reconciliation_source": "data/snapshots/2026-12-11/npm-goal-reconciliation.json"
   },
   "integration_review": {
     "kind": "static published manifest compatibility only",
@@ -1128,31 +1134,32 @@
     "performance_learning_result": null,
     "finding": "Existing pinned optional integrations require source-bound compatibility checks before upgrades; no install failure claimed",
     "manifest_observation_source": "data/snapshots/2026-12-02/npm-new-manifests.json",
-    "latest_source_review": "data/snapshots/2026-12-02/integration-health-receipt.json"
+    "latest_source_review": "data/snapshots/2026-12-02/integration-health-receipt.json",
+    "latest_review_coverage": "No install or refreshed platform evaluation during this observation. Earlier review remains historical."
   },
   "npm_daily_comparison": {
-    "cohort_count": 429,
+    "cohort_count": 430,
     "dates": [
-      "2026-11-17",
-      "2026-11-18"
+      "2026-11-19",
+      "2026-11-20"
     ],
     "totals": {
-      "2026-11-17": 937157,
-      "2026-11-18": 814691
+      "2026-11-19": 980710,
+      "2026-11-20": 700692
     },
     "coverage_complete_for_common_cohort": true,
     "causal_attribution": null,
     "interpretation": "One completed daily comparison, not matching weekdays or sustained growth.",
-    "latest_daily_change": -122466,
-    "latest_daily_change_percent": -13.067821080139186,
-    "packages_up": 157,
-    "packages_down": 230,
+    "latest_daily_change": -280018,
+    "latest_daily_change_percent": -28.552579253805916,
+    "packages_up": 111,
+    "packages_down": 282,
     "scope": "Complete common eligible daily cohort; expansion shown separately",
     "portfolio_growth": null,
-    "expansion_downloads_latest": 9247,
+    "expansion_downloads_latest": 0,
     "expansion_coverage": {
-      "expected_packages": 1,
-      "covered_packages": 1,
+      "expected_packages": 0,
+      "covered_packages": 0,
       "complete": true
     }
   },

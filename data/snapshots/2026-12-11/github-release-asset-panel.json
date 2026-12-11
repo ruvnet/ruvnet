@@ -1,0 +1,161 @@
+{
+  "baseline_sha256": "82105f6673f04a7d1ac381cd6205144f16d453f40a096218eda1b11610b43803",
+  "previous_panel_sha256": "b05981c83460c174a6b2538305a99c083d4509f348c4ca07788cf02301005a30",
+  "source": "Public non-draft GitHub release asset snapshots, top eight by Dec2 asset count, same stable IDs; not an ecosystem total; new assets not surveyed",
+  "eligible_cached_assets": 1137,
+  "selected": 8,
+  "covered": 8,
+  "total": null,
+  "observed": 14468,
+  "prior_same_ids": 14410,
+  "dec2_same_ids": 13930,
+  "assets": [
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 369819460,
+      "release_id": 294517071,
+      "previous": 3083,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 3113,
+      "prior_day": 3110,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 3113
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 634403845,
+      "release_id": 410832258,
+      "previous": 2208,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 2597,
+      "prior_day": 2548,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 2597
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 459617398,
+      "release_id": 345745877,
+      "previous": 1691,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1698,
+      "prior_day": 1698,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1698
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 374480175,
+      "release_id": 297224745,
+      "previous": 1468,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1474,
+      "prior_day": 1474,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1474
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 374480174,
+      "release_id": 297224745,
+      "previous": 1429,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1435,
+      "prior_day": 1435,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1435
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 374480176,
+      "release_id": 297224745,
+      "previous": 1409,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1415,
+      "prior_day": 1415,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1415
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 374480182,
+      "release_id": 297224745,
+      "previous": 1371,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1377,
+      "prior_day": 1377,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1377
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "repo_id": 997737944,
+      "asset_id": 538390800,
+      "release_id": 379977595,
+      "previous": 1271,
+      "previous_at": "2026-12-02T13:58:42.497298+00:00",
+      "observed": 1359,
+      "prior_day": 1353,
+      "prior_day_at": "2026-12-10T13:37:26.502897+00:00",
+      "status": "observed",
+      "last_known": 1359
+    }
+  ],
+  "receipts": [
+    {
+      "path": "repos/ruvnet/RuView/releases/294517071",
+      "observed_at": "2026-12-11T13:55:03.374789+00:00",
+      "sha256": "6f559cadedca68f3fa79bbf681320ec683ffa2a15858e14c704914103ea2ebad",
+      "link": null,
+      "remaining": "4962",
+      "reset": "1797000583"
+    },
+    {
+      "path": "repos/ruvnet/RuView/releases/410832258",
+      "observed_at": "2026-12-11T13:55:03.704396+00:00",
+      "sha256": "80d0d1c49ec242716a101ceb8885d3ebac457c4982836d8487c700ba56e26c5a",
+      "link": null,
+      "remaining": "4961",
+      "reset": "1797000583"
+    },
+    {
+      "path": "repos/ruvnet/RuView/releases/345745877",
+      "observed_at": "2026-12-11T13:55:04.045292+00:00",
+      "sha256": "ac248ea27726e089d637600c93d613c872153ced0b06cd9b9ed6762952383f0e",
+      "link": null,
+      "remaining": "4960",
+      "reset": "1797000583"
+    },
+    {
+      "path": "repos/ruvnet/RuView/releases/297224745",
+      "observed_at": "2026-12-11T13:55:04.386666+00:00",
+      "sha256": "971e7fb774520f44e6b594752dc5821408421b683936339fccee2b68b77e78dd",
+      "link": null,
+      "remaining": "4959",
+      "reset": "1797000583"
+    },
+    {
+      "path": "repos/ruvnet/RuView/releases/379977595",
+      "observed_at": "2026-12-11T13:55:04.753542+00:00",
+      "sha256": "27287baec0806acb7519223acba529c7a60a92cab71955efc1b81e87caac7161",
+      "link": null,
+      "remaining": "4958",
+      "reset": "1797000583"
+    }
+  ],
+  "observed_at": "2026-12-11T13:55:04.753784+00:00"
+}

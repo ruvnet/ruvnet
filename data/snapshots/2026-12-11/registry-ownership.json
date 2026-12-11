@@ -1,0 +1,4790 @@
+{
+  "baseline_observed_at": "2026-11-09T02:52:45.501019+00:00",
+  "distribution_baseline_sha256": "039c77f3854d648020c43ed5821f9a149241e0ca4139560d05f6e1919ce32033",
+  "added_since_distribution": [
+    "@claude-flow/phone-host",
+    "@metaharness/artex-defense",
+    "@metaharness/autogenous",
+    "@qudag/napi-core-linux-arm64-gnu",
+    "@qudag/napi-core-linux-x64-gnu",
+    "@ruvector/e-means",
+    "@ruvector/weight-space",
+    "autogenous",
+    "ruv-fann",
+    "ruv-fann-wasm",
+    "ruv-fann-wsp",
+    "ruv-fann-wsp-cloudflare",
+    "ruv-fann-wsp-huggingface",
+    "ruv-fann-wsp-invariants",
+    "ruv-fann-wsp-lifecycle",
+    "ruv-fann-wsp-loop",
+    "ruv-fann-wsp-registry",
+    "ruv-fann-wsp-ruos",
+    "ruv-fann-wsp-search",
+    "ruv-fann-wsp-swarm",
+    "ruvnet-constellation",
+    "ruvnet-constellation-contracts",
+    "ruvnet-constellation-telemetry"
+  ],
+  "absent_since_distribution": [],
+  "packages": {
+    "ruv-fann-wasm": {
+      "name": "ruv-fann-wasm",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona": {
+      "name": "@ruvector/sona",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-linux-x64-gnu": {
+      "name": "@ruvector/sona-linux-x64-gnu",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector": {
+      "name": "ruvector",
+      "version": "0.3.29",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node": {
+      "name": "@ruvector/rvf-node",
+      "version": "0.4.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention": {
+      "name": "@ruvector/attention",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann": {
+      "name": "ruv-fann",
+      "version": "0.3.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf": {
+      "name": "@ruvector/rvf",
+      "version": "0.4.12",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-linux-x64-gnu": {
+      "name": "@ruvector/attention-linux-x64-gnu",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node": {
+      "name": "@ruvector/graph-node",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn": {
+      "name": "@ruvector/gnn",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-attention-wasm": {
+      "name": "ruvector-attention-wasm",
+      "version": "2.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm": {
+      "name": "@ruvector/ruvllm",
+      "version": "4.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-graph-transformer-wasm": {
+      "name": "ruvector-graph-transformer-wasm",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router": {
+      "name": "@ruvector/router",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agentdb": {
+      "name": "agentdb",
+      "version": "3.10.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1078622207,
+      "canonical_public_repo": "ruvnet/agentdb",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/darwin": {
+      "name": "@metaharness/darwin",
+      "version": "0.16.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/flywheel": {
+      "name": "@metaharness/flywheel",
+      "version": "0.1.15",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agentic-flow": {
+      "name": "agentic-flow",
+      "version": "3.5.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 851311691,
+      "canonical_public_repo": "ruvnet/agentic-flow",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-linux-x64-gnu": {
+      "name": "@ruvector/graph-transformer-linux-x64-gnu",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/core": {
+      "name": "@ruvector/core",
+      "version": "0.1.39",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-onnx-embeddings-wasm": {
+      "name": "ruvector-onnx-embeddings-wasm",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router-linux-x64-gnu": {
+      "name": "@ruvector/router-linux-x64-gnu",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-solver": {
+      "name": "@ruvector/rvf-solver",
+      "version": "0.1.11",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/cli": {
+      "name": "@claude-flow/cli",
+      "version": "3.85.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/router": {
+      "name": "@metaharness/router",
+      "version": "0.4.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-wasm": {
+      "name": "@ruvector/rvf-wasm",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp": {
+      "name": "ruv-fann-wsp",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/neural": {
+      "name": "@claude-flow/neural",
+      "version": "3.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer": {
+      "name": "@ruvector/graph-transformer",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "metaharness": {
+      "name": "metaharness",
+      "version": "0.4.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-core-linux-x64-gnu": {
+      "name": "ruvector-core-linux-x64-gnu",
+      "version": "0.1.35",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-linux-x64-gnu": {
+      "name": "@ruvector/ruvllm-linux-x64-gnu",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node-linux-x64-gnu": {
+      "name": "@ruvector/graph-node-linux-x64-gnu",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-linux-x64-gnu": {
+      "name": "@ruvector/gnn-linux-x64-gnu",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/memory": {
+      "name": "@claude-flow/memory",
+      "version": "3.4.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node-linux-x64-gnu": {
+      "name": "@ruvector/rvf-node-linux-x64-gnu",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruflo": {
+      "name": "ruflo",
+      "version": "3.85.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/cli-core": {
+      "name": "@claude-flow/cli-core",
+      "version": "3.7.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer": {
+      "name": "@ruvector/tiny-dancer",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/shared": {
+      "name": "@claude-flow/shared",
+      "version": "3.0.11",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/edge-full": {
+      "name": "@ruvector/edge-full",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/harness": {
+      "name": "@metaharness/harness",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/redblue": {
+      "name": "@metaharness/redblue",
+      "version": "0.1.9",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/security": {
+      "name": "@claude-flow/security",
+      "version": "3.0.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/turn-credit": {
+      "name": "@metaharness/turn-credit",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "aidefence": {
+      "name": "aidefence",
+      "version": "3.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 913037731,
+      "canonical_public_repo": "ruvnet/midstream",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/workspace-probe": {
+      "name": "@metaharness/workspace-probe",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rabitq-wasm": {
+      "name": "@ruvector/rabitq-wasm",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rudag": {
+      "name": "@ruvector/rudag",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/weight-eft": {
+      "name": "@metaharness/weight-eft",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-linux-x64-gnu": {
+      "name": "@ruvector/tiny-dancer-linux-x64-gnu",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-gpu-loop": {
+      "name": "@ruvector/ruvllm-gpu-loop",
+      "version": "1.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1443976973,
+      "canonical_public_repo": "ruvnet/ruvllm",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/avo": {
+      "name": "@metaharness/avo",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruqu-wasm": {
+      "name": "@ruvector/ruqu-wasm",
+      "version": "2.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1272534358,
+      "canonical_public_repo": "ruvnet/ruqu",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/horizon": {
+      "name": "@metaharness/horizon",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/workspace-lens": {
+      "name": "@metaharness/workspace-lens",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/mincut-wasm": {
+      "name": "@ruvector/mincut-wasm",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-linux-x64-musl": {
+      "name": "@ruvector/sona-linux-x64-musl",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agent-booster": {
+      "name": "agent-booster",
+      "version": "0.2.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 851311691,
+      "canonical_public_repo": "ruvnet/agentic-flow",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/radio": {
+      "name": "@metaharness/radio",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/e-means": {
+      "name": "@ruvector/e-means",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-lifecycle": {
+      "name": "ruv-fann-wsp-lifecycle",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/aidefence": {
+      "name": "@claude-flow/aidefence",
+      "version": "3.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/learning-wasm": {
+      "name": "@ruvector/learning-wasm",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/weight-space": {
+      "name": "@ruvector/weight-space",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/sublinear-core": {
+      "name": "@ruvnet/sublinear-core",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-invariants": {
+      "name": "ruv-fann-wsp-invariants",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-linux-x64-musl": {
+      "name": "@ruvector/gnn-linux-x64-musl",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/artex-defense": {
+      "name": "@metaharness/artex-defense",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-gastown-bridge": {
+      "name": "@claude-flow/plugin-gastown-bridge",
+      "version": "0.1.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-linux-x64-musl": {
+      "name": "@ruvector/graph-transformer-linux-x64-musl",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-linux-x64-musl": {
+      "name": "@ruvector/tiny-dancer-linux-x64-musl",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-win32-x64-msvc": {
+      "name": "@ruvector/sona-win32-x64-msvc",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "claude-flow": {
+      "name": "claude-flow",
+      "version": "3.85.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router-win32-x64-msvc": {
+      "name": "@ruvector/router-win32-x64-msvc",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-darwin-arm64": {
+      "name": "@ruvector/sona-darwin-arm64",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-core-win32-x64-msvc": {
+      "name": "ruvector-core-win32-x64-msvc",
+      "version": "0.1.35",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-win32-x64-msvc": {
+      "name": "@ruvector/ruvllm-win32-x64-msvc",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node-win32-x64-msvc": {
+      "name": "@ruvector/graph-node-win32-x64-msvc",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-win32-x64-msvc": {
+      "name": "@ruvector/attention-win32-x64-msvc",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/codex": {
+      "name": "@claude-flow/codex",
+      "version": "3.0.10",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-win32-x64-msvc": {
+      "name": "@ruvector/tiny-dancer-win32-x64-msvc",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node-darwin-arm64": {
+      "name": "@ruvector/graph-node-darwin-arm64",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/mcp": {
+      "name": "@claude-flow/mcp",
+      "version": "3.1.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-darwin-arm64": {
+      "name": "@ruvector/ruvllm-darwin-arm64",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-win32-x64-msvc": {
+      "name": "@ruvector/gnn-win32-x64-msvc",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-core-darwin-arm64": {
+      "name": "ruvector-core-darwin-arm64",
+      "version": "0.1.35",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router-darwin-arm64": {
+      "name": "@ruvector/router-darwin-arm64",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-darwin-arm64": {
+      "name": "@ruvector/gnn-darwin-arm64",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-darwin-arm64": {
+      "name": "@ruvector/attention-darwin-arm64",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-darwin-arm64": {
+      "name": "@ruvector/tiny-dancer-darwin-arm64",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-core-linux-arm64-gnu": {
+      "name": "ruvector-core-linux-arm64-gnu",
+      "version": "0.1.35",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router-linux-arm64-gnu": {
+      "name": "@ruvector/router-linux-arm64-gnu",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node-linux-arm64-gnu": {
+      "name": "@ruvector/graph-node-linux-arm64-gnu",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-linux-arm64-gnu": {
+      "name": "@ruvector/attention-linux-arm64-gnu",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-linux-arm64-gnu": {
+      "name": "@ruvector/gnn-linux-arm64-gnu",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-swarm": {
+      "name": "ruv-swarm",
+      "version": "2.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-linux-arm64-gnu": {
+      "name": "@ruvector/sona-linux-arm64-gnu",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-win32-x64-msvc": {
+      "name": "@ruvector/graph-transformer-win32-x64-msvc",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node-linux-arm64-gnu": {
+      "name": "@ruvector/rvf-node-linux-arm64-gnu",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-linux-arm64-gnu": {
+      "name": "@ruvector/graph-transformer-linux-arm64-gnu",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-darwin-arm64": {
+      "name": "@ruvector/graph-transformer-darwin-arm64",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/emergent-time": {
+      "name": "@ruvector/emergent-time",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/wasm": {
+      "name": "@ruvector/wasm",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "midstreamer": {
+      "name": "midstreamer",
+      "version": "0.3.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 913037731,
+      "canonical_public_repo": "ruvnet/midstream",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/kernel": {
+      "name": "@metaharness/kernel",
+      "version": "0.1.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@cognitum-one/sdk": {
+      "name": "@cognitum-one/sdk",
+      "version": "0.4.0",
+      "maintainers": [
+        "ruvnet",
+        "shaal",
+        "proffesor-for-testing"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-claude-code": {
+      "name": "@metaharness/host-claude-code",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/typesafe": {
+      "name": "@ruvector/typesafe",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-darwin-x64": {
+      "name": "@ruvector/gnn-darwin-x64",
+      "version": "0.1.28",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-linux-arm64-musl": {
+      "name": "@ruvector/gnn-linux-arm64-musl",
+      "version": "0.1.25",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "flow-nexus": {
+      "name": "flow-nexus",
+      "version": "0.1.128",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1044433672,
+      "canonical_public_repo": "ruvnet/flow-nexus",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node-darwin-arm64": {
+      "name": "@ruvector/rvf-node-darwin-arm64",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node-win32-x64-msvc": {
+      "name": "@ruvector/rvf-node-win32-x64-msvc",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-linux-arm64-musl": {
+      "name": "@ruvector/graph-transformer-linux-arm64-musl",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-linux-arm64-gnu": {
+      "name": "@ruvector/ruvllm-linux-arm64-gnu",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-darwin-x64": {
+      "name": "@ruvector/sona-darwin-x64",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvlite": {
+      "name": "@ruvector/rvlite",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agentic-payments": {
+      "name": "agentic-payments",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agenticow": {
+      "name": "agenticow",
+      "version": "0.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1283237512,
+      "canonical_public_repo": "ruvnet/agenticow",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-darwin-x64": {
+      "name": "@ruvector/ruvllm-darwin-x64",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/diskann": {
+      "name": "@ruvector/diskann",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-linux-arm64-gnu": {
+      "name": "@ruvector/tiny-dancer-linux-arm64-gnu",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "rvlite": {
+      "name": "rvlite",
+      "version": "0.2.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-darwin-x64": {
+      "name": "@ruvector/tiny-dancer-darwin-x64",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-node-darwin-x64": {
+      "name": "@ruvector/graph-node-darwin-x64",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/guidance": {
+      "name": "@claude-flow/guidance",
+      "version": "3.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/router-darwin-x64": {
+      "name": "@ruvector/router-darwin-x64",
+      "version": "0.1.34",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/embeddings": {
+      "name": "@claude-flow/embeddings",
+      "version": "3.0.0-alpha.45",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/hooks": {
+      "name": "@claude-flow/hooks",
+      "version": "3.0.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "temporal-lead-solver": {
+      "name": "temporal-lead-solver",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-darwin-x64": {
+      "name": "@ruvector/attention-darwin-x64",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-core-darwin-x64": {
+      "name": "ruvector-core-darwin-x64",
+      "version": "0.1.35",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-win32-arm64-msvc": {
+      "name": "@ruvector/tiny-dancer-win32-arm64-msvc",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/diskann-linux-x64-gnu": {
+      "name": "@ruvector/diskann-linux-x64-gnu",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "prime-radiant-advanced-wasm": {
+      "name": "prime-radiant-advanced-wasm",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-transformer-darwin-x64": {
+      "name": "@ruvector/graph-transformer-darwin-x64",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/tiny-dancer-linux-arm64-musl": {
+      "name": "@ruvector/tiny-dancer-linux-arm64-musl",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/sona-win32-arm64-msvc": {
+      "name": "@ruvector/sona-win32-arm64-msvc",
+      "version": "0.1.13",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/open-claude-code": {
+      "name": "@ruvnet/open-claude-code",
+      "version": "2.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 938364389,
+      "canonical_public_repo": "ruvnet/open-claude-code",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-agent-federation": {
+      "name": "@claude-flow/plugin-agent-federation",
+      "version": "1.0.8",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvagent-wasm": {
+      "name": "@ruvector/rvagent-wasm",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "neural-trader": {
+      "name": "neural-trader",
+      "version": "2.8.16",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvector-extensions": {
+      "name": "ruvector-extensions",
+      "version": "0.1.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/swarm": {
+      "name": "@claude-flow/swarm",
+      "version": "3.0.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "sublinear-time-solver": {
+      "name": "sublinear-time-solver",
+      "version": "1.10.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "autogenous": {
+      "name": "autogenous",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1335586813,
+      "canonical_public_repo": "ruvnet/autogenous",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/mcp": {
+      "name": "@agentic-robotics/mcp",
+      "version": "0.2.9",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruvllm-wasm": {
+      "name": "@ruvector/ruvllm-wasm",
+      "version": "2.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "goalie": {
+      "name": "goalie",
+      "version": "1.3.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "radio-moe": {
+      "name": "radio-moe",
+      "version": "0.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1335586813,
+      "canonical_public_repo": "ruvnet/autogenous",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvbot": {
+      "name": "ruvbot",
+      "version": "0.4.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "agentic-robotics": {
+      "name": "agentic-robotics",
+      "version": "0.2.12",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-perf-optimizer": {
+      "name": "@claude-flow/plugin-perf-optimizer",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/ruview": {
+      "name": "@ruvnet/ruview",
+      "version": "0.9.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 997737944,
+      "canonical_public_repo": "ruvnet/RuView",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "strange-loops": {
+      "name": "strange-loops",
+      "version": "1.0.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/trading": {
+      "name": "@metaharness/trading",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-node-darwin-x64": {
+      "name": "@ruvector/rvf-node-darwin-x64",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugins": {
+      "name": "@claude-flow/plugins",
+      "version": "3.0.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-search": {
+      "name": "ruv-fann-wsp-search",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/linux-x64-gnu": {
+      "name": "@agentic-robotics/linux-x64-gnu",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/self-learning": {
+      "name": "@agentic-robotics/self-learning",
+      "version": "1.0.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-opencode": {
+      "name": "@metaharness/host-opencode",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/rvf-mcp-server": {
+      "name": "@ruvector/rvf-mcp-server",
+      "version": "0.2.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/agentic-synth": {
+      "name": "@ruvector/agentic-synth",
+      "version": "0.1.12",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-swarm": {
+      "name": "ruv-fann-wsp-swarm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/linux-arm64-gnu": {
+      "name": "@agentic-robotics/linux-arm64-gnu",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-openclaw": {
+      "name": "@metaharness/host-openclaw",
+      "version": "0.1.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/darwin-x64": {
+      "name": "@agentic-robotics/darwin-x64",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "dspy.ts": {
+      "name": "dspy.ts",
+      "version": "2.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 937189446,
+      "canonical_public_repo": "ruvnet/dspy.ts",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@neural-trader/core": {
+      "name": "@neural-trader/core",
+      "version": "2.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/darwin-arm64": {
+      "name": "@agentic-robotics/darwin-arm64",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-cloudflare": {
+      "name": "ruv-fann-wsp-cloudflare",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-hyperbolic-reasoning": {
+      "name": "@claude-flow/plugin-hyperbolic-reasoning",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-ruos": {
+      "name": "ruv-fann-wsp-ruos",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-copilot": {
+      "name": "@metaharness/host-copilot",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/cli": {
+      "name": "@agentic-robotics/cli",
+      "version": "0.2.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvnet-constellation": {
+      "name": "ruvnet-constellation",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-huggingface": {
+      "name": "ruv-fann-wsp-huggingface",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-registry": {
+      "name": "ruv-fann-wsp-registry",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-hermes": {
+      "name": "@metaharness/host-hermes",
+      "version": "0.1.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvnet-constellation-contracts": {
+      "name": "ruvnet-constellation-contracts",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-pi-dev": {
+      "name": "@metaharness/host-pi-dev",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-rvm": {
+      "name": "@metaharness/host-rvm",
+      "version": "0.1.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-codex": {
+      "name": "@metaharness/host-codex",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/phone-host": {
+      "name": "@claude-flow/phone-host",
+      "version": "1.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-cognitive-kernel": {
+      "name": "@claude-flow/plugin-cognitive-kernel",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@neural-trader/predictor": {
+      "name": "@neural-trader/predictor",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/rvagent": {
+      "name": "@ruvnet/rvagent",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 997737944,
+      "canonical_public_repo": "ruvnet/RuView",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruv-fann-wsp-loop": {
+      "name": "ruv-fann-wsp-loop",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "ruvnet-constellation-telemetry": {
+      "name": "ruvnet-constellation-telemetry",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/host-github-actions": {
+      "name": "@metaharness/host-github-actions",
+      "version": "0.1.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/bmssp": {
+      "name": "@ruvnet/bmssp",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1453499363,
+      "canonical_public_repo": "ruvnet/bmssp",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/all": {
+      "name": "@ruvector/all",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/integration": {
+      "name": "@claude-flow/integration",
+      "version": "3.0.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentic-robotics/core": {
+      "name": "@agentic-robotics/core",
+      "version": "0.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 833274917,
+      "canonical_public_repo": "ruvnet/agentic-robotics",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/gnn-wasm": {
+      "name": "@ruvector/gnn-wasm",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/exotic-wasm": {
+      "name": "@ruvector/exotic-wasm",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-neural-coordination": {
+      "name": "@claude-flow/plugin-neural-coordination",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-financial-risk": {
+      "name": "@claude-flow/plugin-financial-risk",
+      "version": "3.0.0-alpha.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/claude-code": {
+      "name": "@metaharness/claude-code",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/browser": {
+      "name": "@claude-flow/browser",
+      "version": "3.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/providers": {
+      "name": "@claude-flow/providers",
+      "version": "3.0.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "lean-agentic": {
+      "name": "lean-agentic",
+      "version": "0.3.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@neural-trader/sports-betting": {
+      "name": "@neural-trader/sports-betting",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/graph-wasm": {
+      "name": "@ruvector/graph-wasm",
+      "version": "2.0.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/performance": {
+      "name": "@claude-flow/performance",
+      "version": "3.0.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-prime-radiant": {
+      "name": "@claude-flow/plugin-prime-radiant",
+      "version": "0.1.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-wasm": {
+      "name": "@ruvector/attention-wasm",
+      "version": "2.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/testing": {
+      "name": "@claude-flow/testing",
+      "version": "3.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/cnn": {
+      "name": "@ruvector/cnn",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "consciousness-explorer": {
+      "name": "consciousness-explorer",
+      "version": "1.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/claims": {
+      "name": "@claude-flow/claims",
+      "version": "3.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/jujutsu": {
+      "name": "@metaharness/jujutsu",
+      "version": "0.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentics.org/sparc2": {
+      "name": "@agentics.org/sparc2",
+      "version": "2.0.25",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "research-swarm": {
+      "name": "research-swarm",
+      "version": "1.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 851311691,
+      "canonical_public_repo": "ruvnet/agentic-flow",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-healthcare-clinical": {
+      "name": "@claude-flow/plugin-healthcare-clinical",
+      "version": "3.0.0-alpha.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-quantum-optimizer": {
+      "name": "@claude-flow/plugin-quantum-optimizer",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "qudag": {
+      "name": "qudag",
+      "version": "1.2.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/node": {
+      "name": "@ruvector/node",
+      "version": "0.1.27",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/example-azure": {
+      "name": "@metaharness/example-azure",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/diskann-darwin-arm64": {
+      "name": "@ruvector/diskann-darwin-arm64",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/ruqu": {
+      "name": "@ruvector/ruqu",
+      "version": "0.4.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1272534358,
+      "canonical_public_repo": "ruvnet/ruqu",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@neural-trader/agentic-accounting-agents": {
+      "name": "@neural-trader/agentic-accounting-agents",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@claude-flow/plugin-iot-cognitum": {
+      "name": "@claude-flow/plugin-iot-cognitum",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/economy-wasm": {
+      "name": "@ruvector/economy-wasm",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/diskann-win32-x64-msvc": {
+      "name": "@ruvector/diskann-win32-x64-msvc",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/example-huggingface": {
+      "name": "@metaharness/example-huggingface",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/attention-unified-wasm": {
+      "name": "@ruvector/attention-unified-wasm",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/hermes": {
+      "name": "@metaharness/hermes",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@qudag/napi-core-linux-x64-gnu": {
+      "name": "@qudag/napi-core-linux-x64-gnu",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@foxruv/iris": {
+      "name": "@foxruv/iris",
+      "version": "1.8.19",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@neural-trader/agentic-accounting-core": {
+      "name": "@neural-trader/agentic-accounting-core",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/devops": {
+      "name": "@metaharness/devops",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/example-gcp": {
+      "name": "@metaharness/example-gcp",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/diskann-linux-arm64-gnu": {
+      "name": "@ruvector/diskann-linux-arm64-gnu",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@foxruv/iris-agentic-synth": {
+      "name": "@foxruv/iris-agentic-synth",
+      "version": "1.0.6",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "llm-stream-reformat": {
+      "name": "llm-stream-reformat",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1335501129,
+      "canonical_public_repo": "ruvnet/ai-text-watermark",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/agent-harness-generator": {
+      "name": "@ruvnet/agent-harness-generator",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/agntcy": {
+      "name": "@metaharness/agntcy",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/autogenous": {
+      "name": "@metaharness/autogenous",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@qudag/napi-core-linux-arm64-gnu": {
+      "name": "@qudag/napi-core-linux-arm64-gnu",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@metaharness/example-aws": {
+      "name": "@metaharness/example-aws",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/kge": {
+      "name": "@ruvector/kge",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/spiking-neural": {
+      "name": "@ruvector/spiking-neural",
+      "version": "1.0.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@agentics.org/agentic-mcp": {
+      "name": "@agentics.org/agentic-mcp",
+      "version": "1.0.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@dream-machine/compile": {
+      "name": "@dream-machine/compile",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@qudag/napi-core": {
+      "name": "@qudag/napi-core",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvnet/strange-loop": {
+      "name": "@ruvnet/strange-loop",
+      "version": "0.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:12.285707Z",
+      "response_sha256": "a0aa87780068255a1ebfc2025dc8caafdc6a0da8389795ce5b2a0089e0517977"
+    },
+    "@ruvector/postgres-cli": {
+      "name": "@ruvector/postgres-cli",
+      "version": "0.2.11",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/diskann-darwin-x64": {
+      "name": "@ruvector/diskann-darwin-x64",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-dynamic-pricing": {
+      "name": "@neural-trader/example-dynamic-pricing",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/agentic-synth-examples": {
+      "name": "@ruvector/agentic-synth-examples",
+      "version": "0.1.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "temporal-neural-solver": {
+      "name": "temporal-neural-solver",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/edge": {
+      "name": "@ruvector/edge",
+      "version": "0.1.10",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@dream-machine/witness": {
+      "name": "@dream-machine/witness",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@dream-machine/ledger": {
+      "name": "@dream-machine/ledger",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/sdk": {
+      "name": "@metaharness/sdk",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/plugin-legal-contracts": {
+      "name": "@claude-flow/plugin-legal-contracts",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-twilio": {
+      "name": "@metaharness/example-twilio",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/aws-finops": {
+      "name": "@metaharness/aws-finops",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/edge-net": {
+      "name": "@ruvector/edge-net",
+      "version": "0.5.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/nervous-system-wasm": {
+      "name": "@ruvector/nervous-system-wasm",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-pinecone": {
+      "name": "@metaharness/example-pinecone",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-web3": {
+      "name": "@metaharness/example-web3",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/copilot": {
+      "name": "@metaharness/copilot",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/plugin-test-intelligence": {
+      "name": "@claude-flow/plugin-test-intelligence",
+      "version": "3.0.0-alpha.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/rvforge": {
+      "name": "@ruvector/rvforge",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-iot": {
+      "name": "@metaharness/example-iot",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-fhir": {
+      "name": "@metaharness/example-fhir",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/plugin-code-intelligence": {
+      "name": "@claude-flow/plugin-code-intelligence",
+      "version": "3.0.0-alpha.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "agenticsjs": {
+      "name": "agenticsjs",
+      "version": "1.0.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 857931457,
+      "canonical_public_repo": "ruvnet/agenticsjs",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/openclaw": {
+      "name": "@metaharness/openclaw",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/vertical-trading": {
+      "name": "@metaharness/vertical-trading",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/research": {
+      "name": "@metaharness/research",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-sona": {
+      "name": "ruvector-sona",
+      "version": "0.2.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-bio": {
+      "name": "@metaharness/example-bio",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-evolutionary-game-theory": {
+      "name": "@neural-trader/example-evolutionary-game-theory",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-stripe": {
+      "name": "@metaharness/example-stripe",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "agentbbs": {
+      "name": "agentbbs",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1283378037,
+      "canonical_public_repo": "ruvnet/AgentBBS",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "agentic-jujutsu": {
+      "name": "agentic-jujutsu",
+      "version": "2.3.6",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 851311691,
+      "canonical_public_repo": "ruvnet/agentic-flow",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-supabase": {
+      "name": "@metaharness/example-supabase",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/cli": {
+      "name": "@ruvector/cli",
+      "version": "0.1.30",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/agentic-integration": {
+      "name": "@ruvector/agentic-integration",
+      "version": "1.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/sales": {
+      "name": "@metaharness/sales",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-qiskit": {
+      "name": "@metaharness/example-qiskit",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/agentic-accounting-mcp": {
+      "name": "@neural-trader/agentic-accounting-mcp",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-ads": {
+      "name": "@metaharness/example-ads",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/coding": {
+      "name": "@metaharness/coding",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/agentic-accounting-cli": {
+      "name": "@neural-trader/agentic-accounting-cli",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/host-prime-agent": {
+      "name": "@metaharness/host-prime-agent",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/rvm": {
+      "name": "@metaharness/rvm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-nasa": {
+      "name": "@metaharness/example-nasa",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "cuda-wasm": {
+      "name": "cuda-wasm",
+      "version": "2.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1009254201,
+      "canonical_public_repo": "ruvnet/ruv-FANN",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-github": {
+      "name": "@metaharness/example-github",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@qudag/mcp-stdio": {
+      "name": "@qudag/mcp-stdio",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/projects": {
+      "name": "@metaharness/projects",
+      "version": "0.1.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ai-text-watermark": {
+      "name": "ai-text-watermark",
+      "version": "0.4.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1335501129,
+      "canonical_public_repo": "ruvnet/ai-text-watermark",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@dream-machine/memory": {
+      "name": "@dream-machine/memory",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/pi-brain": {
+      "name": "@ruvector/pi-brain",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/github-actions": {
+      "name": "@metaharness/github-actions",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/opencode": {
+      "name": "@metaharness/opencode",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/wasm-unified": {
+      "name": "@ruvector/wasm-unified",
+      "version": "1.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-slack": {
+      "name": "@metaharness/example-slack",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/pi-dev": {
+      "name": "@metaharness/pi-dev",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/repo-maintainer": {
+      "name": "@metaharness/repo-maintainer",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvnet/site-harness": {
+      "name": "@ruvnet/site-harness",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1418782271,
+      "canonical_public_repo": "ruvnet/site-harness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/codex": {
+      "name": "@metaharness/codex",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/vertical-base": {
+      "name": "@metaharness/vertical-base",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/support": {
+      "name": "@metaharness/support",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@qudag/mcp-sse": {
+      "name": "@qudag/mcp-sse",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1002704385,
+      "canonical_public_repo": "ruvnet/QuDAG",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "readme-proof": {
+      "name": "readme-proof",
+      "version": "0.1.0-next.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1414612360,
+      "canonical_public_repo": "ruvnet/readme-proof",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/education": {
+      "name": "@metaharness/education",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/example-datadog": {
+      "name": "@metaharness/example-datadog",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/kge-linux-x64-gnu": {
+      "name": "@ruvector/kge-linux-x64-gnu",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/graph-data-generator": {
+      "name": "@ruvector/graph-data-generator",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "worldgraphs": {
+      "name": "worldgraphs",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1271497073,
+      "canonical_public_repo": "ruvnet/worldgraph",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvnet/ruview-kernel": {
+      "name": "@ruvnet/ruview-kernel",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 997737944,
+      "canonical_public_repo": "ruvnet/RuView",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvnet/rvm-context-wasm": {
+      "name": "@ruvnet/rvm-context-wasm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1201348589,
+      "canonical_public_repo": "ruvnet/rvm",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/field-memory": {
+      "name": "@metaharness/field-memory",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/legal": {
+      "name": "@metaharness/legal",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/kge-darwin-x64": {
+      "name": "@ruvector/kge-darwin-x64",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/gaming": {
+      "name": "@metaharness/gaming",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1268611404,
+      "canonical_public_repo": "ruvnet/metaharness",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/kge-darwin-arm64": {
+      "name": "@ruvector/kge-darwin-arm64",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-core": {
+      "name": "ruvector-core",
+      "version": "0.1.26",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/kge-win32-x64-msvc": {
+      "name": "@ruvector/kge-win32-x64-msvc",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-energy-forecasting": {
+      "name": "@neural-trader/example-energy-forecasting",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/kge-linux-arm64-gnu": {
+      "name": "@ruvector/kge-linux-arm64-gnu",
+      "version": "0.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/plugin-agentic-qe": {
+      "name": "@claude-flow/plugin-agentic-qe",
+      "version": "3.0.0-alpha.5",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/mcp": {
+      "name": "@neural-trader/mcp",
+      "version": "2.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "dream-machine": {
+      "name": "dream-machine",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "create-sparc": {
+      "name": "create-sparc",
+      "version": "1.2.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "aidefense": {
+      "name": "aidefense",
+      "version": "3.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 913037731,
+      "canonical_public_repo": "ruvnet/midstream",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@foxruv/iris-ultrathink": {
+      "name": "@foxruv/iris-ultrathink",
+      "version": "1.0.0",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/burst-scaling": {
+      "name": "@ruvector/burst-scaling",
+      "version": "1.0.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/prediction-markets": {
+      "name": "@neural-trader/prediction-markets",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/scipix": {
+      "name": "@ruvector/scipix",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/mcp-protocol": {
+      "name": "@neural-trader/mcp-protocol",
+      "version": "2.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvllm-esp32": {
+      "name": "ruvllm-esp32",
+      "version": "0.3.3",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/deployment": {
+      "name": "@claude-flow/deployment",
+      "version": "3.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/agentic-accounting-rust-core": {
+      "name": "@neural-trader/agentic-accounting-rust-core",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/brokers": {
+      "name": "@neural-trader/brokers",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/acorn-wasm": {
+      "name": "@ruvector/acorn-wasm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/news-trading": {
+      "name": "@neural-trader/news-trading",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/execution": {
+      "name": "@neural-trader/execution",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/market-data": {
+      "name": "@neural-trader/market-data",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/node-darwin-x64": {
+      "name": "@ruvector/node-darwin-x64",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/ospipe": {
+      "name": "@ruvector/ospipe",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/watermark": {
+      "name": "@claude-flow/watermark",
+      "version": "0.4.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/strategies": {
+      "name": "@neural-trader/strategies",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-quantum-optimization": {
+      "name": "@neural-trader/example-quantum-optimization",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvi": {
+      "name": "ruvi",
+      "version": "1.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/agentic-accounting-types": {
+      "name": "@neural-trader/agentic-accounting-types",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/router-wasm": {
+      "name": "@ruvector/router-wasm",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/backtesting": {
+      "name": "@neural-trader/backtesting",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/ruvllm-cli": {
+      "name": "@ruvector/ruvllm-cli",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruv/sparc-ui": {
+      "name": "@ruv/sparc-ui",
+      "version": "0.1.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "agentics-hackathon": {
+      "name": "agentics-hackathon",
+      "version": "1.3.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/features": {
+      "name": "@neural-trader/features",
+      "version": "2.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@cognitum/ruos": {
+      "name": "@cognitum/ruos",
+      "version": "0.5.0",
+      "maintainers": [
+        "shaal",
+        "proffesor-for-testing",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/neural": {
+      "name": "@neural-trader/neural",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/raft": {
+      "name": "@ruvector/raft",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/e2b-strategies": {
+      "name": "@neural-trader/e2b-strategies",
+      "version": "1.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/backend": {
+      "name": "@neural-trader/backend",
+      "version": "2.2.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/server": {
+      "name": "@ruvector/server",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@foxruv/nova-medicina": {
+      "name": "@foxruv/nova-medicina",
+      "version": "1.0.0",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": 851311691,
+      "canonical_public_repo": "ruvnet/agentic-flow",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/tiny-dancer-wasm": {
+      "name": "@ruvector/tiny-dancer-wasm",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/risk": {
+      "name": "@neural-trader/risk",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/ospipe-wasm": {
+      "name": "@ruvector/ospipe-wasm",
+      "version": "0.1.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-market-microstructure": {
+      "name": "@neural-trader/example-market-microstructure",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "rulake-wasm": {
+      "name": "rulake-wasm",
+      "version": "2.3.0-alpha.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1220060237,
+      "canonical_public_repo": "ruvnet/RuLake",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/benchoptimizer": {
+      "name": "@neural-trader/benchoptimizer",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-supply-chain-prediction": {
+      "name": "@neural-trader/example-supply-chain-prediction",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "psycho-symbolic-reasoner": {
+      "name": "psycho-symbolic-reasoner",
+      "version": "1.0.7",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruv/rvcsi": {
+      "name": "@ruv/rvcsi",
+      "version": "0.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1237259513,
+      "canonical_public_repo": "ruvnet/rvcsi",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/syndicate": {
+      "name": "@neural-trader/syndicate",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@foxruv/iris-core": {
+      "name": "@foxruv/iris-core",
+      "version": "1.0.0",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/node-linux-x64-gnu": {
+      "name": "@ruvector/node-linux-x64-gnu",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@claude-flow/teammate-plugin": {
+      "name": "@claude-flow/teammate-plugin",
+      "version": "1.0.0-alpha.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/rvdna": {
+      "name": "@ruvector/rvdna",
+      "version": "0.3.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/portfolio": {
+      "name": "@neural-trader/portfolio",
+      "version": "2.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@foxruv/e2b-runner": {
+      "name": "@foxruv/e2b-runner",
+      "version": "2.0.1",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-neuromorphic-computing": {
+      "name": "@neural-trader/example-neuromorphic-computing",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "vscode-remote-mcp": {
+      "name": "vscode-remote-mcp",
+      "version": "1.0.4",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-wasm": {
+      "name": "ruvector-wasm",
+      "version": "2.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/node-linux-arm64-gnu": {
+      "name": "@ruvector/node-linux-arm64-gnu",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/cluster": {
+      "name": "@ruvector/cluster",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/math-wasm": {
+      "name": "@ruvector/math-wasm",
+      "version": "2.2.2",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "homecore": {
+      "name": "homecore",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 997737944,
+      "canonical_public_repo": "ruvnet/RuView",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/replication": {
+      "name": "@ruvector/replication",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/node-darwin-arm64": {
+      "name": "@ruvector/node-darwin-arm64",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-portfolio-optimization": {
+      "name": "@neural-trader/example-portfolio-optimization",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-logistics-optimization": {
+      "name": "@neural-trader/example-logistics-optimization",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/node-win32-x64-msvc": {
+      "name": "@ruvector/node-win32-x64-msvc",
+      "version": "0.1.18",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-math-wasm": {
+      "name": "ruvector-math-wasm",
+      "version": "0.1.32",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "strange-loops-mcp": {
+      "name": "strange-loops-mcp",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1060352647,
+      "canonical_public_repo": "ruvnet/sublinear-time-solver",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@cognitum/gate": {
+      "name": "@cognitum/gate",
+      "version": "0.1.0",
+      "maintainers": [
+        "shaal",
+        "proffesor-for-testing",
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruv/rash": {
+      "name": "@ruv/rash",
+      "version": "0.6.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1416056023,
+      "canonical_public_repo": "ruvnet/Rash",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvnet/ruvn": {
+      "name": "@ruvnet/ruvn",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "spiking-neural": {
+      "name": "spiking-neural",
+      "version": "1.0.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "cogmusic": {
+      "name": "cogmusic",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/neuro-divergent": {
+      "name": "@neural-trader/neuro-divergent",
+      "version": "2.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvdrone": {
+      "name": "ruvdrone",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1271486548,
+      "canonical_public_repo": "ruvnet/ruv-drone",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-energy-grid-optimization": {
+      "name": "@neural-trader/example-energy-grid-optimization",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@dream-machine/schedule": {
+      "name": "@dream-machine/schedule",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1333521428,
+      "canonical_public_repo": "ruvnet/dream-machine",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@neural-trader/example-healthcare-optimization": {
+      "name": "@neural-trader/example-healthcare-optimization",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@foxruv/cf-doctor": {
+      "name": "@foxruv/cf-doctor",
+      "version": "1.1.0",
+      "maintainers": [
+        "legonow",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "rupixel": {
+      "name": "rupixel",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1280664963,
+      "canonical_public_repo": "ruvnet/rupixel",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "wifi-densepose-sar-harness": {
+      "name": "wifi-densepose-sar-harness",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@cognitum/freetokens": {
+      "name": "@cognitum/freetokens",
+      "version": "0.1.0",
+      "maintainers": [
+        "shaal",
+        "proffesor-for-testing",
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@metaharness/oo-agents": {
+      "name": "@metaharness/oo-agents",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "claude-flow-v3": {
+      "name": "claude-flow-v3",
+      "version": "3.0.0-alpha.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvnet/ruvector-verified-wasm": {
+      "name": "@ruvnet/ruvector-verified-wasm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-gnn-wasm": {
+      "name": "ruvector-gnn-wasm",
+      "version": "2.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/typesafe-darwin-x64": {
+      "name": "@ruvector/typesafe-darwin-x64",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/typesafe-win32-x64-msvc": {
+      "name": "@ruvector/typesafe-win32-x64-msvc",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/typesafe-linux-arm64-gnu": {
+      "name": "@ruvector/typesafe-linux-arm64-gnu",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "bmssp-wasm": {
+      "name": "bmssp-wasm",
+      "version": "1.0.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1453499363,
+      "canonical_public_repo": "ruvnet/bmssp",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-mragent": {
+      "name": "ruvector-mragent",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "psycho-symbolic-integration": {
+      "name": "psycho-symbolic-integration",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@qudag/cli": {
+      "name": "@qudag/cli",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvneural": {
+      "name": "ruvneural",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/neural-trader-wasm": {
+      "name": "@ruvector/neural-trader-wasm",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": null,
+      "canonical_public_repo": null,
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/ruvector-consciousness-wasm": {
+      "name": "@ruvector/ruvector-consciousness-wasm",
+      "version": "2.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/typesafe-linux-x64-gnu": {
+      "name": "@ruvector/typesafe-linux-x64-gnu",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruflo-graph-intelligence": {
+      "name": "ruflo-graph-intelligence",
+      "version": "0.1.0-alpha.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 995029641,
+      "canonical_public_repo": "ruvnet/ruflo",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "@ruvector/typesafe-darwin-arm64": {
+      "name": "@ruvector/typesafe-darwin-arm64",
+      "version": "0.2.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "ruvector-attention-unified-wasm": {
+      "name": "ruvector-attention-unified-wasm",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1099547803,
+      "canonical_public_repo": "ruvnet/RuVector",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "symbolic-scribe-harness": {
+      "name": "symbolic-scribe-harness",
+      "version": "0.1.1",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 895270916,
+      "canonical_public_repo": "ruvnet/symbolic-scribe",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    },
+    "rucelium-harness": {
+      "name": "rucelium-harness",
+      "version": "0.1.0",
+      "maintainers": [
+        "ruvnet"
+      ],
+      "public_repo_id": 1320225472,
+      "canonical_public_repo": "ruvnet/RuCelium",
+      "retrieved_at": "2026-12-11T13:53:13.675941Z",
+      "response_sha256": "f506da072577105797acef0c907eb3e267dfbc0ea6cb0da254f3fdcf3c0cfc5f"
+    }
+  },
+  "unresolved_public_repository_count": 83,
+  "definition": "Canonical repository IDs match the public owned GitHub inventory. Null means unresolved."
+}

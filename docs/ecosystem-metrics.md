@@ -1,135 +1,52 @@
 # Ecosystem metrics
 
-December 1 UTC is closed. No npm downloads were requested for November 30 or December 1 because November 29 remains the pinned backfill target. Both daily totals and growth are unknown. Latest confirmed npm UTC day: **2026-11-18**, **823,938 events** across 430 packages. Fixed backfill target 2026-11-29 has **156,509 observed events from 121/430 packages**, retrieved 2026-12-02T14:07:27.916687+00:00; full total and growth remain null. Provider revisions and missing observations remain explicit.
+**December 10, 2026 UTC is closed.** It ended at 7 p.m. December 10 in Toronto. The December 11 collection retrieved npm and crates.io inventories at 13:53 UTC and GitHub observations between 13:54 and 13:55 UTC. Coverage: 236 public repositories, 431 npm packages listing `ruvnet` as a maintainer, and 501 crates owned by `ruvnet`. December 10 has no verified npm daily counts in the 431-package comparison cohort. December 11 is excluded from daily totals.
 
-Verified December 2, 2026. Public repositories only. GitHub counts: 2026-12-02T13:58:42.497298+00:00.
+## Downloads
 
-| Metric | Count |
-| --- | ---: |
-| Public owned repositories | 236 |
-| Original repositories | 209 |
-| Public fork repositories | 27 |
-| Stars across all owned repos | 206,298 |
-| Stars across originals | 206,022 |
-| Forks across all owned repos | 27,401 |
-| Followers | 12,731 |
-| Repository subscriptions | 1,829 |
-| Published releases | 2,600 |
-| Current release asset downloads | 125,649 |
-| Retained observed release asset downloads | 125,652 |
-| Rust crates | 501 |
-| crates.io cumulative downloads | 2,335,298 |
+| Source and definition | Verified result | Coverage |
+| --- | ---: | --- |
+| npm download events observed since October 1, 2025 | **At least 131,016,757** | Through November 29, 2026; partial dates included, overlapping windows excluded |
+| Latest complete npm day: November 20 UTC | **700,692** | 430 of 430 eligible packages |
+| Pinned npm day: November 29 UTC | **At least 201,051** | 168 of 430 eligible packages; 262 missing. Last successful retrieval December 2 at 14:31 UTC |
+| crates.io cumulative download counters | **2,394,446** | 501 distinct crates, six pages; 4,323 more than the December 10 snapshot |
+| GitHub release asset download counters | **14,468 in the sample** | Eight of 1,137 previously known asset IDs; 58 more across the same eight IDs than December 10 |
 
-## Repository cohorts
+The npm cache replay added **584,488 events from 474 previously absent package days** to the published lower bound. No existing daily values changed. A second replay produced the same result without contacting the download API. The full November 29 total remains unknown. The last historical ecosystem release asset inventory, from December 2, recorded **125,652 retained observed downloads**, including previously seen assets. The current sample is up 538 on those same IDs since December 2. Applying only those counter differences gives a retained lower bound of **126,190** across different observation times. The current ecosystem total is unknown.
 
-| Cohort | Public repositories | Stars | Forks | Subscribers | Open issues + PRs |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| All owned | 236 | 206,298 | 27,401 | 1,829 | 2,607 |
-| Nonfork | 209 | 206,022 | 27,320 | 1,826 | 2,600 |
+On the same 431-package comparison inventory, excluding dates before a package existed:
 
-## Activity: November 18 through December 1, UTC
-
-| Metric | Count |
-| --- | ---: |
-| Issues opened | 118 |
-| Issues closed | 101 |
-| PRs opened | 321 |
-| PRs merged | 178 |
-| Releases published | 34 |
-| Workflow runs | Unknown |
-
-Workflow run counts are unknown. GitHub limits complete run enumeration to 1,000 results per query; this snapshot does not have complete workflow coverage.
-
-## GitHub traffic
-
-The requested 14-day UTC window has Unknown exact clone and view totals because 19 of 3304 repository-day cells per metric are missing. Known lower bounds are 585,255 clone events and 125,780 view events across 236 repositories. Unique cloners and visitors are retained per repository only and are not summed.
-
-## Latest daily npm collection
-
-The fixed backfill target is **2026-11-29**. Its current collection has **121 of 430 eligible packages** observed, with **156,509 observed events** and a full total of **unknown**. Retrieved 2026-12-02T14:07:27.916687+00:00. [Daily source](../data/snapshots/2026-12-02/npm-reconciled-2026-11-29.json). Download events include transitive installs and CI, not unique users.
-
-## Completed download backfill
-
-The current fixed-start registry snapshot and completed cached daily responses are reconciled by package ID and UTC date. Retrieval times remain source-specific.
-
-| UTC day | npm download events | Observed / eligible packages |
+| Completed UTC window | Observed npm events | Package days covered / eligible |
 | --- | ---: | ---: |
-| 2026-11-16 | 751,377 | 429/429 |
-| 2026-11-17 | 937,157 | 429/429 |
-| 2026-11-18 | 823,938 | 430/430 |
-| 2026-11-19 | 962,078 (provisional) | 414/430 |
-| 2026-11-20 | 653,912 (provisional) | 395/430 |
-| 2026-11-21 | 410,368 (provisional) | 270/430 |
-| 2026-11-22 | 441,610 (provisional) | 270/430 |
-| 2026-11-23 | 617,071 (provisional) | 270/430 |
-| 2026-11-24 | 579,228 (provisional) | 270/430 |
-| 2026-11-25 | 940,315 (provisional) | 270/430 |
-| 2026-11-26 | 889,667 (provisional) | 270/430 |
-| 2026-11-27 | 456,116 (provisional) | 206/430 |
-| 2026-11-28 | 350,323 (provisional) | 184/430 |
+| December 4 through 10 | Unknown | 0 / 3,017 |
+| November 11 through December 10 | At least 13,562,186 | 6,847 / 12,904 |
+| October 12 through November 10 | At least 18,723,921 | 10,751 / 12,870 |
 
-Latest complete daily observation: **823,938 on 2026-11-18 UTC**. On the same 429 eligible packages, 2026-11-18 recorded 814,691, compared with 937,157 on 2026-11-17, a change of -13.07%. 157 packages increased and 230 decreased. The 1 package expansion contributed 9,247 2026-11-18 events separately. This is a daily change, not a sustained trend or causal impact of the constellation.
+The 14 completed dates from November 27 through December 10 contain **1,116,379 observed events** on three partially covered dates. None of the 14 has a complete package total.
 
-The npm only billion goal has **130,432,269 observed events since October 1, 2025**, using the dated baseline through 2026-11-15 plus disjoint completed daily cells. It is a lower bound with historical coverage gaps. Annual charts and the mixed provider milestone keep their original npm dates.
+Full window growth, rollout impact and forecasts remain unknown. The two partial monthly windows have different missing days. Downloads can include CI, reinstalls and transitive dependencies; they do not measure direct adoption.
 
-## Retained range and observed daily coverage
+## Public GitHub activity and reach
 
-Observed sum across recorded cells for 2026-11-18 through 2026-12-01: 7,281,135. Full 7/30/prior30 comparable totals and growth remain null wherever coverage is incomplete.
+GitHub repository pages returned **100, 100, 36, then 0** unique public repositories owned by `ruvnet`. The all-owned cohort includes 27 forks; neither cohort has archived repositories. The account had **12,844 followers**, up 9 from December 10.
 
-## Matched weekly subset ending 2026-11-18
+| Current gauge | All 236 public repositories | 209 nonfork repositories |
+| --- | ---: | ---: |
+| Stars | 208,819 | 208,542 |
+| Downstream forks | 27,663 | 27,582 |
+| Subscribers | 1,848 | 1,845 |
+| Open issues, excluding pull requests | 1,342 | 1,338 |
+| Open pull requests | 1,431 | 1,428 |
+| Releases visible to the collector | 2,621 | 2,617 |
 
-Across the same **429 packages**, 2026-11-12 through 2026-11-18 recorded **5,484,606** events versus **6,777,566** for 2026-11-05 through 2026-11-11, **-19.08%**. 86 increased and 336 decreased. 2 IDs lack comparable coverage and are excluded. Download reach does not establish direct adoption or causal impact. [Evidence](../data/snapshots/2026-12-02/npm-weekly-subset.json).
+All-owned stars rose by 318 and downstream forks by 44 since December 10. These are changes in current gauges. Across the [same 236 repository IDs](../data/snapshots/2026-12-11/github-gauge-comparison.json), stars rose by 2,238 since December 4; Ruflo contributed 1,245 and RuView 928. This measures where the change occurred, not what caused it. Release visibility does not establish the count of published, nondraft releases.
 
-The three largest positive contributors were ruv-fann-wasm (+123,649), ruv-fann (+115,826), ruv-fann-wsp (+73,228). Together they accounted for 57.9% of gross gains among the matched packages.
+**November 27 through December 10 UTC:** both repository cohorts recorded 143 issues opened, 56 issues closed, 297 pull requests opened and 140 pull requests merged. Events are counted by the corresponding event timestamp, so openings and closings can involve the same item.
 
-## Coverage and gaps
+**Traffic:** The GitHub connector lacks clone and view endpoints. The authorized traffic sample covers only [the profile repository](https://github.com/ruvnet/ruvnet), one of 236. Across 13 of 14 completed days it observed 299 clones and 1,662 views, including 12 clones and 260 views backfilled for December 9. December 10 is missing from both responses. Full window and ecosystem traffic totals are unknown. Repository unique counts are not added across repositories.
 
-All 236 public repositories were enumerated, including 27 forks and 0 archived repositories. Repository subscriptions and release pagination are complete. Open public issues and PRs are 1,280 and 1,324. Indexed search can differ from repository metadata because sources are not an atomic snapshot. Open issues and PR counts are separate search estimates; the cohort row reports GitHub's combined open_issues_count.
+## Evidence
 
-GitHub traffic was partially available through the owner-authorized ruOS interface. Missing dates: 2026-11-18, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01; missing cells are null, never zero. The known lower bounds above cover 3285 of 3304 expected repository-day cells per metric from 2026-11-18 through 2026-12-01 UTC. Commits and contributors were not refreshed.
+The [canonical summary](../data/ecosystem-running-totals.json) records provider timestamps, event definitions, missing dates and the source watermark. The [dated source snapshots](../data/snapshots/2026-12-11) support replay. See the [collection rules](ecosystem-metrics-schedule.md) for how revisions, incomplete dates and deleted assets are handled.
 
-## Running totals and verification
-
-[Running totals](../data/ecosystem-running-totals.json), [daily npm ledger](../data/ecosystem-daily-ledger.json), and [release asset ledger](../data/release-asset-ledger.json) keep providers and metrics separate. Revised daily cells replace earlier observations; overlapping windows are never added. 8 release assets are absent from the complete current inventory; their last observed counts and deletion provenance are retained.
-
-Validation passed: 55,580 unique daily keys, idempotent replay, total reconciliation, complete repository and release pagination, and explicit missing data. [Dated evidence](../data/snapshots/2026-12-02/).
-
-## Progress toward 100 million
-
-Observed combined registry downloads: 123,281,440; remaining: 0. Basis: npm since October 1, 2025 plus cumulative crates.io. npm contributes 120,946,142 through 2026-11-15; crates.io contributes 2,335,298. This is an observed lower bound. Clones and release assets are excluded. [Full npm evidence](../data/snapshots/2026-11-16/npm-downloads.json).
-
-## Integration review
-
-Current manifests were observed; existing recipes retain dated execution evidence. No new dependency, install, learning gain or package release is claimed. Missing frozen evaluator and fallback evidence remain gates.
-
-## Collection controls and integration evidence
-
-Existing fixed-start npm evidence retains its original retrieval date. Covered-day revisions adjust that baseline once; only dates after 2026-11-15 contribute disjoint increments. Current bounded backfill progress is partial and recorded in the provider receipt; no completion promise is made. The legacy collector safety change remains in [PR 39](https://github.com/ruvnet/ruvnet/pull/39) for separate engineering review. [Integration evidence](../data/snapshots/2026-12-02/integration-health-receipt.json) records current capability, graph coverage and unresolved gates without claiming a new install, learning result or adoption.
-
-The secondary mixed-provider milestone retains the original unrevised npm measurement of 120,946,142 events retrieved November 16 at 05:42 UTC. The canonical npm headline additionally reconciles covered-day revisions and disjoint later observations; it is an observed lower bound, not lifetime downloads.
-
-## Comparable npm windows
-
-| Completed UTC window | Observed lower bound | Observed / eligible cells | Full total | Growth |
-| --- | ---: | ---: | ---: | ---: |
-| 2026-11-25 through 2026-12-01 | 2,792,930 | 1,051/3,012 | Unknown | Unknown |
-| 2026-11-02 through 2026-12-01 | 21,151,052 | 10,234/12,886 | Unknown | Unknown |
-| 2026-10-03 through 2026-11-01 | 15,872,783 | 10,098/12,870 | Unknown | Unknown |
-
-Same current inventory, with documented precreation exclusions. Missing coverage prevents a full-window growth claim or defensible short-horizon forecast. The matched weekly subset above is dated historical evidence, not current growth.
-
-The next pinned Darwin/RuFANN screening candidate remains unexecuted pending a frozen held-out evaluator and fallback. Current published Darwin 0.16.0 declares the exact ruv-fann 0.1.2 peer; the latest ruv-fann 0.3.0 is outside that range. No default dependency or release change is proposed. See [candidate review](../data/snapshots/2026-12-02/darwin-candidate-review.json).
-
-The retained November 30 adoption check used three bounded GitHub public code-index queries for the original pilot package pairs and returned no indexed matching files. This is limited discovery evidence, not a verified zero adopter count. The ten-adopter target remains unmeasured; see [adoption observation](../data/snapshots/2026-12-02/adoption-observation.json).
-
-5 published npm manifests and three distinct current source pilot manifests were inspected, with source and registry observations kept separate. The retained graph overlay and unobserved inventory IDs retain their explicit dates and coverage in the integration receipt. No new install, dependency edge, learning gain, external adoption or package release is claimed. The [pinned RVF memory recheck](../data/snapshots/2026-12-02/rvf-memory-recheck.json) stopped at clean offline installation because dependencies were missing from the local cache (ENOTCACHED). The persistence test did not run.
-
-Source caches, tools and temporary files use the existing authorized data volume on the same host. No credential, host, provider or schedule changed; existing successful caches were reused.
-
-## Checkpoint recovery
-
-The original collector host and provider cache were reused. November 29 remains the fixed target until all 430 eligible packages reconcile. The November 9 through 11 cache reconciled to 1,287 existing ledger cells, with no backfill request for those dates. This frozen snapshot records only verified observations. The bounded npm worker may collect further responses independently; incomplete days remain unknown.
-
-## Calendar month download counts
-
-October 2026: **16,222,500** observed npm downloads (10,490/13,299 eligible package days). November 2026: **22,050,461** (10,644/12,884). Both totals are lower bounds. Full month over month growth remains unknown. [Calendar evidence](../data/snapshots/2026-12-02/npm-calendar-months.json).
+The package ownership check refreshed five manifests; 426 were not refreshed. The package weave review is separate from download measurement. No integration installation, benchmark, or new external adoption was verified in this collection.

@@ -68,6 +68,60 @@ def recently_shipped(day, inventory, registry):
     return '\n'.join(lines + ['', '<!-- recently-shipped:end -->'])
 
 
+def reuse_partial_snapshot(folder, payload):
+    """Refresh independently verified registry fields without inventing a release census."""
+    evidence = read(f'{folder}/ecosystem-evidence.json')
+    frozen = read(f'{folder}/ecosystem-summary.json')
+    running = read('data/ecosystem-running-totals.json')
+    if (evidence['coverage']['release_complete_repositories'] != 0 or
+        frozen['github'] != running['github'] or
+        payload['verified_at'] != frozen['github']['verified_at'] or
+        (payload['window_start'], payload['window_end']) !=
+        (evidence['window']['start'], evidence['window']['end'])):
+        raise ValueError('Frozen partial GitHub snapshot does not match this observation')
+    registry = read('data/registry-stats.json')
+    npm, crates = registry['npm'], registry['crates_io']
+    receipt = read(npm['downloads_evidence_path'])
+    inventory = read(npm['inventory_path'])
+    rust = read(crates['inventory_path'])
+    npm_total = sum(r['downloads'] for r in npm['monthly_downloads']) + (npm.get('current_month') or {}).get('downloads', 0)
+    if (receipt['retrieved_at'] != npm['downloads_verified_at'] or
+        inventory['retrieved_at'] != npm['inventory_verified_at'] or
+        rust['retrieved_at'] != crates['verified_at'] or
+        crates['cumulative_downloads'] != sum(r['downloads'] for r in rust['crates']) or
+        receipt['reported_through'] != npm['period_end'] or
+        sum(r['downloads'] or 0 for r in receipt['daily_totals'] if r['day'] <= receipt['reported_through']) != npm_total):
+        raise ValueError('Registry snapshot timestamps or totals failed to reconcile')
+    milestone = running['download_milestone']
+    total = npm_total + crates['cumulative_downloads']
+    milestone.update(npm_observed_total=npm_total, npm_baseline_downloads=npm_total,
+        npm_baseline_through=npm['period_end'], npm_reported_through=npm['period_end'],
+        npm_expected_packages=npm['package_count'], npm_increment_package_coverage=npm['download_package_count'],
+        npm_verified_at=npm['downloads_verified_at'], baseline_source=npm['downloads_evidence_path'],
+        increment_source=npm['downloads_evidence_path'], crates_io_verified_at=crates['verified_at'],
+        crates_io_cumulative=crates['cumulative_downloads'], combined_observed=total,
+        remaining=max(0, milestone['target'] - total),
+        internal_all_zero_cohort_days=[r['day'] for r in receipt['daily_totals'] if r['day'] <= receipt['reported_through']
+                                       and (r['downloads'] == 0 or r.get('provider_reported_downloads') == 0)],
+        trailing_all_zero_days_excluded=receipt['trailing_all_zero_days_excluded'])
+    running['crates_io'].update(crate_count=crates['crate_count'], cumulative_downloads=crates['cumulative_downloads'],
+        verified_at=crates['verified_at'], evidence_path=crates['inventory_path'])
+    watermark_path = f'{folder}/collection-watermark.json'
+    watermark = read(watermark_path)
+    current_dates = dict(npm_inventory_verified_at=npm['inventory_verified_at'],
+                         npm_downloads_verified_at=npm['downloads_verified_at'], crates_io_verified_at=crates['verified_at'])
+    if any(watermark.get(k) != v for k, v in current_dates.items()):
+        import hashlib
+        registry_sources = [npm['inventory_path'], npm['downloads_evidence_path'], crates['inventory_path']]
+        watermark.update(current_dates)
+        watermark['independent_registry_overlay'] = {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
+                                                     for p in registry_sources}
+        write(watermark_path, watermark)
+    running['source_watermark'] = watermark
+    write('data/ecosystem-running-totals.json', running)
+    subprocess.run(['node', str(ROOT / 'scripts/render-registry-metrics.mjs')], cwd=ROOT, check=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', required=True)
@@ -90,6 +144,9 @@ def main():
         parser.error('Cannot reuse a missing dated evidence or summary file.')
     inventory_path = f'{folder}/github-inventory.json'
     release_inventory_path = f'{folder}/github-release-inventory.json'
+    if args.reuse_frozen and not (ROOT / release_inventory_path).exists():
+        reuse_partial_snapshot(folder, current)
+        return
     inventory = read(inventory_path)
     inventory_summary = inventory['summary']
     repository_count = gh['all_owned']['repositories']
